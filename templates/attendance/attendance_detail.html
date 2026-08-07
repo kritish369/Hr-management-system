@@ -1,0 +1,158 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Attendance Details
+{% endblock %}
+
+{% block content %}
+
+<div class="attendance-header">
+
+    <div>
+
+        <h2>Attendance Details</h2>
+
+        <p>Employee attendance information.</p>
+
+    </div>
+
+    <div>
+
+        <a href="#" class="btn-primary-custom">
+
+            <i class="bi bi-pencil-square"></i>
+
+            Edit Attendance
+
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<div class="attendance-detail-grid">
+
+    <div class="attendance-profile-card">
+
+        <img src="https://i.pravatar.cc/200?img=10">
+
+        <h3>John Smith</h3>
+
+        <p>Software Engineer</p>
+
+        <span class="status active">
+
+            Present
+
+        </span>
+
+    </div>
+
+
+
+    <div class="attendance-information">
+
+        <h4>Attendance Information</h4>
+
+        <div class="details-grid">
+
+            <div>
+
+                <label>Employee ID</label>
+
+                <p>EMP001</p>
+
+            </div>
+
+            <div>
+
+                <label>Department</label>
+
+                <p>Information Technology</p>
+
+            </div>
+
+            <div>
+
+                <label>Date</label>
+
+                <p>27 July 2026</p>
+
+            </div>
+
+            <div>
+
+                <label>Day</label>
+
+                <p>Monday</p>
+
+            </div>
+
+            <div>
+
+                <label>Check In</label>
+
+                <p>09:02 AM</p>
+
+            </div>
+
+            <div>
+
+                <label>Check Out</label>
+
+                <p>05:31 PM</p>
+
+            </div>
+
+            <div>
+
+                <label>Break Time</label>
+
+                <p>1 Hour</p>
+
+            </div>
+
+            <div>
+
+                <label>Total Working Hours</label>
+
+                <p>7h 29m</p>
+
+            </div>
+
+            <div>
+
+                <label>Overtime</label>
+
+                <p>30 Minutes</p>
+
+            </div>
+
+            <div>
+
+                <label>Status</label>
+
+                <p>Present</p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <h4>Remarks</h4>
+
+        <p>
+
+            Employee arrived on time and completed the required
+            working hours. No attendance issues were recorded.
+
+        </p>
+
+    </div>
+
+</div>
+
+{% endblock %}

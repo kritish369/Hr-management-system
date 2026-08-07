@@ -1,0 +1,787 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Performance Goals
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Goals
+        </div>
+
+        <h2>Performance Goals</h2>
+
+        <p>
+            Set, monitor and manage employee performance goals.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            Export
+        </a>
+
+        <a href="#" class="performance-btn-primary">
+            + Add Goal
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Goal Statistics -->
+
+<div class="performance-stats">
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            🎯
+        </div>
+
+        <div>
+
+            <p>Total Goals</p>
+
+            <h3>214</h3>
+
+            <span>Current cycle</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ✓
+        </div>
+
+        <div>
+
+            <p>Completed</p>
+
+            <h3>82</h3>
+
+            <span>38% completed</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ↗
+        </div>
+
+        <div>
+
+            <p>In Progress</p>
+
+            <h3>104</h3>
+
+            <span>49% of goals</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            !
+        </div>
+
+        <div>
+
+            <p>Overdue</p>
+
+            <h3>28</h3>
+
+            <span>Require attention</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="performance-card performance-filter-card">
+
+    <div class="performance-filters">
+
+        <div class="performance-search">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search employee or goal..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>All Departments</option>
+            <option>IT</option>
+            <option>Human Resources</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+            <option>Operations</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Categories</option>
+            <option>Professional Development</option>
+            <option>Technical Performance</option>
+            <option>Leadership</option>
+            <option>Business Objectives</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Completed</option>
+            <option>In Progress</option>
+            <option>Not Started</option>
+            <option>Overdue</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+
+<!-- Goals Table -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Employee Goals</h3>
+
+            <p>
+                Current goals and their progress.
+            </p>
+
+        </div>
+
+        <span class="performance-result-count">
+            214 Goals
+        </span>
+
+    </div>
+
+
+    <div class="performance-table-wrapper">
+
+        <table class="performance-table goals-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Employee</th>
+                    <th>Goal</th>
+                    <th>Category</th>
+                    <th>Due Date</th>
+                    <th>Progress</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                JA
+                            </div>
+
+                            <div>
+
+                                <strong>James Anderson</strong>
+
+                                <span>EMP-001</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="goal-table-title">
+
+                            <strong>Complete Django Certification</strong>
+
+                            <span>
+                                Improve backend development skills
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Professional Development
+                    </td>
+
+
+                    <td>
+                        30 Aug 2026
+                    </td>
+
+
+                    <td>
+
+                        <div class="table-progress">
+
+                            <div class="table-progress-bar">
+
+                                <div
+                                    style="width: 100%;"
+                                ></div>
+
+                            </div>
+
+                            <span>100%</span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="goal-status completed-goal">
+                            Completed
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>Sarah Wilson</strong>
+
+                                <span>EMP-002</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="goal-table-title">
+
+                            <strong>Improve Project Delivery</strong>
+
+                            <span>
+                                Reduce average delivery time by 15%
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Business Objectives
+                    </td>
+
+
+                    <td>
+                        15 Sep 2026
+                    </td>
+
+
+                    <td>
+
+                        <div class="table-progress">
+
+                            <div class="table-progress-bar">
+
+                                <div
+                                    style="width: 65%;"
+                                ></div>
+
+                            </div>
+
+                            <span>65%</span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="goal-status progress-goal">
+                            In Progress
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>Michael Brown</strong>
+
+                                <span>EMP-003</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="goal-table-title">
+
+                            <strong>Complete Leadership Training</strong>
+
+                            <span>
+                                Develop management and leadership skills
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Leadership
+                    </td>
+
+
+                    <td>
+                        20 Sep 2026
+                    </td>
+
+
+                    <td>
+
+                        <div class="table-progress">
+
+                            <div class="table-progress-bar">
+
+                                <div
+                                    style="width: 40%;"
+                                ></div>
+
+                            </div>
+
+                            <span>40%</span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="goal-status progress-goal">
+                            In Progress
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                EM
+                            </div>
+
+                            <div>
+
+                                <strong>Emma Miller</strong>
+
+                                <span>EMP-004</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="goal-table-title">
+
+                            <strong>Improve Financial Reporting</strong>
+
+                            <span>
+                                Automate monthly financial reports
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Technical Performance
+                    </td>
+
+
+                    <td>
+                        05 Aug 2026
+                    </td>
+
+
+                    <td>
+
+                        <div class="table-progress">
+
+                            <div class="table-progress-bar">
+
+                                <div
+                                    style="width: 82%;"
+                                ></div>
+
+                            </div>
+
+                            <span>82%</span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="goal-status progress-goal">
+                            In Progress
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                DW
+                            </div>
+
+                            <div>
+
+                                <strong>Daniel Wilson</strong>
+
+                                <span>EMP-005</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="goal-table-title">
+
+                            <strong>Complete Marketing Campaign</strong>
+
+                            <span>
+                                Deliver Q3 digital marketing campaign
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Business Objectives
+                    </td>
+
+
+                    <td>
+                        01 Aug 2026
+                    </td>
+
+
+                    <td>
+
+                        <div class="table-progress">
+
+                            <div class="table-progress-bar">
+
+                                <div
+                                    style="width: 95%;"
+                                ></div>
+
+                            </div>
+
+                            <span>95%</span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="goal-status progress-goal">
+                            In Progress
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                OL
+                            </div>
+
+                            <div>
+
+                                <strong>Olivia Lewis</strong>
+
+                                <span>EMP-006</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="goal-table-title">
+
+                            <strong>Improve Customer Satisfaction</strong>
+
+                            <span>
+                                Increase customer satisfaction score
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Business Objectives
+                    </td>
+
+
+                    <td>
+                        25 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <div class="table-progress">
+
+                            <div class="table-progress-bar">
+
+                                <div
+                                    style="width: 35%;"
+                                ></div>
+
+                            </div>
+
+                            <span>35%</span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="goal-status overdue-goal">
+                            Overdue
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <div class="performance-pagination">
+
+        <span>
+            Showing 1–6 of 214 goals
+        </span>
+
+        <div>
+
+            <button disabled>
+                ‹
+            </button>
+
+            <button class="active">
+                1
+            </button>
+
+            <button>
+                2
+            </button>
+
+            <button>
+                3
+            </button>
+
+            <button>
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

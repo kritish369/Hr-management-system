@@ -1,0 +1,732 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Recruitment Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+        <h2>Recruitment Dashboard</h2>
+        <p>Manage job vacancies, applicants, interviews and hiring activities.</p>
+    </div>
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            View Jobs
+        </a>
+
+        <a href="#" class="recruitment-btn-primary">
+            + Post New Job
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Recruitment Statistics -->
+
+<div class="recruitment-stats">
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            💼
+        </div>
+
+        <div>
+            <p>Open Positions</p>
+            <h3>12</h3>
+            <span>Currently hiring</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            👥
+        </div>
+
+        <div>
+            <p>Total Applicants</p>
+            <h3>186</h3>
+            <span>Across all vacancies</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            🎤
+        </div>
+
+        <div>
+            <p>Interviews</p>
+            <h3>18</h3>
+            <span>Scheduled this month</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ✓
+        </div>
+
+        <div>
+            <p>Hired</p>
+            <h3>8</h3>
+            <span>This month</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Recruitment Overview -->
+
+<div class="recruitment-dashboard-grid">
+
+
+    <!-- Open Positions -->
+
+    <div class="recruitment-card">
+
+        <div class="recruitment-card-header">
+
+            <div>
+
+                <h3>Open Positions</h3>
+
+                <p>Currently available job vacancies.</p>
+
+            </div>
+
+            <a href="#">
+                View All
+            </a>
+
+        </div>
+
+
+        <div class="recruitment-job-list">
+
+
+            <div class="recruitment-job-item">
+
+                <div class="recruitment-job-icon">
+                    IT
+                </div>
+
+                <div class="recruitment-job-info">
+
+                    <strong>Software Developer</strong>
+
+                    <span>
+                        IT Department · Full Time
+                    </span>
+
+                </div>
+
+                <div class="recruitment-job-applicants">
+
+                    <strong>32</strong>
+
+                    <span>Applicants</span>
+
+                </div>
+
+                <span class="recruitment-status open">
+                    Open
+                </span>
+
+            </div>
+
+
+            <div class="recruitment-job-item">
+
+                <div class="recruitment-job-icon">
+                    HR
+                </div>
+
+                <div class="recruitment-job-info">
+
+                    <strong>HR Executive</strong>
+
+                    <span>
+                        Human Resources · Full Time
+                    </span>
+
+                </div>
+
+                <div class="recruitment-job-applicants">
+
+                    <strong>21</strong>
+
+                    <span>Applicants</span>
+
+                </div>
+
+                <span class="recruitment-status open">
+                    Open
+                </span>
+
+            </div>
+
+
+            <div class="recruitment-job-item">
+
+                <div class="recruitment-job-icon">
+                    FN
+                </div>
+
+                <div class="recruitment-job-info">
+
+                    <strong>Financial Analyst</strong>
+
+                    <span>
+                        Finance · Full Time
+                    </span>
+
+                </div>
+
+                <div class="recruitment-job-applicants">
+
+                    <strong>18</strong>
+
+                    <span>Applicants</span>
+
+                </div>
+
+                <span class="recruitment-status open">
+                    Open
+                </span>
+
+            </div>
+
+
+            <div class="recruitment-job-item">
+
+                <div class="recruitment-job-icon">
+                    MK
+                </div>
+
+                <div class="recruitment-job-info">
+
+                    <strong>Marketing Specialist</strong>
+
+                    <span>
+                        Marketing · Full Time
+                    </span>
+
+                </div>
+
+                <div class="recruitment-job-applicants">
+
+                    <strong>27</strong>
+
+                    <span>Applicants</span>
+
+                </div>
+
+                <span class="recruitment-status open">
+                    Open
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Upcoming Interviews -->
+
+    <div class="recruitment-card">
+
+        <div class="recruitment-card-header">
+
+            <div>
+
+                <h3>Upcoming Interviews</h3>
+
+                <p>Next scheduled interviews.</p>
+
+            </div>
+
+            <a href="#">
+                View All
+            </a>
+
+        </div>
+
+
+        <div class="interview-list">
+
+
+            <div class="interview-item">
+
+                <div class="interview-date">
+
+                    <strong>29</strong>
+                    <span>JUL</span>
+
+                </div>
+
+                <div class="interview-info">
+
+                    <strong>James Anderson</strong>
+
+                    <span>
+                        Software Developer
+                    </span>
+
+                    <small>
+                        10:00 AM · Online
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="interview-item">
+
+                <div class="interview-date">
+
+                    <strong>30</strong>
+                    <span>JUL</span>
+
+                </div>
+
+                <div class="interview-info">
+
+                    <strong>Sarah Wilson</strong>
+
+                    <span>
+                        HR Executive
+                    </span>
+
+                    <small>
+                        11:30 AM · Meeting Room 2
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="interview-item">
+
+                <div class="interview-date">
+
+                    <strong>01</strong>
+                    <span>AUG</span>
+
+                </div>
+
+                <div class="interview-info">
+
+                    <strong>Michael Brown</strong>
+
+                    <span>
+                        Financial Analyst
+                    </span>
+
+                    <small>
+                        02:00 PM · Online
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="interview-item">
+
+                <div class="interview-date">
+
+                    <strong>03</strong>
+                    <span>AUG</span>
+
+                </div>
+
+                <div class="interview-info">
+
+                    <strong>Emma Taylor</strong>
+
+                    <span>
+                        Marketing Specialist
+                    </span>
+
+                    <small>
+                        09:30 AM · Meeting Room 1
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Applicant Overview -->
+
+<div class="recruitment-card applicant-overview-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>Recent Applicants</h3>
+
+            <p>Recently submitted job applications.</p>
+
+        </div>
+
+        <a href="#">
+            View All Applicants
+        </a>
+
+    </div>
+
+
+    <div class="recruitment-table-wrapper">
+
+        <table class="recruitment-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Applicant</th>
+
+                    <th>Position</th>
+
+                    <th>Applied Date</th>
+
+                    <th>Experience</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                JA
+                            </div>
+
+                            <div>
+
+                                <strong>James Anderson</strong>
+
+                                <span>
+                                    james@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Software Developer</td>
+
+                    <td>28 July 2026</td>
+
+                    <td>3 Years</td>
+
+                    <td>
+                        <span class="applicant-status screening">
+                            Screening
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="recruitment-table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>Sarah Wilson</strong>
+
+                                <span>
+                                    sarah@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>HR Executive</td>
+
+                    <td>27 July 2026</td>
+
+                    <td>4 Years</td>
+
+                    <td>
+                        <span class="applicant-status interview">
+                            Interview
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="recruitment-table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>Michael Brown</strong>
+
+                                <span>
+                                    michael@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Financial Analyst</td>
+
+                    <td>26 July 2026</td>
+
+                    <td>2 Years</td>
+
+                    <td>
+                        <span class="applicant-status shortlisted">
+                            Shortlisted
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="recruitment-table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                ET
+                            </div>
+
+                            <div>
+
+                                <strong>Emma Taylor</strong>
+
+                                <span>
+                                    emma@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Marketing Specialist</td>
+
+                    <td>25 July 2026</td>
+
+                    <td>5 Years</td>
+
+                    <td>
+                        <span class="applicant-status hired">
+                            Hired
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="recruitment-table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+<!-- Recruitment Pipeline -->
+
+<div class="recruitment-card recruitment-pipeline-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>Recruitment Pipeline</h3>
+
+            <p>Current applicant progress through the hiring process.</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-pipeline">
+
+
+        <div class="pipeline-stage">
+
+            <div class="pipeline-number">
+                186
+            </div>
+
+            <strong>Applications</strong>
+
+            <span>Total received</span>
+
+        </div>
+
+
+        <div class="pipeline-arrow">
+            →
+        </div>
+
+
+        <div class="pipeline-stage">
+
+            <div class="pipeline-number">
+                92
+            </div>
+
+            <strong>Screening</strong>
+
+            <span>Under review</span>
+
+        </div>
+
+
+        <div class="pipeline-arrow">
+            →
+        </div>
+
+
+        <div class="pipeline-stage">
+
+            <div class="pipeline-number">
+                42
+            </div>
+
+            <strong>Shortlisted</strong>
+
+            <span>Selected candidates</span>
+
+        </div>
+
+
+        <div class="pipeline-arrow">
+            →
+        </div>
+
+
+        <div class="pipeline-stage">
+
+            <div class="pipeline-number">
+                18
+            </div>
+
+            <strong>Interview</strong>
+
+            <span>Interview stage</span>
+
+        </div>
+
+
+        <div class="pipeline-arrow">
+            →
+        </div>
+
+
+        <div class="pipeline-stage">
+
+            <div class="pipeline-number">
+                8
+            </div>
+
+            <strong>Hired</strong>
+
+            <span>Successfully hired</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

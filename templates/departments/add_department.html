@@ -1,0 +1,125 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Add Department
+{% endblock %}
+
+{% block content %}
+
+<div class="department-header">
+
+    <div>
+        <h2>Add Department</h2>
+        <p>Create a new department for your organisation.</p>
+    </div>
+
+</div>
+
+<form>
+
+<div class="card-box form-card">
+
+<h4 class="section-title">
+Department Information
+</h4>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Department Name</label>
+<input type="text" placeholder="Information Technology">
+</div>
+
+<div class="form-group">
+<label>Department Code</label>
+<input type="text" placeholder="IT001">
+</div>
+
+<div class="form-group">
+<label>Department Manager</label>
+
+<select>
+
+<option>Select Manager</option>
+<option>John Smith</option>
+<option>Emma Wilson</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+<label>Location</label>
+<input type="text" placeholder="Head Office">
+</div>
+
+<div class="form-group">
+<label>Email</label>
+<input type="email" placeholder="it@company.com">
+</div>
+
+<div class="form-group">
+<label>Phone Extension</label>
+<input type="text" placeholder="101">
+</div>
+
+<div class="form-group">
+<label>Budget (£)</label>
+<input type="number" placeholder="500000">
+</div>
+
+<div class="form-group">
+
+<label>Status</label>
+
+<select>
+
+<option>Active</option>
+<option>Inactive</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="form-group mt-20">
+
+<label>Description</label>
+
+<textarea rows="5"
+placeholder="Department description..."></textarea>
+
+</div>
+
+<div class="form-group mt-20">
+
+<label>Department Logo</label>
+
+<input type="file">
+
+</div>
+
+</div>
+
+<div class="form-buttons">
+
+<button class="btn-primary-custom">
+
+<i class="bi bi-check-circle"></i>
+
+Save Department
+
+</button>
+
+<button type="reset" class="btn-secondary-custom">
+
+Reset
+
+</button>
+
+</div>
+
+</form>
+
+{% endblock %}

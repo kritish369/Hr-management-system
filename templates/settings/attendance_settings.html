@@ -1,0 +1,504 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Attendance Settings
+{% endblock %}
+
+{% block content %}
+
+<div class="settings-page-header">
+
+    <div>
+
+        <div class="settings-breadcrumb">
+            Settings / Attendance Settings
+        </div>
+
+        <h2>Attendance Settings</h2>
+
+        <p>
+            Configure working hours, attendance rules and overtime policies.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Attendance Overview -->
+
+<div class="attendance-settings-stats">
+
+    <div class="attendance-stat-card">
+
+        <span>Working Days</span>
+
+        <strong>5 Days</strong>
+
+        <small>Monday to Friday</small>
+
+    </div>
+
+
+    <div class="attendance-stat-card">
+
+        <span>Working Hours</span>
+
+        <strong>8 Hours</strong>
+
+        <small>Daily working hours</small>
+
+    </div>
+
+
+    <div class="attendance-stat-card">
+
+        <span>Office Start</span>
+
+        <strong>09:00 AM</strong>
+
+        <small>Standard start time</small>
+
+    </div>
+
+
+    <div class="attendance-stat-card">
+
+        <span>Grace Period</span>
+
+        <strong>15 Min</strong>
+
+        <small>Late arrival allowance</small>
+
+    </div>
+
+</div>
+
+
+<!-- Working Schedule -->
+
+<div class="settings-card attendance-settings-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Working Schedule</h3>
+
+            <p>
+                Configure the standard working schedule for employees.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="attendance-form-grid">
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Office Start Time
+            </label>
+
+            <input
+                type="time"
+                value="09:00"
+            >
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Office End Time
+            </label>
+
+            <input
+                type="time"
+                value="17:00"
+            >
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Break Start
+            </label>
+
+            <input
+                type="time"
+                value="13:00"
+            >
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Break Duration
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="60"
+                >
+
+                <span>Minutes</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Grace Period
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="15"
+                >
+
+                <span>Minutes</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Minimum Daily Hours
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="8"
+                >
+
+                <span>Hours</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Working Days -->
+
+    <div class="working-days-section">
+
+        <h4>Working Days</h4>
+
+        <p>
+            Select the days considered working days.
+        </p>
+
+
+        <div class="working-days">
+
+            <label class="day-checkbox">
+                <input type="checkbox" checked>
+                <span>Mon</span>
+            </label>
+
+            <label class="day-checkbox">
+                <input type="checkbox" checked>
+                <span>Tue</span>
+            </label>
+
+            <label class="day-checkbox">
+                <input type="checkbox" checked>
+                <span>Wed</span>
+            </label>
+
+            <label class="day-checkbox">
+                <input type="checkbox" checked>
+                <span>Thu</span>
+            </label>
+
+            <label class="day-checkbox">
+                <input type="checkbox" checked>
+                <span>Fri</span>
+            </label>
+
+            <label class="day-checkbox">
+                <input type="checkbox">
+                <span>Sat</span>
+            </label>
+
+            <label class="day-checkbox">
+                <input type="checkbox">
+                <span>Sun</span>
+            </label>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Attendance Rules -->
+
+<div class="settings-card attendance-settings-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Attendance Rules</h3>
+
+            <p>
+                Configure rules for employee attendance tracking.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="attendance-rules-list">
+
+
+        <div class="attendance-rule">
+
+            <div>
+
+                <strong>Late Arrival</strong>
+
+                <span>
+                    Mark employees as late after the grace period.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="attendance-rule">
+
+            <div>
+
+                <strong>Early Departure</strong>
+
+                <span>
+                    Track employees who leave before scheduled end time.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="attendance-rule">
+
+            <div>
+
+                <strong>Overtime Tracking</strong>
+
+                <span>
+                    Automatically record hours worked beyond scheduled hours.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="attendance-rule">
+
+            <div>
+
+                <strong>Multiple Check-ins</strong>
+
+                <span>
+                    Allow employees to check in and out multiple times per day.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox">
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="attendance-rule">
+
+            <div>
+
+                <strong>Automatic Absence</strong>
+
+                <span>
+                    Mark employees absent when no attendance is recorded.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Overtime -->
+
+<div class="settings-card attendance-settings-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Overtime Settings</h3>
+
+            <p>
+                Configure overtime calculation and approval.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="attendance-form-grid">
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Overtime Starts After
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="8"
+                >
+
+                <span>Hours</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Overtime Approval
+            </label>
+
+            <select>
+
+                <option>Manager Approval</option>
+                <option>HR Approval</option>
+                <option>Manager + HR Approval</option>
+                <option>Automatic</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <div class="attendance-overtime-options">
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Require approval for overtime
+
+        </label>
+
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Include overtime in payroll
+
+        </label>
+
+    </div>
+
+</div>
+
+
+<!-- Save -->
+
+<div class="settings-form-footer">
+
+    <a href="#" class="settings-btn-secondary">
+        Cancel
+    </a>
+
+    <button class="settings-btn-primary">
+        Save Attendance Settings
+    </button>
+
+</div>
+
+{% endblock %}

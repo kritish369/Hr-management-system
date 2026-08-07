@@ -1,0 +1,509 @@
+{% extends 'base.html' %}
+
+{% block title %}
+System Preferences
+{% endblock %}
+
+{% block content %}
+
+<div class="settings-page-header">
+
+    <div>
+
+        <div class="settings-breadcrumb">
+            Settings / System Preferences
+        </div>
+
+        <h2>System Preferences</h2>
+
+        <p>
+            Manage general system behaviour, display and notification preferences.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Regional Settings -->
+
+<div class="settings-card system-preferences-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Regional Settings</h3>
+
+            <p>
+                Configure date, time and regional display preferences.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="preferences-form-grid">
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Time Zone
+            </label>
+
+            <select>
+
+                <option>Asia/Kathmandu (GMT +5:45)</option>
+                <option>Asia/Kolkata (GMT +5:30)</option>
+                <option>Asia/Dubai (GMT +4:00)</option>
+                <option>Europe/London (GMT +0:00)</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Date Format
+            </label>
+
+            <select>
+
+                <option>DD/MM/YYYY</option>
+                <option>MM/DD/YYYY</option>
+                <option>YYYY-MM-DD</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Time Format
+            </label>
+
+            <select>
+
+                <option>12 Hour (AM/PM)</option>
+                <option>24 Hour</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                First Day of Week
+            </label>
+
+            <select>
+
+                <option>Sunday</option>
+                <option>Monday</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Notification Preferences -->
+
+<div class="settings-card system-preferences-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Notification Preferences</h3>
+
+            <p>
+                Choose which system notifications should be enabled.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="preference-list">
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Leave Requests</strong>
+
+                <span>
+                    Notify HR when employees submit leave requests.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Payroll Completion</strong>
+
+                <span>
+                    Notify administrators when payroll processing is completed.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Attendance Alerts</strong>
+
+                <span>
+                    Notify managers about attendance issues.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Recruitment Updates</strong>
+
+                <span>
+                    Notify recruiters about candidate status changes.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox">
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Performance Review Reminders</strong>
+
+                <span>
+                    Send reminders when employee reviews are due.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- System Behaviour -->
+
+<div class="settings-card system-preferences-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>System Behaviour</h3>
+
+            <p>
+                Configure general behaviour of the HR management system.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="preference-list">
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Automatic Logout</strong>
+
+                <span>
+                    Automatically log users out after a period of inactivity.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Remember User Preferences</strong>
+
+                <span>
+                    Save filters, sorting and display preferences for users.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Confirm Before Delete</strong>
+
+                <span>
+                    Ask for confirmation before deleting important records.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Show Dashboard Statistics</strong>
+
+                <span>
+                    Display summary statistics on the main dashboard.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Security -->
+
+<div class="settings-card system-preferences-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Security Preferences</h3>
+
+            <p>
+                Configure basic security-related system behaviour.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="preferences-form-grid">
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Session Timeout
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="30"
+                >
+
+                <span>Minutes</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Password Expiration
+            </label>
+
+            <select>
+
+                <option>90 Days</option>
+                <option>60 Days</option>
+                <option>30 Days</option>
+                <option>Never</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <div class="preference-list">
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Require Strong Passwords</strong>
+
+                <span>
+                    Require users to create secure passwords.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+
+        <div class="preference-item">
+
+            <div>
+
+                <strong>Login Activity Tracking</strong>
+
+                <span>
+                    Record user login activity for security monitoring.
+                </span>
+
+            </div>
+
+            <label class="settings-switch">
+
+                <input type="checkbox" checked>
+
+                <span></span>
+
+            </label>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Save -->
+
+<div class="settings-form-footer">
+
+    <a href="#" class="settings-btn-secondary">
+        Cancel
+    </a>
+
+    <button class="settings-btn-primary">
+        Save Preferences
+    </button>
+
+</div>
+
+{% endblock %}

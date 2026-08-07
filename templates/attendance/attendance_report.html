@@ -1,0 +1,268 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Attendance Report
+{% endblock %}
+
+{% block content %}
+
+<div class="attendance-header">
+
+    <div>
+
+        <h2>Attendance Report</h2>
+
+        <p>View attendance statistics and reports.</p>
+
+    </div>
+
+    <a href="#" class="btn-primary-custom">
+
+        <i class="bi bi-download"></i>
+
+        Export Report
+
+    </a>
+
+</div>
+
+
+<div class="report-filter">
+
+    <div class="form-group">
+
+        <label>Department</label>
+
+        <select>
+
+            <option>All Departments</option>
+            <option>IT</option>
+            <option>HR</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+
+        </select>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>Month</label>
+
+        <input type="month">
+
+    </div>
+
+    <div class="form-group">
+
+        <label>Employee</label>
+
+        <input type="text" placeholder="Search Employee">
+
+    </div>
+
+    <div class="form-group">
+
+        <label>&nbsp;</label>
+
+        <button class="btn-primary-custom">
+
+            <i class="bi bi-funnel-fill"></i>
+
+            Filter
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<div class="attendance-stats">
+
+    <div class="attendance-card present">
+
+        <i class="bi bi-check-circle-fill"></i>
+
+        <div>
+
+            <h3>94%</h3>
+
+            <p>Attendance Rate</p>
+
+        </div>
+
+    </div>
+
+    <div class="attendance-card late">
+
+        <i class="bi bi-clock-fill"></i>
+
+        <div>
+
+            <h3>12</h3>
+
+            <p>Late Arrivals</p>
+
+        </div>
+
+    </div>
+
+    <div class="attendance-card leave">
+
+        <i class="bi bi-calendar-check-fill"></i>
+
+        <div>
+
+            <h3>21</h3>
+
+            <p>Leave Days</p>
+
+        </div>
+
+    </div>
+
+    <div class="attendance-card absent">
+
+        <i class="bi bi-x-circle-fill"></i>
+
+        <div>
+
+            <h3>7</h3>
+
+            <p>Absent Days</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="report-grid">
+
+    <div class="card-box chart-card">
+
+        <h4>Monthly Attendance Trend</h4>
+
+        <div class="chart-placeholder">
+
+            <i class="bi bi-bar-chart-line-fill"></i>
+
+            <p>Chart Placeholder</p>
+
+        </div>
+
+    </div>
+
+    <div class="card-box chart-card">
+
+        <h4>Department Attendance</h4>
+
+        <div class="chart-placeholder">
+
+            <i class="bi bi-pie-chart-fill"></i>
+
+            <p>Pie Chart Placeholder</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="card-box">
+
+<h4>Top Attendance Records</h4>
+
+<table class="attendance-table">
+
+<thead>
+
+<tr>
+
+<th>Employee</th>
+
+<th>Department</th>
+
+<th>Present</th>
+
+<th>Late</th>
+
+<th>Leave</th>
+
+<th>Absent</th>
+
+<th>Attendance %</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>John Smith</td>
+
+<td>IT</td>
+
+<td>24</td>
+
+<td>1</td>
+
+<td>1</td>
+
+<td>0</td>
+
+<td>96%</td>
+
+</tr>
+
+<tr>
+
+<td>Emma Wilson</td>
+
+<td>HR</td>
+
+<td>23</td>
+
+<td>2</td>
+
+<td>0</td>
+
+<td>1</td>
+
+<td>92%</td>
+
+</tr>
+
+<tr>
+
+<td>David Brown</td>
+
+<td>Finance</td>
+
+<td>21</td>
+
+<td>1</td>
+
+<td>2</td>
+
+<td>2</td>
+
+<td>84%</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

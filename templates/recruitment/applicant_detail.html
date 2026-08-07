@@ -1,0 +1,562 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Applicant Details
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+
+        <div class="recruitment-breadcrumb">
+            Recruitment / Applicants / Applicant Details
+        </div>
+
+        <h2>James Anderson</h2>
+
+        <p>
+            Applicant ID: APP-2026-001
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            Edit Applicant
+        </a>
+
+        <a href="#" class="recruitment-btn-primary">
+            Schedule Interview
+        </a>
+
+    </div>
+
+</div>
+
+
+<div class="applicant-detail-layout">
+
+
+    <!-- Main Applicant Information -->
+
+    <div class="applicant-detail-main">
+
+
+        <!-- Profile -->
+
+        <div class="recruitment-card applicant-profile-card">
+
+            <div class="applicant-profile-header">
+
+                <div class="large-applicant-avatar">
+                    JA
+                </div>
+
+                <div>
+
+                    <h2>James Anderson</h2>
+
+                    <p>
+                        Software Developer Applicant
+                    </p>
+
+                    <span class="applicant-status screening">
+                        Screening
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="applicant-contact-grid">
+
+                <div>
+
+                    <span>Email</span>
+                    <strong>james@example.com</strong>
+
+                </div>
+
+                <div>
+
+                    <span>Phone</span>
+                    <strong>+977 9800000000</strong>
+
+                </div>
+
+                <div>
+
+                    <span>Location</span>
+                    <strong>Kathmandu, Nepal</strong>
+
+                </div>
+
+                <div>
+
+                    <span>Applied Date</span>
+                    <strong>28 July 2026</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Applied Position -->
+
+        <div class="recruitment-card">
+
+            <div class="recruitment-card-header">
+
+                <div>
+
+                    <h3>Applied Position</h3>
+
+                    <p>Position the applicant applied for.</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="applied-job-box">
+
+                <div class="applied-job-icon">
+                    IT
+                </div>
+
+                <div>
+
+                    <strong>Software Developer</strong>
+
+                    <span>
+                        IT Department · Full Time · Hybrid
+                    </span>
+
+                </div>
+
+                <a href="#">
+                    View Job
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Resume -->
+
+        <div class="recruitment-card">
+
+            <div class="recruitment-card-header">
+
+                <div>
+
+                    <h3>Resume & Documents</h3>
+
+                    <p>Applicant submitted documents.</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="document-item">
+
+                <div class="document-icon">
+                    PDF
+                </div>
+
+                <div>
+
+                    <strong>James_Anderson_Resume.pdf</strong>
+
+                    <span>
+                        Uploaded 28 July 2026 · 2.4 MB
+                    </span>
+
+                </div>
+
+                <a href="#">
+                    View
+                </a>
+
+                <a href="#">
+                    Download
+                </a>
+
+            </div>
+
+
+            <div class="document-item">
+
+                <div class="document-icon">
+                    PDF
+                </div>
+
+                <div>
+
+                    <strong>Cover_Letter.pdf</strong>
+
+                    <span>
+                        Uploaded 28 July 2026 · 1.1 MB
+                    </span>
+
+                </div>
+
+                <a href="#">
+                    View
+                </a>
+
+                <a href="#">
+                    Download
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Experience -->
+
+        <div class="recruitment-card">
+
+            <div class="recruitment-card-header">
+
+                <div>
+
+                    <h3>Experience & Education</h3>
+
+                    <p>Professional background of the applicant.</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="applicant-experience-item">
+
+                <div class="experience-icon">
+                    💼
+                </div>
+
+                <div>
+
+                    <strong>Junior Software Developer</strong>
+
+                    <span>
+                        ABC Technologies · 2024 – 2026
+                    </span>
+
+                    <p>
+                        Worked on web applications using Python,
+                        Django and SQL. Participated in development,
+                        testing and maintenance of software systems.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="applicant-experience-item">
+
+                <div class="experience-icon">
+                    🎓
+                </div>
+
+                <div>
+
+                    <strong>Bachelor of Computer Science</strong>
+
+                    <span>
+                        XYZ University · 2020 – 2024
+                    </span>
+
+                    <p>
+                        Studied software development, databases,
+                        computer networks and artificial intelligence.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Skills -->
+
+        <div class="recruitment-card">
+
+            <div class="recruitment-card-header">
+
+                <div>
+
+                    <h3>Skills</h3>
+
+                    <p>Skills provided by the applicant.</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="applicant-skills">
+
+                <span>Python</span>
+                <span>Django</span>
+                <span>SQL</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Git</span>
+                <span>REST API</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Notes -->
+
+        <div class="recruitment-card">
+
+            <div class="recruitment-card-header">
+
+                <div>
+
+                    <h3>Recruiter Notes</h3>
+
+                    <p>Internal notes about this applicant.</p>
+
+                </div>
+
+            </div>
+
+
+            <textarea
+                class="recruiter-notes"
+                rows="5"
+                placeholder="Write notes about this applicant..."
+            ></textarea>
+
+
+            <div class="notes-footer">
+
+                <button class="recruitment-btn-primary">
+                    Save Notes
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Right Sidebar -->
+
+    <div class="applicant-detail-sidebar">
+
+
+        <!-- Application Status -->
+
+        <div class="recruitment-card">
+
+            <h3>Application Status</h3>
+
+
+            <div class="application-status-current">
+
+                <span>Current Status</span>
+
+                <strong>Screening</strong>
+
+            </div>
+
+
+            <select class="status-select">
+
+                <option>Applied</option>
+                <option selected>Screening</option>
+                <option>Shortlisted</option>
+                <option>Interview</option>
+                <option>Hired</option>
+                <option>Rejected</option>
+
+            </select>
+
+
+            <button class="recruitment-btn-primary status-update-button">
+                Update Status
+            </button>
+
+        </div>
+
+
+        <!-- Applicant Rating -->
+
+        <div class="recruitment-card">
+
+            <h3>Applicant Rating</h3>
+
+            <div class="applicant-big-rating">
+
+                <strong>4.8</strong>
+
+                <span>★★★★★</span>
+
+                <small>Excellent Candidate</small>
+
+            </div>
+
+
+            <div class="rating-category">
+
+                <div>
+
+                    <span>Technical Skills</span>
+                    <strong>5/5</strong>
+
+                </div>
+
+                <div class="rating-bar">
+                    <div style="width: 100%;"></div>
+                </div>
+
+            </div>
+
+
+            <div class="rating-category">
+
+                <div>
+
+                    <span>Experience</span>
+                    <strong>4/5</strong>
+
+                </div>
+
+                <div class="rating-bar">
+                    <div style="width: 80%;"></div>
+                </div>
+
+            </div>
+
+
+            <div class="rating-category">
+
+                <div>
+
+                    <span>Communication</span>
+                    <strong>5/5</strong>
+
+                </div>
+
+                <div class="rating-bar">
+                    <div style="width: 100%;"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Recruitment Timeline -->
+
+        <div class="recruitment-card">
+
+            <h3>Application Timeline</h3>
+
+
+            <div class="applicant-timeline">
+
+                <div class="timeline-item completed">
+
+                    <div class="timeline-dot"></div>
+
+                    <div>
+
+                        <strong>Application Submitted</strong>
+
+                        <span>28 July 2026</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item completed">
+
+                    <div class="timeline-dot"></div>
+
+                    <div>
+
+                        <strong>Application Reviewed</strong>
+
+                        <span>28 July 2026</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item active">
+
+                    <div class="timeline-dot"></div>
+
+                    <div>
+
+                        <strong>Screening</strong>
+
+                        <span>Currently in progress</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div>
+
+                        <strong>Interview</strong>
+
+                        <span>Not scheduled</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div>
+
+                        <strong>Final Decision</strong>
+
+                        <span>Pending</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

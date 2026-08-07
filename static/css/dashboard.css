@@ -1,0 +1,187 @@
+.page-title {
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+}
+
+.page-subtitle {
+
+    color: #64748B;
+
+    margin-bottom: 35px;
+
+}
+
+
+
+.stats-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+
+}
+
+
+
+.stat-card {
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .05);
+
+    transition: .3s;
+
+}
+
+.stat-card:hover {
+
+    transform: translateY(-6px);
+
+}
+
+
+
+.stat-icon {
+
+    width: 65px;
+
+    height: 65px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: white;
+
+    font-size: 28px;
+
+}
+
+
+
+.employee {
+
+    background: #2563EB;
+
+}
+
+.department {
+
+    background: #14B8A6;
+
+}
+
+.attendance {
+
+    background: #22C55E;
+
+}
+
+.leave {
+
+    background: #F59E0B;
+
+}
+
+
+
+.stat-card h3 {
+
+    margin: 0;
+
+    font-size: 30px;
+
+}
+
+.stat-card p {
+
+    margin: 0;
+
+    color: #64748B;
+
+}
+
+
+
+.dashboard-grid {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 30px;
+
+}
+
+
+
+.activity-list {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin-top: 20px;
+
+}
+
+
+
+.activity-list li {
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #E5E7EB;
+
+}
+
+
+
+.status {
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    color: white;
+
+    font-size: 13px;
+
+}
+
+
+
+.active {
+
+    background: #22C55E;
+
+}
+
+
+
+.leave-status {
+
+    background: #F59E0B;
+
+}

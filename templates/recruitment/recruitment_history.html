@@ -1,0 +1,765 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Recruitment History
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+
+        <h2>Recruitment History</h2>
+
+        <p>
+            Track previous recruitment activities and hiring decisions.
+        </p>
+
+    </div>
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            Export Report
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- History Statistics -->
+
+<div class="recruitment-stats">
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            📄
+        </div>
+
+        <div>
+
+            <p>Total Applications</p>
+
+            <h3>428</h3>
+
+            <span>This year</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            👥
+        </div>
+
+        <div>
+
+            <p>Total Hired</p>
+
+            <h3>46</h3>
+
+            <span>This year</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ✕
+        </div>
+
+        <div>
+
+            <p>Rejected</p>
+
+            <h3>217</h3>
+
+            <span>This year</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            %
+        </div>
+
+        <div>
+
+            <p>Hiring Rate</p>
+
+            <h3>10.7%</h3>
+
+            <span>Applications to hires</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="recruitment-card recruitment-filter-card">
+
+    <div class="recruitment-filters">
+
+        <div class="recruitment-search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search candidate or position..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>All Jobs</option>
+            <option>Software Developer</option>
+            <option>HR Executive</option>
+            <option>Financial Analyst</option>
+            <option>Marketing Specialist</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Hired</option>
+            <option>Rejected</option>
+            <option>Withdrawn</option>
+
+        </select>
+
+
+        <select>
+
+            <option>2026</option>
+            <option>2025</option>
+            <option>2024</option>
+            <option>2023</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+
+<!-- Recruitment History Table -->
+
+<div class="recruitment-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>Recruitment Records</h3>
+
+            <p>
+                Historical record of completed recruitment processes.
+            </p>
+
+        </div>
+
+        <span class="recruitment-result-count">
+            428 Records
+        </span>
+
+    </div>
+
+
+    <div class="recruitment-table-wrapper">
+
+        <table class="recruitment-table recruitment-history-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Candidate</th>
+                    <th>Position</th>
+                    <th>Department</th>
+                    <th>Applied</th>
+                    <th>Final Status</th>
+                    <th>Completed</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                JA
+                            </div>
+
+                            <div>
+
+                                <strong>James Anderson</strong>
+
+                                <span>
+                                    APP-2026-001
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Software Developer
+                    </td>
+
+
+                    <td>
+                        IT
+                    </td>
+
+
+                    <td>
+                        28 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-status hired">
+                            Hired
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        29 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>Sarah Wilson</strong>
+
+                                <span>
+                                    APP-2026-002
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Software Developer
+                    </td>
+
+
+                    <td>
+                        IT
+                    </td>
+
+
+                    <td>
+                        27 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-status rejected">
+                            Rejected
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        29 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>Michael Brown</strong>
+
+                                <span>
+                                    APP-2026-003
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        HR Executive
+                    </td>
+
+
+                    <td>
+                        Human Resources
+                    </td>
+
+
+                    <td>
+                        26 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-status hired">
+                            Hired
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        28 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                EM
+                            </div>
+
+                            <div>
+
+                                <strong>Emma Miller</strong>
+
+                                <span>
+                                    APP-2026-004
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Financial Analyst
+                    </td>
+
+
+                    <td>
+                        Finance
+                    </td>
+
+
+                    <td>
+                        25 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-status withdrawn">
+                            Withdrawn
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        27 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                DW
+                            </div>
+
+                            <div>
+
+                                <strong>Daniel Wilson</strong>
+
+                                <span>
+                                    APP-2026-005
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Marketing Specialist
+                    </td>
+
+
+                    <td>
+                        Marketing
+                    </td>
+
+
+                    <td>
+                        24 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-status hired">
+                            Hired
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        26 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                OL
+                            </div>
+
+                            <div>
+
+                                <strong>Olivia Lewis</strong>
+
+                                <span>
+                                    APP-2026-006
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Data Analyst Intern
+                    </td>
+
+
+                    <td>
+                        IT
+                    </td>
+
+
+                    <td>
+                        23 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-status rejected">
+                            Rejected
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        25 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- Pagination -->
+
+    <div class="recruitment-pagination">
+
+        <span>
+            Showing 1–6 of 428 records
+        </span>
+
+
+        <div class="pagination-controls">
+
+            <button disabled>
+                ‹
+            </button>
+
+            <button class="active">
+                1
+            </button>
+
+            <button>
+                2
+            </button>
+
+            <button>
+                3
+            </button>
+
+            <button>
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Recent Hiring Activity -->
+
+<div class="recruitment-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>Recent Hiring Activity</h3>
+
+            <p>
+                Recently completed recruitment decisions.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="history-activity-list">
+
+
+        <div class="history-activity-item">
+
+            <div class="history-activity-icon hired">
+                ✓
+            </div>
+
+            <div>
+
+                <strong>James Anderson was hired</strong>
+
+                <span>
+                    Software Developer · IT Department
+                </span>
+
+                <small>
+                    29 July 2026 · 10:30 AM
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="history-activity-item">
+
+            <div class="history-activity-icon rejected">
+                ×
+            </div>
+
+            <div>
+
+                <strong>Sarah Wilson was rejected</strong>
+
+                <span>
+                    Software Developer · IT Department
+                </span>
+
+                <small>
+                    29 July 2026 · 09:15 AM
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="history-activity-item">
+
+            <div class="history-activity-icon hired">
+                ✓
+            </div>
+
+            <div>
+
+                <strong>Michael Brown was hired</strong>
+
+                <span>
+                    HR Executive · Human Resources
+                </span>
+
+                <small>
+                    28 July 2026 · 04:20 PM
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="history-activity-item">
+
+            <div class="history-activity-icon withdrawn">
+                —
+            </div>
+
+            <div>
+
+                <strong>Emma Miller withdrew application</strong>
+
+                <span>
+                    Financial Analyst · Finance Department
+                </span>
+
+                <small>
+                    27 July 2026 · 02:45 PM
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

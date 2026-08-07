@@ -1,0 +1,594 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Interviews
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+        <h2>Interviews</h2>
+
+        <p>
+            Schedule, manage and track candidate interviews.
+        </p>
+    </div>
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            Calendar
+        </a>
+
+        <a href="#" class="recruitment-btn-primary">
+            + Schedule Interview
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Interview Statistics -->
+
+<div class="recruitment-stats">
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            📅
+        </div>
+
+        <div>
+
+            <p>Today's Interviews</p>
+
+            <h3>6</h3>
+
+            <span>Scheduled today</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ⏰
+        </div>
+
+        <div>
+
+            <p>Upcoming</p>
+
+            <h3>18</h3>
+
+            <span>Next 7 days</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ✓
+        </div>
+
+        <div>
+
+            <p>Completed</p>
+
+            <h3>42</h3>
+
+            <span>This month</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ✕
+        </div>
+
+        <div>
+
+            <p>Cancelled</p>
+
+            <h3>3</h3>
+
+            <span>This month</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="recruitment-card recruitment-filter-card">
+
+    <div class="recruitment-filters">
+
+        <div class="recruitment-search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search candidate or job..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>All Interview Types</option>
+            <option>Phone Screening</option>
+            <option>Technical Interview</option>
+            <option>HR Interview</option>
+            <option>Final Interview</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Scheduled</option>
+            <option>Completed</option>
+            <option>Cancelled</option>
+            <option>Rescheduled</option>
+
+        </select>
+
+
+        <input
+            type="date"
+            class="interview-date-filter"
+        >
+
+    </div>
+
+</div>
+
+
+<!-- Today's Interviews -->
+
+<div class="recruitment-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>Today's Interviews</h3>
+
+            <p>
+                Interviews scheduled for today.
+            </p>
+
+        </div>
+
+        <span class="recruitment-result-count">
+            6 Interviews
+        </span>
+
+    </div>
+
+
+    <div class="interview-list">
+
+
+        <!-- Interview 1 -->
+
+        <div class="interview-item">
+
+            <div class="interview-time">
+
+                <strong>09:30</strong>
+                <span>AM</span>
+
+            </div>
+
+
+            <div class="interview-type-line">
+
+                <div class="interview-type-icon">
+                    T
+                </div>
+
+            </div>
+
+
+            <div class="interview-info">
+
+                <strong>James Anderson</strong>
+
+                <span>
+                    Technical Interview · Software Developer
+                </span>
+
+                <small>
+                    👤 Interviewer: John Smith
+                    · 📍 Meeting Room A
+                </small>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+
+            <div class="interview-actions">
+
+                <a href="#">
+                    View
+                </a>
+
+                <a href="#">
+                    Edit
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Interview 2 -->
+
+        <div class="interview-item">
+
+            <div class="interview-time">
+
+                <strong>11:00</strong>
+                <span>AM</span>
+
+            </div>
+
+
+            <div class="interview-type-line">
+
+                <div class="interview-type-icon">
+                    H
+                </div>
+
+            </div>
+
+
+            <div class="interview-info">
+
+                <strong>Sarah Wilson</strong>
+
+                <span>
+                    HR Interview · Software Developer
+                </span>
+
+                <small>
+                    👤 Interviewer: Emily Johnson
+                    · 💻 Google Meet
+                </small>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+
+            <div class="interview-actions">
+
+                <a href="#">
+                    View
+                </a>
+
+                <a href="#">
+                    Edit
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Interview 3 -->
+
+        <div class="interview-item">
+
+            <div class="interview-time">
+
+                <strong>01:30</strong>
+                <span>PM</span>
+
+            </div>
+
+
+            <div class="interview-type-line">
+
+                <div class="interview-type-icon">
+                    T
+                </div>
+
+            </div>
+
+
+            <div class="interview-info">
+
+                <strong>Michael Brown</strong>
+
+                <span>
+                    Technical Interview · HR Executive
+                </span>
+
+                <small>
+                    👤 Interviewer: David Wilson
+                    · 📍 Meeting Room B
+                </small>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+
+            <div class="interview-actions">
+
+                <a href="#">
+                    View
+                </a>
+
+                <a href="#">
+                    Edit
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Interview 4 -->
+
+        <div class="interview-item">
+
+            <div class="interview-time">
+
+                <strong>03:00</strong>
+                <span>PM</span>
+
+            </div>
+
+
+            <div class="interview-type-line">
+
+                <div class="interview-type-icon">
+                    H
+                </div>
+
+            </div>
+
+
+            <div class="interview-info">
+
+                <strong>Emma Miller</strong>
+
+                <span>
+                    HR Interview · Financial Analyst
+                </span>
+
+                <small>
+                    👤 Interviewer: Sarah Williams
+                    · 💻 Google Meet
+                </small>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+
+            <div class="interview-actions">
+
+                <a href="#">
+                    View
+                </a>
+
+                <a href="#">
+                    Edit
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Interview 5 -->
+
+        <div class="interview-item">
+
+            <div class="interview-time">
+
+                <strong>04:00</strong>
+                <span>PM</span>
+
+            </div>
+
+
+            <div class="interview-type-line">
+
+                <div class="interview-type-icon">
+                    F
+                </div>
+
+            </div>
+
+
+            <div class="interview-info">
+
+                <strong>Daniel Wilson</strong>
+
+                <span>
+                    Final Interview · Marketing Specialist
+                </span>
+
+                <small>
+                    👤 Interviewer: Robert Taylor
+                    · 📍 Conference Room
+                </small>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+
+            <div class="interview-actions">
+
+                <a href="#">
+                    View
+                </a>
+
+                <a href="#">
+                    Edit
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Upcoming Interviews -->
+
+<div class="recruitment-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>Upcoming Interviews</h3>
+
+            <p>
+                Interviews scheduled for the coming days.
+            </p>
+
+        </div>
+
+        <a href="#" class="recruitment-view-all">
+            View Calendar
+        </a>
+
+    </div>
+
+
+    <div class="upcoming-interviews">
+
+
+        <div class="upcoming-day">
+
+            <div class="upcoming-date">
+
+                <strong>30</strong>
+                <span>JUL</span>
+
+            </div>
+
+
+            <div>
+
+                <strong>Olivia Lewis</strong>
+
+                <span>
+                    Data Analyst Intern · 10:00 AM
+                </span>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+        </div>
+
+
+        <div class="upcoming-day">
+
+            <div class="upcoming-date">
+
+                <strong>31</strong>
+                <span>JUL</span>
+
+            </div>
+
+
+            <div>
+
+                <strong>Robert Martin</strong>
+
+                <span>
+                    Software Developer · 02:00 PM
+                </span>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+        </div>
+
+
+        <div class="upcoming-day">
+
+            <div class="upcoming-date">
+
+                <strong>01</strong>
+                <span>AUG</span>
+
+            </div>
+
+
+            <div>
+
+                <strong>Sophia Taylor</strong>
+
+                <span>
+                    HR Executive · 11:30 AM
+                </span>
+
+            </div>
+
+
+            <span class="interview-status scheduled">
+                Scheduled
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

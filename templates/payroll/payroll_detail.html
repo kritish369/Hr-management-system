@@ -1,0 +1,380 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Payroll Details
+{% endblock %}
+
+{% block content %}
+
+<div class="payroll-page-header">
+
+    <div>
+
+        <h2>Payroll Details</h2>
+
+        <p>
+            Employee payroll information for July 2026.
+        </p>
+
+    </div>
+
+    <div class="payroll-actions">
+
+        <a href="#" class="btn-secondary">
+            Back to Payroll
+        </a>
+
+        <a href="#" class="btn-primary">
+            Download Payslip
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Employee Header -->
+
+<div class="payroll-card employee-payroll-header">
+
+    <div class="employee-large-info">
+
+        <div class="large-avatar">
+            JS
+        </div>
+
+        <div>
+
+            <h3>John Smith</h3>
+
+            <p>
+                EMP001 · IT Department · Software Developer
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-detail-status">
+
+        <span class="status paid">
+            Paid
+        </span>
+
+        <small>
+            Paid on 31 July 2026
+        </small>
+
+    </div>
+
+</div>
+
+
+<!-- Payroll Information -->
+
+<div class="payroll-card payroll-info-card">
+
+    <div class="card-header">
+
+        <div>
+
+            <h3>Payroll Information</h3>
+
+            <p>Basic payroll information for this payment.</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-info-grid">
+
+        <div class="info-item">
+
+            <span>Payroll Period</span>
+
+            <strong>July 2026</strong>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <span>Payment Date</span>
+
+            <strong>31 July 2026</strong>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <span>Payment Method</span>
+
+            <strong>Bank Transfer</strong>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <span>Employee ID</span>
+
+            <strong>EMP001</strong>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Earnings and Deductions -->
+
+<div class="payroll-detail-grid">
+
+
+    <!-- Earnings -->
+
+    <div class="payroll-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Earnings</h3>
+
+                <p>Employee salary and additional earnings.</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="salary-detail-list">
+
+            <div class="salary-detail-row">
+
+                <span>Basic Salary</span>
+
+                <strong>£3,500.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-row">
+
+                <span>Housing Allowance</span>
+
+                <strong>£250.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-row">
+
+                <span>Transport Allowance</span>
+
+                <strong>£100.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-row">
+
+                <span>Performance Bonus</span>
+
+                <strong>£100.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-total">
+
+                <span>Gross Salary</span>
+
+                <strong>£3,950.00</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Deductions -->
+
+    <div class="payroll-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h3>Deductions</h3>
+
+                <p>Applicable salary deductions.</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="salary-detail-list">
+
+            <div class="salary-detail-row">
+
+                <span>Tax</span>
+
+                <strong>£450.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-row">
+
+                <span>Social Security</span>
+
+                <strong>£180.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-row">
+
+                <span>Insurance</span>
+
+                <strong>£100.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-row">
+
+                <span>Other Deductions</span>
+
+                <strong>£100.00</strong>
+
+            </div>
+
+
+            <div class="salary-detail-total deduction-total">
+
+                <span>Total Deductions</span>
+
+                <strong>£830.00</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Net Salary -->
+
+<div class="payroll-card net-salary-card">
+
+    <div>
+
+        <span>Net Salary</span>
+
+        <h2>£3,120.00</h2>
+
+        <p>
+            Final amount paid to the employee after deductions.
+        </p>
+
+    </div>
+
+
+    <div class="net-salary-icon">
+        💰
+    </div>
+
+</div>
+
+
+<!-- Payment Information -->
+
+<div class="payroll-card payment-info-card">
+
+    <div class="card-header">
+
+        <div>
+
+            <h3>Payment Information</h3>
+
+            <p>Information about the salary payment.</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="payment-grid">
+
+        <div class="info-item">
+
+            <span>Payment Status</span>
+
+            <strong class="payment-success">
+                Paid
+            </strong>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <span>Payment Date</span>
+
+            <strong>
+                31 July 2026
+            </strong>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <span>Payment Method</span>
+
+            <strong>
+                Bank Transfer
+            </strong>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <span>Transaction Reference</span>
+
+            <strong>
+                PAY-JUL-EMP001
+            </strong>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Notes -->
+
+<div class="payroll-card payroll-notes">
+
+    <h3>Payroll Notes</h3>
+
+    <p>
+        Salary processed successfully for July 2026.
+        No outstanding payroll issues were reported for this employee.
+    </p>
+
+</div>
+
+{% endblock %}

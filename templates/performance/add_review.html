@@ -1,0 +1,648 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Add Performance Review
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Reviews / Add Review
+        </div>
+
+        <h2>Start Performance Review</h2>
+
+        <p>
+            Create a performance review for an employee.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            ← Back to Reviews
+        </a>
+
+    </div>
+
+</div>
+
+
+<div class="performance-card review-form-card">
+
+    <div class="performance-form-heading">
+
+        <div>
+
+            <h3>Performance Review</h3>
+
+            <p>
+                Enter the review information and evaluation criteria.
+            </p>
+
+        </div>
+
+        <span class="required-note">
+            * Required fields
+        </span>
+
+    </div>
+
+
+    <form>
+
+
+        <!-- Employee Information -->
+
+        <div class="performance-form-section">
+
+            <h4>Employee Information</h4>
+
+            <div class="performance-form-grid">
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Employee <span>*</span>
+                    </label>
+
+                    <select required>
+
+                        <option value="">
+                            Select employee
+                        </option>
+
+                        <option>
+                            James Anderson - EMP-001
+                        </option>
+
+                        <option>
+                            Sarah Wilson - EMP-002
+                        </option>
+
+                        <option>
+                            Michael Brown - EMP-003
+                        </option>
+
+                        <option>
+                            Emma Miller - EMP-004
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Reviewer <span>*</span>
+                    </label>
+
+                    <select required>
+
+                        <option value="">
+                            Select reviewer
+                        </option>
+
+                        <option>
+                            John Smith
+                        </option>
+
+                        <option>
+                            Emily Johnson
+                        </option>
+
+                        <option>
+                            David Wilson
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Department
+                    </label>
+
+                    <select>
+
+                        <option>
+                            Information Technology
+                        </option>
+
+                        <option>
+                            Human Resources
+                        </option>
+
+                        <option>
+                            Finance
+                        </option>
+
+                        <option>
+                            Marketing
+                        </option>
+
+                        <option>
+                            Operations
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Review Type <span>*</span>
+                    </label>
+
+                    <select required>
+
+                        <option value="">
+                            Select review type
+                        </option>
+
+                        <option>
+                            Annual Review
+                        </option>
+
+                        <option>
+                            Quarterly Review
+                        </option>
+
+                        <option>
+                            Probation Review
+                        </option>
+
+                        <option>
+                            Promotion Review
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Review Period -->
+
+        <div class="performance-form-section">
+
+            <h4>Review Period</h4>
+
+            <div class="performance-form-grid">
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Start Date <span>*</span>
+                    </label>
+
+                    <input
+                        type="date"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        End Date <span>*</span>
+                    </label>
+
+                    <input
+                        type="date"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Review Date
+                    </label>
+
+                    <input
+                        type="date"
+                    >
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Due Date <span>*</span>
+                    </label>
+
+                    <input
+                        type="date"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Evaluation Criteria -->
+
+        <div class="performance-form-section">
+
+            <h4>Evaluation Criteria</h4>
+
+            <p class="form-section-description">
+                Rate the employee from 1 to 5 based on each performance area.
+            </p>
+
+
+            <div class="review-rating-form">
+
+
+                <div class="review-rating-row">
+
+                    <div>
+
+                        <strong>Technical Skills</strong>
+
+                        <span>
+                            Technical knowledge and job expertise
+                        </span>
+
+                    </div>
+
+                    <select>
+
+                        <option>Not Rated</option>
+                        <option>1 - Poor</option>
+                        <option>2 - Needs Improvement</option>
+                        <option>3 - Meets Expectations</option>
+                        <option>4 - Very Good</option>
+                        <option>5 - Excellent</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="review-rating-row">
+
+                    <div>
+
+                        <strong>Communication</strong>
+
+                        <span>
+                            Verbal and written communication skills
+                        </span>
+
+                    </div>
+
+                    <select>
+
+                        <option>Not Rated</option>
+                        <option>1 - Poor</option>
+                        <option>2 - Needs Improvement</option>
+                        <option>3 - Meets Expectations</option>
+                        <option>4 - Very Good</option>
+                        <option>5 - Excellent</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="review-rating-row">
+
+                    <div>
+
+                        <strong>Teamwork</strong>
+
+                        <span>
+                            Collaboration and relationship with colleagues
+                        </span>
+
+                    </div>
+
+                    <select>
+
+                        <option>Not Rated</option>
+                        <option>1 - Poor</option>
+                        <option>2 - Needs Improvement</option>
+                        <option>3 - Meets Expectations</option>
+                        <option>4 - Very Good</option>
+                        <option>5 - Excellent</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="review-rating-row">
+
+                    <div>
+
+                        <strong>Problem Solving</strong>
+
+                        <span>
+                            Ability to identify and solve problems
+                        </span>
+
+                    </div>
+
+                    <select>
+
+                        <option>Not Rated</option>
+                        <option>1 - Poor</option>
+                        <option>2 - Needs Improvement</option>
+                        <option>3 - Meets Expectations</option>
+                        <option>4 - Very Good</option>
+                        <option>5 - Excellent</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="review-rating-row">
+
+                    <div>
+
+                        <strong>Leadership</strong>
+
+                        <span>
+                            Leadership, initiative and ownership
+                        </span>
+
+                    </div>
+
+                    <select>
+
+                        <option>Not Rated</option>
+                        <option>1 - Poor</option>
+                        <option>2 - Needs Improvement</option>
+                        <option>3 - Meets Expectations</option>
+                        <option>4 - Very Good</option>
+                        <option>5 - Excellent</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="review-rating-row">
+
+                    <div>
+
+                        <strong>Time Management</strong>
+
+                        <span>
+                            Ability to manage tasks and deadlines
+                        </span>
+
+                    </div>
+
+                    <select>
+
+                        <option>Not Rated</option>
+                        <option>1 - Poor</option>
+                        <option>2 - Needs Improvement</option>
+                        <option>3 - Meets Expectations</option>
+                        <option>4 - Very Good</option>
+                        <option>5 - Excellent</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Overall Performance -->
+
+        <div class="performance-form-section">
+
+            <h4>Overall Performance</h4>
+
+            <div class="performance-form-grid">
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Overall Rating <span>*</span>
+                    </label>
+
+                    <select required>
+
+                        <option value="">
+                            Select overall rating
+                        </option>
+
+                        <option>
+                            1 - Poor
+                        </option>
+
+                        <option>
+                            2 - Needs Improvement
+                        </option>
+
+                        <option>
+                            3 - Meets Expectations
+                        </option>
+
+                        <option>
+                            4 - Very Good
+                        </option>
+
+                        <option>
+                            5 - Excellent
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Recommendation
+                    </label>
+
+                    <select>
+
+                        <option>
+                            Continue in Current Role
+                        </option>
+
+                        <option>
+                            Salary Increase
+                        </option>
+
+                        <option>
+                            Promotion
+                        </option>
+
+                        <option>
+                            Additional Training
+                        </option>
+
+                        <option>
+                            Performance Improvement Plan
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group full-width">
+
+                    <label>
+                        Overall Comments
+                    </label>
+
+                    <textarea
+                        rows="5"
+                        placeholder="Write an overall assessment of the employee's performance..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Strengths -->
+
+        <div class="performance-form-section">
+
+            <h4>Strengths & Development</h4>
+
+            <div class="performance-form-grid">
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Key Strengths
+                    </label>
+
+                    <textarea
+                        rows="5"
+                        placeholder="Describe the employee's main strengths..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Areas for Improvement
+                    </label>
+
+                    <textarea
+                        rows="5"
+                        placeholder="Describe areas where the employee can improve..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="performance-form-group full-width">
+
+                    <label>
+                        Development Plan
+                    </label>
+
+                    <textarea
+                        rows="5"
+                        placeholder="Describe recommended training, development or future goals..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Employee Response -->
+
+        <div class="performance-form-section">
+
+            <h4>Employee Response</h4>
+
+            <div class="performance-form-group">
+
+                <label>
+                    Employee Comments
+                </label>
+
+                <textarea
+                    rows="5"
+                    placeholder="Employee can add comments or response to the review..."
+                ></textarea>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer -->
+
+        <div class="performance-form-footer">
+
+            <a
+                href="#"
+                class="performance-btn-secondary"
+            >
+                Cancel
+            </a>
+
+            <button
+                type="button"
+                class="performance-btn-secondary"
+            >
+                Save Draft
+            </button>
+
+            <button
+                type="submit"
+                class="performance-btn-primary"
+            >
+                Start Review
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

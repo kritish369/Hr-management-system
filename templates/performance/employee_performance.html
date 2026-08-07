@@ -1,0 +1,770 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Employee Performance
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Employee Performance
+        </div>
+
+        <h2>Employee Performance</h2>
+
+        <p>
+            View an employee's complete performance profile and progress.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            ← Back
+        </a>
+
+        <a href="#" class="performance-btn-primary">
+            + Add Review
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Employee Profile -->
+
+<div class="employee-performance-profile">
+
+    <div class="employee-performance-avatar">
+        JA
+    </div>
+
+    <div class="employee-performance-info">
+
+        <h3>James Anderson</h3>
+
+        <p>Senior Software Developer · Information Technology</p>
+
+        <div class="employee-performance-meta">
+
+            <span>EMP-001</span>
+
+            <span>•</span>
+
+            <span>Manager: John Smith</span>
+
+            <span>•</span>
+
+            <span>Joined 12 March 2023</span>
+
+        </div>
+
+    </div>
+
+    <div class="employee-performance-status">
+
+        <span>Current Rating</span>
+
+        <strong>4.6 / 5</strong>
+
+        <small>Excellent</small>
+
+    </div>
+
+</div>
+
+
+<!-- Statistics -->
+
+<div class="performance-stats">
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ★
+        </div>
+
+        <div>
+
+            <p>Average Rating</p>
+
+            <h3>4.6</h3>
+
+            <span>Out of 5.0</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            🎯
+        </div>
+
+        <div>
+
+            <p>Active Goals</p>
+
+            <h3>5</h3>
+
+            <span>3 completed</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            📋
+        </div>
+
+        <div>
+
+            <p>Reviews</p>
+
+            <h3>7</h3>
+
+            <span>Since joining</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            💬
+        </div>
+
+        <div>
+
+            <p>Feedback</p>
+
+            <h3>18</h3>
+
+            <span>This year</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Main Performance Area -->
+
+<div class="employee-performance-grid">
+
+
+    <!-- Left -->
+
+    <div>
+
+
+        <!-- Current Goals -->
+
+        <div class="performance-card">
+
+            <div class="performance-card-header">
+
+                <div>
+
+                    <h3>Current Goals</h3>
+
+                    <p>
+                        Goals assigned for the current review cycle.
+                    </p>
+
+                </div>
+
+                <a href="#">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="employee-goals">
+
+
+                <div class="employee-goal">
+
+                    <div class="employee-goal-top">
+
+                        <div>
+
+                            <strong>
+                                Complete Django Certification
+                            </strong>
+
+                            <span>
+                                Professional Development
+                            </span>
+
+                        </div>
+
+                        <strong>100%</strong>
+
+                    </div>
+
+                    <div class="employee-goal-progress">
+
+                        <div>
+
+                            <div style="width: 100%;"></div>
+
+                        </div>
+
+                    </div>
+
+                    <small>
+                        Due: 30 Aug 2026
+                    </small>
+
+                </div>
+
+
+                <div class="employee-goal">
+
+                    <div class="employee-goal-top">
+
+                        <div>
+
+                            <strong>
+                                Improve Application Performance
+                            </strong>
+
+                            <span>
+                                Technical Performance
+                            </span>
+
+                        </div>
+
+                        <strong>75%</strong>
+
+                    </div>
+
+                    <div class="employee-goal-progress">
+
+                        <div>
+
+                            <div style="width: 75%;"></div>
+
+                        </div>
+
+                    </div>
+
+                    <small>
+                        Due: 15 Sep 2026
+                    </small>
+
+                </div>
+
+
+                <div class="employee-goal">
+
+                    <div class="employee-goal-top">
+
+                        <div>
+
+                            <strong>
+                                Mentor Junior Developers
+                            </strong>
+
+                            <span>
+                                Leadership
+                            </span>
+
+                        </div>
+
+                        <strong>60%</strong>
+
+                    </div>
+
+                    <div class="employee-goal-progress">
+
+                        <div>
+
+                            <div style="width: 60%;"></div>
+
+                        </div>
+
+                    </div>
+
+                    <small>
+                        Due: 30 Sep 2026
+                    </small>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- Recent Reviews -->
+
+        <div class="performance-card">
+
+            <div class="performance-card-header">
+
+                <div>
+
+                    <h3>Performance Reviews</h3>
+
+                    <p>
+                        Employee review history.
+                    </p>
+
+                </div>
+
+                <a href="#">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="employee-review-list">
+
+
+                <div class="employee-review-item">
+
+                    <div class="review-date-box">
+
+                        <strong>20</strong>
+
+                        <span>JUL</span>
+
+                    </div>
+
+                    <div class="employee-review-content">
+
+                        <strong>Annual Performance Review</strong>
+
+                        <span>
+                            Reviewer: John Smith
+                        </span>
+
+                        <small>
+                            Review period: Jan 2025 - Dec 2025
+                        </small>
+
+                    </div>
+
+                    <div class="employee-review-rating">
+
+                        <strong>4.6</strong>
+
+                        <span>Excellent</span>
+
+                    </div>
+
+                    <a href="#" class="performance-view">
+                        View
+                    </a>
+
+                </div>
+
+
+                <div class="employee-review-item">
+
+                    <div class="review-date-box">
+
+                        <strong>15</strong>
+
+                        <span>JAN</span>
+
+                    </div>
+
+                    <div class="employee-review-content">
+
+                        <strong>Quarterly Performance Review</strong>
+
+                        <span>
+                            Reviewer: John Smith
+                        </span>
+
+                        <small>
+                            Review period: Oct 2025 - Dec 2025
+                        </small>
+
+                    </div>
+
+                    <div class="employee-review-rating">
+
+                        <strong>4.4</strong>
+
+                        <span>Good</span>
+
+                    </div>
+
+                    <a href="#" class="performance-view">
+                        View
+                    </a>
+
+                </div>
+
+
+                <div class="employee-review-item">
+
+                    <div class="review-date-box">
+
+                        <strong>15</strong>
+
+                        <span>OCT</span>
+
+                    </div>
+
+                    <div class="employee-review-content">
+
+                        <strong>Quarterly Performance Review</strong>
+
+                        <span>
+                            Reviewer: John Smith
+                        </span>
+
+                        <small>
+                            Review period: Jul 2025 - Sep 2025
+                        </small>
+
+                    </div>
+
+                    <div class="employee-review-rating">
+
+                        <strong>4.5</strong>
+
+                        <span>Excellent</span>
+
+                    </div>
+
+                    <a href="#" class="performance-view">
+                        View
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- Feedback -->
+
+        <div class="performance-card">
+
+            <div class="performance-card-header">
+
+                <div>
+
+                    <h3>Recent Feedback</h3>
+
+                    <p>
+                        Latest feedback received by the employee.
+                    </p>
+
+                </div>
+
+                <a href="#">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="employee-feedback">
+
+
+                <div class="employee-feedback-item">
+
+                    <div class="feedback-person-avatar">
+                        JS
+                    </div>
+
+                    <div>
+
+                        <strong>John Smith</strong>
+
+                        <span class="feedback-type positive">
+                            Positive
+                        </span>
+
+                        <p>
+                            Excellent work on the recent application
+                            optimization project. Your technical
+                            problem-solving was outstanding.
+                        </p>
+
+                        <small>
+                            Today · 10:30 AM
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="employee-feedback-item">
+
+                    <div class="feedback-person-avatar">
+                        EJ
+                    </div>
+
+                    <div>
+
+                        <strong>Emily Johnson</strong>
+
+                        <span class="feedback-type recognition">
+                            Recognition
+                        </span>
+
+                        <p>
+                            Thank you for supporting the junior developers
+                            and helping the team complete the project.
+                        </p>
+
+                        <small>
+                            22 July 2026
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Right -->
+
+    <div>
+
+
+        <!-- Rating Summary -->
+
+        <div class="performance-card">
+
+            <div class="performance-card-header">
+
+                <div>
+
+                    <h3>Performance Rating</h3>
+
+                    <p>
+                        Current review cycle.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="employee-rating-summary">
+
+                <strong>4.6</strong>
+
+                <span>out of 5.0</span>
+
+                <div class="rating-stars">
+                    ★ ★ ★ ★ ★
+                </div>
+
+                <small>
+                    Excellent Performance
+                </small>
+
+            </div>
+
+
+            <div class="rating-breakdown">
+
+
+                <div>
+
+                    <span>Technical Skills</span>
+
+                    <div class="mini-rating-bar">
+                        <div style="width: 96%;"></div>
+                    </div>
+
+                    <strong>4.8</strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>Communication</span>
+
+                    <div class="mini-rating-bar">
+                        <div style="width: 90%;"></div>
+                    </div>
+
+                    <strong>4.5</strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>Teamwork</span>
+
+                    <div class="mini-rating-bar">
+                        <div style="width: 94%;"></div>
+                    </div>
+
+                    <strong>4.7</strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>Leadership</span>
+
+                    <div class="mini-rating-bar">
+                        <div style="width: 86%;"></div>
+                    </div>
+
+                    <strong>4.3</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Strengths -->
+
+        <div class="performance-card">
+
+            <div class="performance-card-header">
+
+                <div>
+
+                    <h3>Key Strengths</h3>
+
+                    <p>
+                        Areas where the employee performs strongly.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="strength-list">
+
+                <div class="strength-item">
+                    <span>✓</span>
+                    <strong>Technical expertise</strong>
+                </div>
+
+                <div class="strength-item">
+                    <span>✓</span>
+                    <strong>Problem solving</strong>
+                </div>
+
+                <div class="strength-item">
+                    <span>✓</span>
+                    <strong>Team collaboration</strong>
+                </div>
+
+                <div class="strength-item">
+                    <span>✓</span>
+                    <strong>Project ownership</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Development Areas -->
+
+        <div class="performance-card">
+
+            <div class="performance-card-header">
+
+                <div>
+
+                    <h3>Development Areas</h3>
+
+                    <p>
+                        Areas recommended for improvement.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="development-area-list">
+
+                <div class="development-area">
+
+                    <strong>Leadership</strong>
+
+                    <span>
+                        Improve delegation and team management skills.
+                    </span>
+
+                </div>
+
+
+                <div class="development-area">
+
+                    <strong>Presentation Skills</strong>
+
+                    <span>
+                        Improve confidence when presenting technical ideas.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Next Review -->
+
+        <div class="performance-card next-review-card">
+
+            <span>Next Performance Review</span>
+
+            <strong>20 July 2027</strong>
+
+            <small>
+                Annual performance review
+            </small>
+
+            <a href="#" class="performance-btn-secondary">
+                Schedule Review
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

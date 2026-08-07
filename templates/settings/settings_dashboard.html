@@ -1,0 +1,364 @@
+{% extends 'base.html' %}
+
+{% block title %}
+System Settings
+{% endblock %}
+
+{% block content %}
+
+<div class="settings-page-header">
+
+    <div>
+
+        <div class="settings-breadcrumb">
+            Settings / System Settings
+        </div>
+
+        <h2>System Settings</h2>
+
+        <p>
+            Manage your HR system configuration and preferences.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Settings Overview -->
+
+<div class="settings-overview">
+
+    <div class="settings-overview-card">
+
+        <div class="settings-overview-icon">
+            🏢
+        </div>
+
+        <div>
+
+            <span>Company</span>
+
+            <strong>Company Information</strong>
+
+            <small>
+                Manage company details and branding.
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="settings-overview-card">
+
+        <div class="settings-overview-icon">
+            👥
+        </div>
+
+        <div>
+
+            <span>Access Control</span>
+
+            <strong>Users & Roles</strong>
+
+            <small>
+                Manage users, roles and permissions.
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="settings-overview-card">
+
+        <div class="settings-overview-icon">
+            🏖️
+        </div>
+
+        <div>
+
+            <span>Leave</span>
+
+            <strong>Leave Settings</strong>
+
+            <small>
+                Configure leave types and policies.
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="settings-overview-card">
+
+        <div class="settings-overview-icon">
+            🕐
+        </div>
+
+        <div>
+
+            <span>Attendance</span>
+
+            <strong>Attendance Settings</strong>
+
+            <small>
+                Configure working hours and attendance.
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Settings Categories -->
+
+<div class="settings-section">
+
+    <div class="settings-section-heading">
+
+        <div>
+
+            <h3>Configuration</h3>
+
+            <p>
+                Configure different areas of your HR management system.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="settings-grid">
+
+
+        <!-- Company -->
+
+        <a href="#" class="settings-card">
+
+            <div class="settings-card-icon">
+                🏢
+            </div>
+
+            <div class="settings-card-content">
+
+                <h4>Company Settings</h4>
+
+                <p>
+                    Update company name, contact information,
+                    address, logo and other organisation details.
+                </p>
+
+                <span class="settings-card-link">
+                    Manage Company →
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- Users -->
+
+        <a href="#" class="settings-card">
+
+            <div class="settings-card-icon">
+                👤
+            </div>
+
+            <div class="settings-card-content">
+
+                <h4>Users & Roles</h4>
+
+                <p>
+                    Manage system users, roles, access levels
+                    and permissions.
+                </p>
+
+                <span class="settings-card-link">
+                    Manage Access →
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- Leave -->
+
+        <a href="#" class="settings-card">
+
+            <div class="settings-card-icon">
+                🏖️
+            </div>
+
+            <div class="settings-card-content">
+
+                <h4>Leave Settings</h4>
+
+                <p>
+                    Configure leave types, allowances,
+                    approval rules and carry-forward policies.
+                </p>
+
+                <span class="settings-card-link">
+                    Configure Leave →
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- Attendance -->
+
+        <a href="#" class="settings-card">
+
+            <div class="settings-card-icon">
+                🕐
+            </div>
+
+            <div class="settings-card-content">
+
+                <h4>Attendance Settings</h4>
+
+                <p>
+                    Configure working hours, weekends,
+                    overtime and attendance rules.
+                </p>
+
+                <span class="settings-card-link">
+                    Configure Attendance →
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- Payroll -->
+
+        <a href="#" class="settings-card">
+
+            <div class="settings-card-icon">
+                💰
+            </div>
+
+            <div class="settings-card-content">
+
+                <h4>Payroll Settings</h4>
+
+                <p>
+                    Configure salary components, pay periods,
+                    deductions and payroll rules.
+                </p>
+
+                <span class="settings-card-link">
+                    Configure Payroll →
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- Preferences -->
+
+        <a href="#" class="settings-card">
+
+            <div class="settings-card-icon">
+                ⚙️
+            </div>
+
+            <div class="settings-card-content">
+
+                <h4>System Preferences</h4>
+
+                <p>
+                    Manage timezone, date format, notifications
+                    and general system preferences.
+                </p>
+
+                <span class="settings-card-link">
+                    Manage Preferences →
+                </span>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- System Information -->
+
+<div class="settings-section">
+
+    <div class="settings-section-heading">
+
+        <div>
+
+            <h3>System Information</h3>
+
+            <p>
+                Information about your HR management system.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="system-information-card">
+
+
+        <div class="system-info-item">
+
+            <span>System Name</span>
+
+            <strong>HR Management System</strong>
+
+        </div>
+
+
+        <div class="system-info-item">
+
+            <span>Version</span>
+
+            <strong>1.0.0</strong>
+
+        </div>
+
+
+        <div class="system-info-item">
+
+            <span>Environment</span>
+
+            <strong class="system-status">
+                ● Production
+            </strong>
+
+        </div>
+
+
+        <div class="system-info-item">
+
+            <span>Last Updated</span>
+
+            <strong>29 July 2026</strong>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+{% endblock %}

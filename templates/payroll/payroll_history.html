@@ -1,0 +1,451 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Payroll History
+{% endblock %}
+
+{% block content %}
+
+<div class="payroll-page-header">
+
+    <div>
+
+        <h2>Payroll History</h2>
+
+        <p>
+            View previous payroll periods and payment records.
+        </p>
+
+    </div>
+
+    <div class="payroll-actions">
+
+        <a href="#" class="btn-secondary">
+            Export History
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- History Summary -->
+
+<div class="payroll-stats">
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">📅</div>
+
+        <div>
+
+            <p>Payroll Periods</p>
+
+            <h3>12</h3>
+
+            <span>Last 12 months</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">💰</div>
+
+        <div>
+
+            <p>Annual Payroll</p>
+
+            <h3>£985,420</h3>
+
+            <span>Current year</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">👥</div>
+
+        <div>
+
+            <p>Average Employees</p>
+
+            <h3>145</h3>
+
+            <span>Per month</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">✓</div>
+
+        <div>
+
+            <p>Completed Payrolls</p>
+
+            <h3>11</h3>
+
+            <span class="positive">Successfully processed</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="payroll-card payroll-filter-card">
+
+    <div class="payroll-filters">
+
+        <div class="search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search payroll..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>2026</option>
+            <option>2025</option>
+            <option>2024</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Departments</option>
+            <option>Human Resources</option>
+            <option>IT Department</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Completed</option>
+            <option>Pending</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+
+<!-- History Table -->
+
+<div class="payroll-card payroll-list-card">
+
+    <div class="table-container">
+
+        <table class="payroll-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Payroll Period</th>
+
+                    <th>Payment Date</th>
+
+                    <th>Employees</th>
+
+                    <th>Gross Payroll</th>
+
+                    <th>Deductions</th>
+
+                    <th>Net Payroll</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+
+                    <td>
+                        <strong>July 2026</strong>
+                    </td>
+
+                    <td>31 July 2026</td>
+
+                    <td>150</td>
+
+                    <td>£98,130</td>
+
+                    <td>£12,680</td>
+
+                    <td>
+                        <strong>£85,450</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">
+                            Completed
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <strong>June 2026</strong>
+                    </td>
+
+                    <td>30 June 2026</td>
+
+                    <td>149</td>
+
+                    <td>£96,850</td>
+
+                    <td>£12,420</td>
+
+                    <td>
+                        <strong>£84,430</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">
+                            Completed
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <strong>May 2026</strong>
+                    </td>
+
+                    <td>31 May 2026</td>
+
+                    <td>148</td>
+
+                    <td>£95,420</td>
+
+                    <td>£12,150</td>
+
+                    <td>
+                        <strong>£83,270</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">
+                            Completed
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <strong>April 2026</strong>
+                    </td>
+
+                    <td>30 April 2026</td>
+
+                    <td>147</td>
+
+                    <td>£94,800</td>
+
+                    <td>£11,980</td>
+
+                    <td>
+                        <strong>£82,820</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">
+                            Completed
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <strong>March 2026</strong>
+                    </td>
+
+                    <td>31 March 2026</td>
+
+                    <td>146</td>
+
+                    <td>£93,950</td>
+
+                    <td>£11,760</td>
+
+                    <td>
+                        <strong>£82,190</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">
+                            Completed
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <strong>February 2026</strong>
+                    </td>
+
+                    <td>28 February 2026</td>
+
+                    <td>145</td>
+
+                    <td>£92,700</td>
+
+                    <td>£11,540</td>
+
+                    <td>
+                        <strong>£81,160</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">
+                            Completed
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <strong>January 2026</strong>
+                    </td>
+
+                    <td>31 January 2026</td>
+
+                    <td>144</td>
+
+                    <td>£91,850</td>
+
+                    <td>£11,320</td>
+
+                    <td>
+                        <strong>£80,530</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">
+                            Completed
+                        </span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">
+                            View
+                        </a>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <div class="payroll-pagination">
+
+        <span>
+            Showing 7 of 12 payroll periods
+        </span>
+
+        <div class="pagination-buttons">
+
+            <button disabled>‹</button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>›</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

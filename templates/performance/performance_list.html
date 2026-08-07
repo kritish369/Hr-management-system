@@ -1,0 +1,609 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Performance Reviews
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Reviews
+        </div>
+
+        <h2>Performance Reviews</h2>
+
+        <p>
+            Manage employee performance reviews and evaluation cycles.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            Export
+        </a>
+
+        <a href="#" class="performance-btn-primary">
+            + Start Review
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Statistics -->
+
+<div class="performance-stats">
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            📋
+        </div>
+
+        <div>
+
+            <p>Total Reviews</p>
+
+            <h3>156</h3>
+
+            <span>Current cycle</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ✓
+        </div>
+
+        <div>
+
+            <p>Completed</p>
+
+            <h3>98</h3>
+
+            <span>63% completed</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ⏳
+        </div>
+
+        <div>
+
+            <p>In Progress</p>
+
+            <h3>35</h3>
+
+            <span>22% of reviews</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            !
+        </div>
+
+        <div>
+
+            <p>Pending</p>
+
+            <h3>23</h3>
+
+            <span>Not started</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="performance-card performance-filter-card">
+
+    <div class="performance-filters">
+
+        <div class="performance-search">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search employee..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>All Departments</option>
+            <option>IT</option>
+            <option>Human Resources</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+            <option>Operations</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Review Types</option>
+            <option>Annual Review</option>
+            <option>Quarterly Review</option>
+            <option>Probation Review</option>
+            <option>Promotion Review</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Completed</option>
+            <option>In Progress</option>
+            <option>Pending</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+
+<!-- Review Table -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Employee Reviews</h3>
+
+            <p>
+                Current performance review cycle.
+            </p>
+
+        </div>
+
+        <span class="performance-result-count">
+            156 Reviews
+        </span>
+
+    </div>
+
+
+    <div class="performance-table-wrapper">
+
+        <table class="performance-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Employee</th>
+                    <th>Department</th>
+                    <th>Review Type</th>
+                    <th>Reviewer</th>
+                    <th>Due Date</th>
+                    <th>Rating</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                JA
+                            </div>
+
+                            <div>
+
+                                <strong>James Anderson</strong>
+
+                                <span>EMP-001</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>IT</td>
+
+                    <td>Annual Review</td>
+
+                    <td>John Smith</td>
+
+                    <td>02 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-rating">
+                            4.6 / 5
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <span class="review-status completed">
+                            Completed
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>Sarah Wilson</strong>
+
+                                <span>EMP-002</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>IT</td>
+
+                    <td>Annual Review</td>
+
+                    <td>John Smith</td>
+
+                    <td>04 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-rating">
+                            —
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <span class="review-status progress-review">
+                            In Progress
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            Continue
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>Michael Brown</strong>
+
+                                <span>EMP-003</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Human Resources</td>
+
+                    <td>Quarterly Review</td>
+
+                    <td>Emily Johnson</td>
+
+                    <td>06 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-rating">
+                            4.2 / 5
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <span class="review-status completed">
+                            Completed
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                EM
+                            </div>
+
+                            <div>
+
+                                <strong>Emma Miller</strong>
+
+                                <span>EMP-004</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Finance</td>
+
+                    <td>Annual Review</td>
+
+                    <td>David Wilson</td>
+
+                    <td>09 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-rating">
+                            —
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <span class="review-status pending-review">
+                            Pending
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            Start
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                DW
+                            </div>
+
+                            <div>
+
+                                <strong>Daniel Wilson</strong>
+
+                                <span>EMP-005</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Marketing</td>
+
+                    <td>Promotion Review</td>
+
+                    <td>Sarah Williams</td>
+
+                    <td>11 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-rating">
+                            4.8 / 5
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <span class="review-status completed">
+                            Completed
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                OL
+                            </div>
+
+                            <div>
+
+                                <strong>Olivia Lewis</strong>
+
+                                <span>EMP-006</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Operations</td>
+
+                    <td>Probation Review</td>
+
+                    <td>Robert Taylor</td>
+
+                    <td>13 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-rating">
+                            —
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <span class="review-status pending-review">
+                            Pending
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            Start
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- Pagination -->
+
+    <div class="performance-pagination">
+
+        <span>
+            Showing 1–6 of 156 reviews
+        </span>
+
+        <div>
+
+            <button disabled>
+                ‹
+            </button>
+
+            <button class="active">
+                1
+            </button>
+
+            <button>
+                2
+            </button>
+
+            <button>
+                3
+            </button>
+
+            <button>
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

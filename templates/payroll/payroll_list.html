@@ -1,0 +1,501 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Payroll List
+{% endblock %}
+
+{% block content %}
+
+<div class="payroll-page-header">
+
+    <div>
+        <h2>Payroll</h2>
+        <p>View and manage employee payroll records.</p>
+    </div>
+
+    <div class="payroll-actions">
+        <a href="#" class="btn-secondary">Export</a>
+        <a href="#" class="btn-primary">Generate Payroll</a>
+    </div>
+
+</div>
+
+
+<!-- Payroll Summary -->
+
+<div class="payroll-stats">
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">💰</div>
+
+        <div>
+            <p>Total Payroll</p>
+            <h3>£85,450</h3>
+            <span>July 2026</span>
+        </div>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">👥</div>
+
+        <div>
+            <p>Employees</p>
+            <h3>150</h3>
+            <span>Active employees</span>
+        </div>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">✓</div>
+
+        <div>
+            <p>Paid</p>
+            <h3>142</h3>
+            <span class="positive">Completed</span>
+        </div>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <div class="stat-icon">⏳</div>
+
+        <div>
+            <p>Pending</p>
+            <h3>8</h3>
+            <span class="warning-text">Needs attention</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="payroll-card payroll-filter-card">
+
+    <div class="filter-header">
+
+        <div>
+            <h3>Payroll Records</h3>
+            <p>Search and filter employee payroll records.</p>
+        </div>
+
+    </div>
+
+
+    <div class="payroll-filters">
+
+        <div class="search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search employee..."
+            >
+
+        </div>
+
+
+        <select>
+            <option>All Departments</option>
+            <option>Human Resources</option>
+            <option>IT Department</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+        </select>
+
+
+        <select>
+            <option>July 2026</option>
+            <option>June 2026</option>
+            <option>May 2026</option>
+            <option>April 2026</option>
+        </select>
+
+
+        <select>
+            <option>All Status</option>
+            <option>Paid</option>
+            <option>Pending</option>
+        </select>
+
+    </div>
+
+</div>
+
+
+<!-- Payroll Table -->
+
+<div class="payroll-card payroll-list-card">
+
+    <div class="table-container">
+
+        <table class="payroll-table payroll-list-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        <input type="checkbox">
+                    </th>
+
+                    <th>Employee</th>
+
+                    <th>Department</th>
+
+                    <th>Basic Salary</th>
+
+                    <th>Allowances</th>
+
+                    <th>Deductions</th>
+
+                    <th>Net Salary</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <!-- Employee 1 -->
+
+                <tr>
+
+                    <td>
+                        <input type="checkbox">
+                    </td>
+
+                    <td>
+
+                        <div class="employee-info">
+
+                            <div class="employee-avatar">
+                                JS
+                            </div>
+
+                            <div>
+                                <strong>John Smith</strong>
+                                <small>EMP001</small>
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>IT Department</td>
+
+                    <td>£3,500</td>
+
+                    <td>£450</td>
+
+                    <td>£830</td>
+
+                    <td>
+                        <strong>£3,120</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">Paid</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">View</a>
+                    </td>
+
+                </tr>
+
+
+                <!-- Employee 2 -->
+
+                <tr>
+
+                    <td>
+                        <input type="checkbox">
+                    </td>
+
+                    <td>
+
+                        <div class="employee-info">
+
+                            <div class="employee-avatar">
+                                EW
+                            </div>
+
+                            <div>
+                                <strong>Emma Wilson</strong>
+                                <small>EMP002</small>
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Human Resources</td>
+
+                    <td>£3,200</td>
+
+                    <td>£350</td>
+
+                    <td>£660</td>
+
+                    <td>
+                        <strong>£2,890</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">Paid</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">View</a>
+                    </td>
+
+                </tr>
+
+
+                <!-- Employee 3 -->
+
+                <tr>
+
+                    <td>
+                        <input type="checkbox">
+                    </td>
+
+                    <td>
+
+                        <div class="employee-info">
+
+                            <div class="employee-avatar">
+                                MJ
+                            </div>
+
+                            <div>
+                                <strong>Michael Jones</strong>
+                                <small>EMP003</small>
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Finance</td>
+
+                    <td>£2,900</td>
+
+                    <td>£300</td>
+
+                    <td>£640</td>
+
+                    <td>
+                        <strong>£2,560</strong>
+                    </td>
+
+                    <td>
+                        <span class="status pending">Pending</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">View</a>
+                    </td>
+
+                </tr>
+
+
+                <!-- Employee 4 -->
+
+                <tr>
+
+                    <td>
+                        <input type="checkbox">
+                    </td>
+
+                    <td>
+
+                        <div class="employee-info">
+
+                            <div class="employee-avatar">
+                                SB
+                            </div>
+
+                            <div>
+                                <strong>Sarah Brown</strong>
+                                <small>EMP004</small>
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Marketing</td>
+
+                    <td>£3,800</td>
+
+                    <td>£500</td>
+
+                    <td>£890</td>
+
+                    <td>
+                        <strong>£3,410</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">Paid</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">View</a>
+                    </td>
+
+                </tr>
+
+
+                <!-- Employee 5 -->
+
+                <tr>
+
+                    <td>
+                        <input type="checkbox">
+                    </td>
+
+                    <td>
+
+                        <div class="employee-info">
+
+                            <div class="employee-avatar">
+                                RK
+                            </div>
+
+                            <div>
+                                <strong>Robert King</strong>
+                                <small>EMP005</small>
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>IT Department</td>
+
+                    <td>£3,100</td>
+
+                    <td>£400</td>
+
+                    <td>£710</td>
+
+                    <td>
+                        <strong>£2,790</strong>
+                    </td>
+
+                    <td>
+                        <span class="status pending">Pending</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">View</a>
+                    </td>
+
+                </tr>
+
+
+                <!-- Employee 6 -->
+
+                <tr>
+
+                    <td>
+                        <input type="checkbox">
+                    </td>
+
+                    <td>
+
+                        <div class="employee-info">
+
+                            <div class="employee-avatar">
+                                AL
+                            </div>
+
+                            <div>
+                                <strong>Anna Lewis</strong>
+                                <small>EMP006</small>
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Finance</td>
+
+                    <td>£3,600</td>
+
+                    <td>£420</td>
+
+                    <td>£790</td>
+
+                    <td>
+                        <strong>£3,230</strong>
+                    </td>
+
+                    <td>
+                        <span class="status paid">Paid</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="table-action">View</a>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- Pagination -->
+
+    <div class="payroll-pagination">
+
+        <span>
+            Showing 1–6 of 150 employees
+        </span>
+
+        <div class="pagination-buttons">
+
+            <button disabled>‹</button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <button>4</button>
+
+            <button>5</button>
+
+            <button>›</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

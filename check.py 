@@ -1,0 +1,4 @@
+from core.models import Employee
+employees = Employee.objects.all()
+employee = employees.filter(employee_id=request.POST.get("employee_id")).first()
+print(employee)

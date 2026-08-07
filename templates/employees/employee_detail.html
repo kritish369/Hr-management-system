@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Employee Details
+{% endblock %}
+
+{% block content %}
+
+<div class="employee-header">
+
+    <div>
+        <h2>Employee Profile</h2>
+        <p>View employee information.</p>
+    </div>
+
+    <div>
+
+        <a href="#" class="btn-primary-custom">
+            <i class="bi bi-pencil-square"></i>
+            Edit
+        </a>
+
+        <button class="btn-danger-custom">
+            <i class="bi bi-trash-fill"></i>
+            Delete
+        </button>
+
+    </div>
+
+</div>
+
+
+<div class="profile-container">
+
+    <div class="profile-card">
+
+        {% if employee.profile_picture %}
+        <img src="{{ employee.profile_picture.url }}" alt="Employee">
+        {% else %}
+        <img src="https://i.pravatar.cc/300?u={{ employee.id }}" alt="Employee">
+        {% endif %}
+
+        <h3>{{ employee.first_name }} {{ employee.last_name }}</h3>
+
+        <p>{{ employee.position }}</p>
+
+        {% if employee.status == "Active" %}
+        <span class="status active">Active</span>
+        {% elif employee.status == "Probation" %}
+        <span class="status leave-status">Probation</span>
+        {% else %}
+        <span class="status danger-status">Inactive</span>
+        {% endif %}
+
+    </div>
+
+
+
+    <div class="details-card">
+
+        <h4>Personal Information</h4>
+
+        <div class="details-grid">
+
+            <div>
+                <label>Employee ID</label>
+                <p>{{ employee.employee_id }}</p>
+            </div>
+
+            <div>
+                <label>Department</label>
+                <p>{{ employee.department }}</p>
+            </div>
+
+            <div>
+                <label>Email</label>
+                <p>{{ employee.email }}</p>
+            </div>
+
+            <div>
+                <label>Phone</label>
+                <p>{{ employee.phone_number }}</p>
+            </div>
+
+            <div>
+                <label>Gender</label>
+                <p>{{ employee.gender }}</p>
+            </div>
+
+            <div>
+                <label>Date of Birth</label>
+                <p>{{ employee.date_of_birth }}</p>
+            </div>
+
+            <div>
+                <label>Joining Date</label>
+                <p>{{ employee.joining_date }}</p>
+            </div>
+
+            <div>
+                <label>Salary</label>
+                <p>£{{ employee.salary|floatformat:2 }}</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <h4>Address</h4>
+
+        <p>
+            {{ employee.address }}
+           
+        </p>
+
+    </div>
+
+</div>
+
+{% endblock %}

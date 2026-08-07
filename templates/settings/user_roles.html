@@ -1,0 +1,610 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Users & Roles
+{% endblock %}
+
+{% block content %}
+
+<div class="settings-page-header">
+
+    <div>
+
+        <div class="settings-breadcrumb">
+            Settings / Users & Roles
+        </div>
+
+        <h2>Users & Roles</h2>
+
+        <p>
+            Manage system users, roles and access permissions.
+        </p>
+
+    </div>
+
+    <div class="settings-actions">
+
+        <a href="#" class="settings-btn-primary">
+            + Add User
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Statistics -->
+
+<div class="user-role-stats">
+
+    <div class="user-role-stat-card">
+
+        <span>Total Users</span>
+
+        <strong>48</strong>
+
+        <small>System users</small>
+
+    </div>
+
+
+    <div class="user-role-stat-card">
+
+        <span>Active Users</span>
+
+        <strong>43</strong>
+
+        <small>Currently active</small>
+
+    </div>
+
+
+    <div class="user-role-stat-card">
+
+        <span>Administrators</span>
+
+        <strong>3</strong>
+
+        <small>Full system access</small>
+
+    </div>
+
+
+    <div class="user-role-stat-card">
+
+        <span>Pending</span>
+
+        <strong>2</strong>
+
+        <small>Awaiting activation</small>
+
+    </div>
+
+</div>
+
+
+<!-- Search and Filters -->
+
+<div class="settings-card user-management-card">
+
+    <div class="user-management-toolbar">
+
+        <div class="settings-search">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                placeholder="Search users..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>All Roles</option>
+            <option>Administrator</option>
+            <option>HR Manager</option>
+            <option>HR Staff</option>
+            <option>Manager</option>
+            <option>Employee</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Active</option>
+            <option>Inactive</option>
+            <option>Pending</option>
+
+        </select>
+
+    </div>
+
+
+    <!-- Users Table -->
+
+    <div class="users-table-wrapper">
+
+        <table class="users-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>User</th>
+                    <th>Employee ID</th>
+                    <th>Role</th>
+                    <th>Department</th>
+                    <th>Status</th>
+                    <th>Last Login</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="user-table-profile">
+
+                            <div class="user-table-avatar">
+                                JS
+                            </div>
+
+                            <div>
+
+                                <strong>John Smith</strong>
+
+                                <span>
+                                    john.smith@company.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>EMP-001</td>
+
+                    <td>
+                        <span class="role-badge admin">
+                            Administrator
+                        </span>
+                    </td>
+
+                    <td>Administration</td>
+
+                    <td>
+                        <span class="user-status active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>Today, 08:45</td>
+
+                    <td>
+                        <a href="#" class="user-action">
+                            Manage
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="user-table-profile">
+
+                            <div class="user-table-avatar">
+                                EJ
+                            </div>
+
+                            <div>
+
+                                <strong>Emily Johnson</strong>
+
+                                <span>
+                                    emily.johnson@company.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>EMP-002</td>
+
+                    <td>
+                        <span class="role-badge hr-manager">
+                            HR Manager
+                        </span>
+                    </td>
+
+                    <td>Human Resources</td>
+
+                    <td>
+                        <span class="user-status active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>Today, 09:12</td>
+
+                    <td>
+                        <a href="#" class="user-action">
+                            Manage
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="user-table-profile">
+
+                            <div class="user-table-avatar">
+                                DW
+                            </div>
+
+                            <div>
+
+                                <strong>David Wilson</strong>
+
+                                <span>
+                                    david.wilson@company.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>EMP-003</td>
+
+                    <td>
+                        <span class="role-badge manager">
+                            Manager
+                        </span>
+                    </td>
+
+                    <td>Information Technology</td>
+
+                    <td>
+                        <span class="user-status active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>Yesterday, 16:30</td>
+
+                    <td>
+                        <a href="#" class="user-action">
+                            Manage
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="user-table-profile">
+
+                            <div class="user-table-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>Sarah Wilson</strong>
+
+                                <span>
+                                    sarah.wilson@company.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>EMP-004</td>
+
+                    <td>
+                        <span class="role-badge employee">
+                            Employee
+                        </span>
+                    </td>
+
+                    <td>Finance</td>
+
+                    <td>
+                        <span class="user-status active">
+                            Active
+                        </span>
+                    </td>
+
+                    <td>Yesterday, 14:20</td>
+
+                    <td>
+                        <a href="#" class="user-action">
+                            Manage
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="user-table-profile">
+
+                            <div class="user-table-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>Michael Brown</strong>
+
+                                <span>
+                                    michael.brown@company.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>EMP-005</td>
+
+                    <td>
+                        <span class="role-badge hr-staff">
+                            HR Staff
+                        </span>
+                    </td>
+
+                    <td>Human Resources</td>
+
+                    <td>
+                        <span class="user-status pending">
+                            Pending
+                        </span>
+                    </td>
+
+                    <td>Never</td>
+
+                    <td>
+                        <a href="#" class="user-action">
+                            Manage
+                        </a>
+                    </td>
+
+                </tr>
+
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- Pagination -->
+
+    <div class="users-pagination">
+
+        <span>
+            Showing 1–5 of 48 users
+        </span>
+
+        <div>
+
+            <button>←</button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <button>4</button>
+
+            <button>→</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Roles -->
+
+<div class="settings-section">
+
+    <div class="settings-section-heading">
+
+        <div>
+
+            <h3>System Roles</h3>
+
+            <p>
+                Roles determine what users can access within the HR system.
+            </p>
+
+        </div>
+
+        <a href="#" class="settings-btn-secondary">
+            + Create Role
+        </a>
+
+    </div>
+
+
+    <div class="roles-grid">
+
+
+        <div class="role-card">
+
+            <div class="role-card-header">
+
+                <div class="role-card-icon">
+                    🛡️
+                </div>
+
+                <span class="role-user-count">
+                    3 Users
+                </span>
+
+            </div>
+
+            <h4>Administrator</h4>
+
+            <p>
+                Full access to all system modules and settings.
+            </p>
+
+            <a href="#">
+                Manage Permissions →
+            </a>
+
+        </div>
+
+
+        <div class="role-card">
+
+            <div class="role-card-header">
+
+                <div class="role-card-icon">
+                    👥
+                </div>
+
+                <span class="role-user-count">
+                    2 Users
+                </span>
+
+            </div>
+
+            <h4>HR Manager</h4>
+
+            <p>
+                Manage employees, payroll, leave, recruitment and HR operations.
+            </p>
+
+            <a href="#">
+                Manage Permissions →
+            </a>
+
+        </div>
+
+
+        <div class="role-card">
+
+            <div class="role-card-header">
+
+                <div class="role-card-icon">
+                    📋
+                </div>
+
+                <span class="role-user-count">
+                    4 Users
+                </span>
+
+            </div>
+
+            <h4>HR Staff</h4>
+
+            <p>
+                Access daily HR operations with limited administrative permissions.
+            </p>
+
+            <a href="#">
+                Manage Permissions →
+            </a>
+
+        </div>
+
+
+        <div class="role-card">
+
+            <div class="role-card-header">
+
+                <div class="role-card-icon">
+                    👔
+                </div>
+
+                <span class="role-user-count">
+                    8 Users
+                </span>
+
+            </div>
+
+            <h4>Manager</h4>
+
+            <p>
+                Manage team attendance, leave requests and performance reviews.
+            </p>
+
+            <a href="#">
+                Manage Permissions →
+            </a>
+
+        </div>
+
+
+        <div class="role-card">
+
+            <div class="role-card-header">
+
+                <div class="role-card-icon">
+                    👤
+                </div>
+
+                <span class="role-user-count">
+                    31 Users
+                </span>
+
+            </div>
+
+            <h4>Employee</h4>
+
+            <p>
+                Access personal information, attendance, leave and payslips.
+            </p>
+
+            <a href="#">
+                Manage Permissions →
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+{% endblock %}

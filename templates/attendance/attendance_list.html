@@ -1,0 +1,224 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Attendance
+{% endblock %}
+
+{% block content %}
+
+<div class="attendance-header">
+
+    <div>
+
+        <h2>Attendance</h2>
+
+        <p>Track and manage employee attendance.</p>
+
+    </div>
+
+    <a href="{% url 'check_in' %}" class="btn-primary-custom">
+
+        <i class="bi bi-calendar-plus"></i>
+
+        Mark Attendance
+
+    </a>
+
+</div>
+
+
+<div class="attendance-stats">
+
+    <div class="attendance-card present">
+
+        <i class="bi bi-check-circle-fill"></i>
+
+        <div>
+
+            <h3>132</h3>
+
+            <p>Present</p>
+
+        </div>
+
+    </div>
+
+    <div class="attendance-card late">
+
+        <i class="bi bi-clock-fill"></i>
+
+        <div>
+
+            <h3>6</h3>
+
+            <p>Late</p>
+
+        </div>
+
+    </div>
+
+    <div class="attendance-card leave">
+
+        <i class="bi bi-airplane-fill"></i>
+
+        <div>
+
+            <h3>4</h3>
+
+            <p>On Leave</p>
+
+        </div>
+
+    </div>
+
+    <div class="attendance-card absent">
+
+        <i class="bi bi-x-circle-fill"></i>
+
+        <div>
+
+            <h3>8</h3>
+
+            <p>Absent</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="attendance-toolbar">
+
+    <div class="attendance-search">
+
+        <i class="bi bi-search"></i>
+
+        <input type="text" placeholder="Search employee...">
+
+    </div>
+
+    <input type="date">
+
+</div>
+
+
+<div class="card-box">
+
+<table class="attendance-table">
+
+<thead>
+
+<tr>
+
+<th>Employee</th>
+
+<th>Department</th>
+
+<th>Check In</th>
+
+<th>Check Out</th>
+
+<th>Working Hours</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>John Smith</td>
+
+<td>IT</td>
+
+<td>09:02 AM</td>
+
+<td>05:31 PM</td>
+
+<td>8h 29m</td>
+
+<td><span class="status active">Present</span></td>
+
+<td>
+
+<button class="action-btn view">
+<i class="bi bi-eye-fill"></i>
+</button>
+
+<button class="action-btn edit">
+<i class="bi bi-pencil-fill"></i>
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Emma Wilson</td>
+
+<td>HR</td>
+
+<td>09:18 AM</td>
+
+<td>05:20 PM</td>
+
+<td>8h 02m</td>
+
+<td><span class="status leave-status">Late</span></td>
+
+<td>
+
+<button class="action-btn view">
+<i class="bi bi-eye-fill"></i>
+</button>
+
+<button class="action-btn edit">
+<i class="bi bi-pencil-fill"></i>
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>David Brown</td>
+
+<td>Finance</td>
+
+<td>-</td>
+
+<td>-</td>
+
+<td>-</td>
+
+<td><span class="status danger-status">Absent</span></td>
+
+<td>
+
+<button class="action-btn view">
+<i class="bi bi-eye-fill"></i>
+</button>
+
+<button class="action-btn edit">
+<i class="bi bi-pencil-fill"></i>
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

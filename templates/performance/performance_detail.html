@@ -1,0 +1,621 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Performance Review Details
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Reviews / James Anderson
+        </div>
+
+        <h2>Performance Review Details</h2>
+
+        <p>
+            Review employee performance, ratings, goals and feedback.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            ← Back
+        </a>
+
+        <button class="performance-btn-primary">
+            Edit Review
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Employee Header -->
+
+<div class="performance-employee-profile">
+
+    <div class="large-performance-avatar">
+        JA
+    </div>
+
+    <div class="employee-profile-info">
+
+        <h3>James Anderson</h3>
+
+        <p>Senior Software Developer · IT Department</p>
+
+        <div class="employee-profile-meta">
+
+            <span>EMP-001</span>
+            <span>•</span>
+            <span>Joined 12 March 2023</span>
+            <span>•</span>
+            <span>Reviewer: John Smith</span>
+
+        </div>
+
+    </div>
+
+    <div class="profile-rating">
+
+        <span>Overall Rating</span>
+
+        <strong>4.6</strong>
+
+        <small>Excellent</small>
+
+    </div>
+
+</div>
+
+
+<!-- Review Overview -->
+
+<div class="performance-detail-grid">
+
+    <div class="performance-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Review Overview</h3>
+
+                <p>Current performance review information.</p>
+
+            </div>
+
+            <span class="review-status completed">
+                Completed
+            </span>
+
+        </div>
+
+
+        <div class="review-overview-grid">
+
+            <div class="overview-item">
+
+                <span>Review Type</span>
+                <strong>Annual Review</strong>
+
+            </div>
+
+            <div class="overview-item">
+
+                <span>Review Period</span>
+                <strong>Jan - Dec 2025</strong>
+
+            </div>
+
+            <div class="overview-item">
+
+                <span>Review Date</span>
+                <strong>20 July 2026</strong>
+
+            </div>
+
+            <div class="overview-item">
+
+                <span>Reviewer</span>
+                <strong>John Smith</strong>
+
+            </div>
+
+            <div class="overview-item">
+
+                <span>Department</span>
+                <strong>Information Technology</strong>
+
+            </div>
+
+            <div class="overview-item">
+
+                <span>Next Review</span>
+                <strong>July 2027</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Overall Rating -->
+
+    <div class="performance-card overall-rating-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Overall Performance</h3>
+
+                <p>Final performance rating.</p>
+
+            </div>
+
+        </div>
+
+        <div class="overall-rating">
+
+            <strong>4.6</strong>
+
+            <span>/ 5.0</span>
+
+        </div>
+
+        <div class="rating-stars">
+            ★ ★ ★ ★ ★
+        </div>
+
+        <p class="rating-description">
+            Excellent performance. Consistently exceeds expectations.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Performance Competencies -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Performance Evaluation</h3>
+
+            <p>
+                Ratings based on key performance competencies.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="competency-list">
+
+
+        <div class="competency-item">
+
+            <div class="competency-info">
+
+                <strong>Technical Knowledge</strong>
+
+                <span>
+                    Demonstrates strong technical expertise.
+                </span>
+
+            </div>
+
+            <div class="competency-rating">
+
+                <div class="competency-bar">
+
+                    <div
+                        class="competency-fill"
+                        style="width: 96%;"
+                    ></div>
+
+                </div>
+
+                <strong>4.8</strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="competency-item">
+
+            <div class="competency-info">
+
+                <strong>Communication</strong>
+
+                <span>
+                    Communicates clearly with team members.
+                </span>
+
+            </div>
+
+            <div class="competency-rating">
+
+                <div class="competency-bar">
+
+                    <div
+                        class="competency-fill"
+                        style="width: 90%;"
+                    ></div>
+
+                </div>
+
+                <strong>4.5</strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="competency-item">
+
+            <div class="competency-info">
+
+                <strong>Teamwork</strong>
+
+                <span>
+                    Works effectively with colleagues.
+                </span>
+
+            </div>
+
+            <div class="competency-rating">
+
+                <div class="competency-bar">
+
+                    <div
+                        class="competency-fill"
+                        style="width: 94%;"
+                    ></div>
+
+                </div>
+
+                <strong>4.7</strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="competency-item">
+
+            <div class="competency-info">
+
+                <strong>Problem Solving</strong>
+
+                <span>
+                    Handles complex problems effectively.
+                </span>
+
+            </div>
+
+            <div class="competency-rating">
+
+                <div class="competency-bar">
+
+                    <div
+                        class="competency-fill"
+                        style="width: 92%;"
+                    ></div>
+
+                </div>
+
+                <strong>4.6</strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="competency-item">
+
+            <div class="competency-info">
+
+                <strong>Leadership</strong>
+
+                <span>
+                    Demonstrates leadership within the development team.
+                </span>
+
+            </div>
+
+            <div class="competency-rating">
+
+                <div class="competency-bar">
+
+                    <div
+                        class="competency-fill"
+                        style="width: 86%;"
+                    ></div>
+
+                </div>
+
+                <strong>4.3</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Goals -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Performance Goals</h3>
+
+            <p>
+                Goals assigned during the review period.
+            </p>
+
+        </div>
+
+        <a href="#">
+            View All Goals
+        </a>
+
+    </div>
+
+
+    <div class="detail-goals-list">
+
+
+        <div class="detail-goal-item">
+
+            <div class="goal-check completed">
+                ✓
+            </div>
+
+            <div class="detail-goal-content">
+
+                <strong>Complete Django certification</strong>
+
+                <span>
+                    Professional Development
+                </span>
+
+            </div>
+
+            <div class="goal-progress">
+
+                <strong>100%</strong>
+
+                <span class="goal-completed">
+                    Completed
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="detail-goal-item">
+
+            <div class="goal-check completed">
+                ✓
+            </div>
+
+            <div class="detail-goal-content">
+
+                <strong>Improve application performance</strong>
+
+                <span>
+                    Technical Performance
+                </span>
+
+            </div>
+
+            <div class="goal-progress">
+
+                <strong>95%</strong>
+
+                <span class="goal-completed">
+                    Completed
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="detail-goal-item">
+
+            <div class="goal-check completed">
+                ✓
+            </div>
+
+            <div class="detail-goal-content">
+
+                <strong>Mentor junior developers</strong>
+
+                <span>
+                    Leadership
+                </span>
+
+            </div>
+
+            <div class="goal-progress">
+
+                <strong>90%</strong>
+
+                <span class="goal-completed">
+                    Completed
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Feedback -->
+
+<div class="performance-detail-grid">
+
+    <div class="performance-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Manager Feedback</h3>
+
+                <p>Feedback from the reviewer.</p>
+
+            </div>
+
+        </div>
+
+        <div class="feedback-box">
+
+            <p>
+                James has consistently demonstrated excellent technical
+                skills and strong problem-solving abilities. He has made
+                significant contributions to several important projects
+                and has also helped junior members of the team.
+            </p>
+
+            <strong>— John Smith, Engineering Manager</strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Employee Comments</h3>
+
+                <p>Employee response to the review.</p>
+
+            </div>
+
+        </div>
+
+        <div class="feedback-box">
+
+            <p>
+                I appreciate the feedback and opportunities provided during
+                this review period. I would like to continue improving my
+                leadership and technical skills.
+            </p>
+
+            <strong>— James Anderson</strong>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Development Plan -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Development Plan</h3>
+
+            <p>
+                Recommended development areas for the next review period.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="development-plan">
+
+        <div class="development-item">
+
+            <div class="development-icon">
+                📚
+            </div>
+
+            <div>
+
+                <strong>Advanced Leadership Training</strong>
+
+                <span>
+                    Develop leadership and team management skills.
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="development-item">
+
+            <div class="development-icon">
+                💻
+            </div>
+
+            <div>
+
+                <strong>Cloud Architecture Certification</strong>
+
+                <span>
+                    Improve cloud architecture and deployment knowledge.
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="performance-form-footer">
+
+    <a href="#" class="performance-btn-secondary">
+        Back to Reviews
+    </a>
+
+    <button class="performance-btn-primary">
+        Edit Review
+    </button>
+
+</div>
+
+{% endblock %}

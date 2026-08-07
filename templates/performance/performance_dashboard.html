@@ -1,0 +1,678 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Performance Management
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Dashboard
+        </div>
+
+        <h2>Performance Management</h2>
+
+        <p>
+            Monitor employee performance, goals, reviews and feedback.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            View Reports
+        </a>
+
+        <a href="#" class="performance-btn-primary">
+            + Start Review
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Statistics -->
+
+<div class="performance-stats">
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            👥
+        </div>
+
+        <div>
+
+            <p>Total Employees</p>
+
+            <h3>156</h3>
+
+            <span>Active employees</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ✓
+        </div>
+
+        <div>
+
+            <p>Reviews Completed</p>
+
+            <h3>98</h3>
+
+            <span>63% completed</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            🎯
+        </div>
+
+        <div>
+
+            <p>Active Goals</p>
+
+            <h3>214</h3>
+
+            <span>Across all departments</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ⏳
+        </div>
+
+        <div>
+
+            <p>Pending Reviews</p>
+
+            <h3>58</h3>
+
+            <span>Require attention</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Review Progress -->
+
+<div class="performance-dashboard-grid">
+
+    <div class="performance-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Performance Review Progress</h3>
+
+                <p>Current review cycle</p>
+
+            </div>
+
+            <a href="#">
+                View All
+            </a>
+
+        </div>
+
+
+        <div class="review-progress">
+
+            <div class="progress-item">
+
+                <div class="progress-info">
+
+                    <span>Completed</span>
+
+                    <strong>98</strong>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress-fill completed"
+                        style="width: 63%;"
+                    ></div>
+
+                </div>
+
+                <small>63% of employees</small>
+
+            </div>
+
+
+            <div class="progress-item">
+
+                <div class="progress-info">
+
+                    <span>In Progress</span>
+
+                    <strong>35</strong>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress-fill progress"
+                        style="width: 22%;"
+                    ></div>
+
+                </div>
+
+                <small>22% of employees</small>
+
+            </div>
+
+
+            <div class="progress-item">
+
+                <div class="progress-info">
+
+                    <span>Not Started</span>
+
+                    <strong>23</strong>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress-fill pending"
+                        style="width: 15%;"
+                    ></div>
+
+                </div>
+
+                <small>15% of employees</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Performance Distribution -->
+
+    <div class="performance-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Performance Distribution</h3>
+
+                <p>Overall employee ratings</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="performance-distribution">
+
+            <div class="rating-row">
+
+                <div class="rating-label">
+                    <span>Excellent</span>
+                    <strong>28</strong>
+                </div>
+
+                <div class="rating-bar">
+
+                    <div
+                        class="rating-fill excellent"
+                        style="width: 72%;"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="rating-row">
+
+                <div class="rating-label">
+                    <span>Good</span>
+                    <strong>54</strong>
+                </div>
+
+                <div class="rating-bar">
+
+                    <div
+                        class="rating-fill good"
+                        style="width: 85%;"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="rating-row">
+
+                <div class="rating-label">
+                    <span>Average</span>
+                    <strong>38</strong>
+                </div>
+
+                <div class="rating-bar">
+
+                    <div
+                        class="rating-fill average"
+                        style="width: 60%;"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="rating-row">
+
+                <div class="rating-label">
+                    <span>Needs Improvement</span>
+                    <strong>13</strong>
+                </div>
+
+                <div class="rating-bar">
+
+                    <div
+                        class="rating-fill needs-improvement"
+                        style="width: 25%;"
+                    ></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Upcoming Reviews -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Upcoming Performance Reviews</h3>
+
+            <p>Employees whose reviews are due soon.</p>
+
+        </div>
+
+        <a href="#">
+            View All Reviews
+        </a>
+
+    </div>
+
+
+    <div class="performance-table-wrapper">
+
+        <table class="performance-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Employee</th>
+                    <th>Department</th>
+                    <th>Review Type</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                JA
+                            </div>
+
+                            <div>
+
+                                <strong>James Anderson</strong>
+
+                                <span>EMP-001</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>IT</td>
+
+                    <td>Annual Review</td>
+
+                    <td>02 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-status pending">
+                            Pending
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            Review
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>Sarah Wilson</strong>
+
+                                <span>EMP-002</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>IT</td>
+
+                    <td>Annual Review</td>
+
+                    <td>04 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-status progress-status">
+                            In Progress
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            Continue
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>Michael Brown</strong>
+
+                                <span>EMP-003</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Human Resources</td>
+
+                    <td>Quarterly Review</td>
+
+                    <td>06 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-status pending">
+                            Pending
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            Review
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="performance-employee">
+
+                            <div class="performance-avatar">
+                                EM
+                            </div>
+
+                            <div>
+
+                                <strong>Emma Miller</strong>
+
+                                <span>EMP-004</span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>Finance</td>
+
+                    <td>Annual Review</td>
+
+                    <td>09 Aug 2026</td>
+
+                    <td>
+
+                        <span class="performance-status pending">
+                            Pending
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <a href="#" class="performance-view">
+                            Review
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+<!-- Recent Activity -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Recent Performance Activity</h3>
+
+            <p>Latest performance management activities.</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-activity-list">
+
+
+        <div class="performance-activity-item">
+
+            <div class="activity-icon completed">
+                ✓
+            </div>
+
+            <div>
+
+                <strong>Performance review completed</strong>
+
+                <span>
+                    James Anderson · Software Developer
+                </span>
+
+                <small>
+                    Today · 10:30 AM
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="performance-activity-item">
+
+            <div class="activity-icon goal">
+                🎯
+            </div>
+
+            <div>
+
+                <strong>New goal added</strong>
+
+                <span>
+                    Sarah Wilson · Complete advanced Django training
+                </span>
+
+                <small>
+                    Today · 09:15 AM
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="performance-activity-item">
+
+            <div class="activity-icon feedback">
+                💬
+            </div>
+
+            <div>
+
+                <strong>Feedback submitted</strong>
+
+                <span>
+                    Michael Brown · Quarterly performance feedback
+                </span>
+
+                <small>
+                    Yesterday · 04:20 PM
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="performance-activity-item">
+
+            <div class="activity-icon goal">
+                🎯
+            </div>
+
+            <div>
+
+                <strong>Goal marked as completed</strong>
+
+                <span>
+                    Emma Miller · Complete financial analysis project
+                </span>
+
+                <small>
+                    Yesterday · 02:45 PM
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

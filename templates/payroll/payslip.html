@@ -1,0 +1,250 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Payslip
+{% endblock %}
+
+{% block content %}
+
+<div class="payroll-page-header">
+
+    <div>
+        <h2>Payslip</h2>
+        <p>Employee salary statement for July 2026.</p>
+    </div>
+
+    <div class="payroll-actions">
+
+        <a href="#" class="btn-secondary">
+            Back
+        </a>
+
+        <button class="btn-primary">
+            Print Payslip
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Payslip -->
+
+<div class="payslip-wrapper">
+
+    <div class="payslip">
+
+        <!-- Header -->
+
+        <div class="payslip-header">
+
+            <div>
+
+                <h1>HR Management System</h1>
+
+                <p>
+                    Employee Salary Statement
+                </p>
+
+            </div>
+
+            <div class="payslip-period">
+
+                <span>PAYSLIP</span>
+
+                <strong>JULY 2026</strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- Employee Details -->
+
+        <div class="payslip-employee">
+
+            <div>
+
+                <span>Employee Name</span>
+                <strong>John Smith</strong>
+
+            </div>
+
+            <div>
+
+                <span>Employee ID</span>
+                <strong>EMP001</strong>
+
+            </div>
+
+            <div>
+
+                <span>Department</span>
+                <strong>IT Department</strong>
+
+            </div>
+
+            <div>
+
+                <span>Position</span>
+                <strong>Software Developer</strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- Earnings / Deductions -->
+
+        <div class="payslip-columns">
+
+            <div class="payslip-section">
+
+                <h3>Earnings</h3>
+
+                <div class="payslip-row">
+
+                    <span>Basic Salary</span>
+                    <strong>£3,500.00</strong>
+
+                </div>
+
+                <div class="payslip-row">
+
+                    <span>Housing Allowance</span>
+                    <strong>£250.00</strong>
+
+                </div>
+
+                <div class="payslip-row">
+
+                    <span>Transport Allowance</span>
+                    <strong>£100.00</strong>
+
+                </div>
+
+                <div class="payslip-row">
+
+                    <span>Performance Bonus</span>
+                    <strong>£100.00</strong>
+
+                </div>
+
+                <div class="payslip-total">
+
+                    <span>Gross Salary</span>
+                    <strong>£3,950.00</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="payslip-section">
+
+                <h3>Deductions</h3>
+
+                <div class="payslip-row">
+
+                    <span>Tax</span>
+                    <strong>£450.00</strong>
+
+                </div>
+
+                <div class="payslip-row">
+
+                    <span>Social Security</span>
+                    <strong>£180.00</strong>
+
+                </div>
+
+                <div class="payslip-row">
+
+                    <span>Insurance</span>
+                    <strong>£100.00</strong>
+
+                </div>
+
+                <div class="payslip-row">
+
+                    <span>Other Deductions</span>
+                    <strong>£100.00</strong>
+
+                </div>
+
+                <div class="payslip-total deduction-payslip">
+
+                    <span>Total Deductions</span>
+                    <strong>£830.00</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Net Salary -->
+
+        <div class="payslip-net">
+
+            <div>
+
+                <span>NET SALARY</span>
+
+                <strong>£3,120.00</strong>
+
+            </div>
+
+            <div>
+
+                <span>Payment Date</span>
+
+                <strong>31 July 2026</strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- Payment Details -->
+
+        <div class="payslip-payment">
+
+            <div>
+
+                <span>Payment Method</span>
+                <strong>Bank Transfer</strong>
+
+            </div>
+
+            <div>
+
+                <span>Payment Status</span>
+                <strong class="payment-success">Paid</strong>
+
+            </div>
+
+            <div>
+
+                <span>Transaction Reference</span>
+                <strong>PAY-JUL-EMP001</strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="payslip-footer">
+
+            <p>
+                This payslip is generated electronically by the HR Management System.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

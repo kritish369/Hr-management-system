@@ -1,0 +1,504 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Schedule Interview
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+
+        <div class="recruitment-breadcrumb">
+            Recruitment / Interviews / Schedule Interview
+        </div>
+
+        <h2>Schedule Interview</h2>
+
+        <p>
+            Schedule an interview with a candidate.
+        </p>
+
+    </div>
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            Cancel
+        </a>
+
+        <button class="recruitment-btn-primary">
+            Schedule Interview
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Candidate Information -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Candidate Information</h3>
+
+        <p>
+            Select the candidate and position for this interview.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-grid">
+
+        <div class="recruitment-form-group">
+
+            <label>Candidate <span>*</span></label>
+
+            <select>
+
+                <option>Select Candidate</option>
+                <option>James Anderson</option>
+                <option>Sarah Wilson</option>
+                <option>Michael Brown</option>
+                <option>Emma Miller</option>
+                <option>Daniel Wilson</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Job Position <span>*</span></label>
+
+            <select>
+
+                <option>Select Job</option>
+                <option>Software Developer</option>
+                <option>HR Executive</option>
+                <option>Financial Analyst</option>
+                <option>Marketing Specialist</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Interview Type <span>*</span></label>
+
+            <select>
+
+                <option>Select Interview Type</option>
+                <option>Phone Screening</option>
+                <option>Technical Interview</option>
+                <option>HR Interview</option>
+                <option>Final Interview</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Interview Round</label>
+
+            <select>
+
+                <option>Round 1</option>
+                <option>Round 2</option>
+                <option>Round 3</option>
+                <option>Final Round</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Date and Time -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Date & Time</h3>
+
+        <p>
+            Select when the interview will take place.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-grid">
+
+        <div class="recruitment-form-group">
+
+            <label>Interview Date <span>*</span></label>
+
+            <input type="date">
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Start Time <span>*</span></label>
+
+            <input type="time">
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>End Time <span>*</span></label>
+
+            <input type="time">
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Time Zone</label>
+
+            <select>
+
+                <option>Asia/Kathmandu (NPT)</option>
+                <option>Asia/Kolkata (IST)</option>
+                <option>Europe/London (GMT)</option>
+                <option>UTC</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Interview Method -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Interview Method</h3>
+
+        <p>
+            Choose how the interview will be conducted.
+        </p>
+
+    </div>
+
+
+    <div class="interview-method-options">
+
+        <label class="interview-method-option">
+
+            <input
+                type="radio"
+                name="interview_method"
+                checked
+            >
+
+            <div class="method-option-content">
+
+                <div class="method-icon">
+                    💻
+                </div>
+
+                <div>
+
+                    <strong>Online Meeting</strong>
+
+                    <span>
+                        Conduct through Google Meet, Zoom or Teams.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </label>
+
+
+        <label class="interview-method-option">
+
+            <input
+                type="radio"
+                name="interview_method"
+            >
+
+            <div class="method-option-content">
+
+                <div class="method-icon">
+                    🏢
+                </div>
+
+                <div>
+
+                    <strong>In Person</strong>
+
+                    <span>
+                        Candidate attends the interview at the office.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </label>
+
+
+        <label class="interview-method-option">
+
+            <input
+                type="radio"
+                name="interview_method"
+            >
+
+            <div class="method-option-content">
+
+                <div class="method-icon">
+                    📞
+                </div>
+
+                <div>
+
+                    <strong>Phone Call</strong>
+
+                    <span>
+                        Interview conducted through a phone call.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </label>
+
+    </div>
+
+</div>
+
+
+<!-- Location -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Location / Meeting Details</h3>
+
+        <p>
+            Provide the location or online meeting information.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-grid">
+
+        <div class="recruitment-form-group">
+
+            <label>Meeting Platform</label>
+
+            <select>
+
+                <option>Google Meet</option>
+                <option>Zoom</option>
+                <option>Microsoft Teams</option>
+                <option>Other</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Meeting Link</label>
+
+            <input
+                type="url"
+                placeholder="https://meet.google.com/..."
+            >
+
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-form-group full-width">
+
+        <label>Location / Room</label>
+
+        <input
+            type="text"
+            placeholder="e.g. Meeting Room A, Kathmandu Office"
+        >
+
+    </div>
+
+</div>
+
+
+<!-- Interview Panel -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Interview Panel</h3>
+
+        <p>
+            Select the employees who will conduct the interview.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-grid">
+
+        <div class="recruitment-form-group">
+
+            <label>Primary Interviewer <span>*</span></label>
+
+            <select>
+
+                <option>Select Interviewer</option>
+                <option>John Smith</option>
+                <option>Emily Johnson</option>
+                <option>David Wilson</option>
+                <option>Sarah Williams</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Additional Interviewer</label>
+
+            <select>
+
+                <option>Select Interviewer</option>
+                <option>John Smith</option>
+                <option>Emily Johnson</option>
+                <option>David Wilson</option>
+                <option>Sarah Williams</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Interview Notes -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Interview Details</h3>
+
+        <p>
+            Add instructions or notes for the candidate and interviewers.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-group full-width">
+
+        <label>Interview Instructions</label>
+
+        <textarea
+            rows="5"
+            placeholder="Enter instructions for the candidate..."
+        ></textarea>
+
+    </div>
+
+
+    <div class="recruitment-form-group full-width">
+
+        <label>Internal Notes</label>
+
+        <textarea
+            rows="5"
+            placeholder="Internal notes for interviewers..."
+        ></textarea>
+
+    </div>
+
+</div>
+
+
+<!-- Notification -->
+
+<div class="recruitment-form-card interview-notification-card">
+
+    <div class="notification-check">
+
+        <input
+            type="checkbox"
+            id="send_notification"
+            checked
+        >
+
+        <div>
+
+            <label for="send_notification">
+                Send interview notification
+            </label>
+
+            <p>
+                Send an email notification to the candidate and interviewers
+                after the interview is scheduled.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+
+<div class="recruitment-form-footer">
+
+    <a href="#" class="recruitment-btn-secondary">
+        Cancel
+    </a>
+
+    <button class="recruitment-btn-draft">
+        Save as Draft
+    </button>
+
+    <button class="recruitment-btn-primary">
+        Schedule Interview
+    </button>
+
+</div>
+
+{% endblock %}

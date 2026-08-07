@@ -1,0 +1,854 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Performance History
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Performance History
+        </div>
+
+        <h2>Performance History</h2>
+
+        <p>
+            View historical performance reviews, ratings and feedback.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            ← Back
+        </a>
+
+        <a href="#" class="performance-btn-primary">
+            + Add Review
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="performance-card history-filter-card">
+
+    <div class="history-filter-header">
+
+        <div>
+
+            <h3>Performance Records</h3>
+
+            <p>
+                Filter performance history by employee, department or year.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="history-filters">
+
+        <div class="performance-form-group">
+
+            <label>Employee</label>
+
+            <select>
+
+                <option>All Employees</option>
+                <option>James Anderson</option>
+                <option>Sarah Wilson</option>
+                <option>Michael Brown</option>
+                <option>Emma Miller</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="performance-form-group">
+
+            <label>Department</label>
+
+            <select>
+
+                <option>All Departments</option>
+                <option>Information Technology</option>
+                <option>Human Resources</option>
+                <option>Finance</option>
+                <option>Marketing</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="performance-form-group">
+
+            <label>Review Type</label>
+
+            <select>
+
+                <option>All Types</option>
+                <option>Annual Review</option>
+                <option>Quarterly Review</option>
+                <option>Probation Review</option>
+                <option>Promotion Review</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="performance-form-group">
+
+            <label>Year</label>
+
+            <select>
+
+                <option>2026</option>
+                <option>2025</option>
+                <option>2024</option>
+                <option>2023</option>
+
+            </select>
+
+        </div>
+
+
+        <button class="history-filter-button">
+            Apply Filters
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- History Table -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Review History</h3>
+
+            <p>
+                Complete record of employee performance reviews.
+            </p>
+
+        </div>
+
+        <span class="history-record-count">
+            24 Records
+        </span>
+
+    </div>
+
+
+    <div class="performance-table-wrapper">
+
+        <table class="performance-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Employee</th>
+
+                    <th>Review Type</th>
+
+                    <th>Review Period</th>
+
+                    <th>Reviewer</th>
+
+                    <th>Rating</th>
+
+                    <th>Result</th>
+
+                    <th>Date</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="history-employee">
+
+                            <div class="history-avatar">
+                                JA
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    James Anderson
+                                </strong>
+
+                                <span>
+                                    EMP-001
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Annual Review
+                    </td>
+
+
+                    <td>
+                        Jan 2025 - Dec 2025
+                    </td>
+
+
+                    <td>
+                        John Smith
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-rating">
+                            ★ 4.6
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-result excellent">
+                            Excellent
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        20 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="history-employee">
+
+                            <div class="history-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Sarah Wilson
+                                </strong>
+
+                                <span>
+                                    EMP-002
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Quarterly Review
+                    </td>
+
+
+                    <td>
+                        Oct 2025 - Dec 2025
+                    </td>
+
+
+                    <td>
+                        Emily Johnson
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-rating">
+                            ★ 4.2
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-result good">
+                            Good
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        15 Jan 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="history-employee">
+
+                            <div class="history-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Michael Brown
+                                </strong>
+
+                                <span>
+                                    EMP-003
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Annual Review
+                    </td>
+
+
+                    <td>
+                        Jan 2025 - Dec 2025
+                    </td>
+
+
+                    <td>
+                        John Smith
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-rating">
+                            ★ 3.8
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-result average">
+                            Meets Expectations
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        18 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="history-employee">
+
+                            <div class="history-avatar">
+                                EM
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Emma Miller
+                                </strong>
+
+                                <span>
+                                    EMP-004
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Promotion Review
+                    </td>
+
+
+                    <td>
+                        Jan 2026 - Jun 2026
+                    </td>
+
+
+                    <td>
+                        David Wilson
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-rating">
+                            ★ 4.8
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-result excellent">
+                            Excellent
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        10 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="history-employee">
+
+                            <div class="history-avatar">
+                                DW
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Daniel Wilson
+                                </strong>
+
+                                <span>
+                                    EMP-005
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Probation Review
+                    </td>
+
+
+                    <td>
+                        Apr 2026 - Jun 2026
+                    </td>
+
+
+                    <td>
+                        John Smith
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-rating">
+                            ★ 3.5
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="history-result average">
+                            Meets Expectations
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        05 Jul 2026
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="history-view">
+                            View
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- Pagination -->
+
+    <div class="history-pagination">
+
+        <span>
+            Showing 1–5 of 24 records
+        </span>
+
+        <div>
+
+            <button>
+                ←
+            </button>
+
+            <button class="active">
+                1
+            </button>
+
+            <button>
+                2
+            </button>
+
+            <button>
+                3
+            </button>
+
+            <button>
+                4
+            </button>
+
+            <button>
+                5
+            </button>
+
+            <button>
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Performance Trends -->
+
+<div class="performance-history-grid">
+
+
+    <!-- Rating Trend -->
+
+    <div class="performance-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Performance Trend</h3>
+
+                <p>
+                    Average employee rating over time.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="performance-chart-placeholder">
+
+            <div class="chart-y-axis">
+
+                <span>5.0</span>
+                <span>4.0</span>
+                <span>3.0</span>
+                <span>2.0</span>
+                <span>1.0</span>
+
+            </div>
+
+
+            <div class="performance-chart">
+
+                <div class="chart-grid-line"></div>
+                <div class="chart-grid-line"></div>
+                <div class="chart-grid-line"></div>
+                <div class="chart-grid-line"></div>
+
+
+                <div class="chart-bars">
+
+                    <div class="chart-bar-container">
+
+                        <div
+                            class="chart-bar"
+                            style="height: 60%;"
+                        ></div>
+
+                        <span>2022</span>
+
+                    </div>
+
+
+                    <div class="chart-bar-container">
+
+                        <div
+                            class="chart-bar"
+                            style="height: 68%;"
+                        ></div>
+
+                        <span>2023</span>
+
+                    </div>
+
+
+                    <div class="chart-bar-container">
+
+                        <div
+                            class="chart-bar"
+                            style="height: 75%;"
+                        ></div>
+
+                        <span>2024</span>
+
+                    </div>
+
+
+                    <div class="chart-bar-container">
+
+                        <div
+                            class="chart-bar"
+                            style="height: 82%;"
+                        ></div>
+
+                        <span>2025</span>
+
+                    </div>
+
+
+                    <div class="chart-bar-container">
+
+                        <div
+                            class="chart-bar"
+                            style="height: 91%;"
+                        ></div>
+
+                        <span>2026</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Performance Distribution -->
+
+    <div class="performance-card">
+
+        <div class="performance-card-header">
+
+            <div>
+
+                <h3>Rating Distribution</h3>
+
+                <p>
+                    Employee performance categories.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="rating-distribution">
+
+
+            <div class="distribution-item">
+
+                <div class="distribution-label">
+
+                    <span>Excellent</span>
+
+                    <strong>32%</strong>
+
+                </div>
+
+                <div class="distribution-bar">
+
+                    <div
+                        style="width: 32%;"
+                        class="distribution-fill"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="distribution-item">
+
+                <div class="distribution-label">
+
+                    <span>Very Good</span>
+
+                    <strong>38%</strong>
+
+                </div>
+
+                <div class="distribution-bar">
+
+                    <div
+                        style="width: 38%;"
+                        class="distribution-fill"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="distribution-item">
+
+                <div class="distribution-label">
+
+                    <span>Good</span>
+
+                    <strong>20%</strong>
+
+                </div>
+
+                <div class="distribution-bar">
+
+                    <div
+                        style="width: 20%;"
+                        class="distribution-fill"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="distribution-item">
+
+                <div class="distribution-label">
+
+                    <span>Needs Improvement</span>
+
+                    <strong>10%</strong>
+
+                </div>
+
+                <div class="distribution-bar">
+
+                    <div
+                        style="width: 10%;"
+                        class="distribution-fill"
+                    ></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

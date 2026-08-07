@@ -1,0 +1,363 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Post New Job
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+        <h2>Post New Job</h2>
+        <p>Create a new job vacancy and define its requirements.</p>
+    </div>
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            Cancel
+        </a>
+
+        <button class="recruitment-btn-primary">
+            Publish Job
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Basic Information -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Basic Information</h3>
+
+        <p>
+            Enter the basic details of the new job position.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-grid">
+
+        <div class="recruitment-form-group">
+
+            <label>Job Title <span>*</span></label>
+
+            <input
+                type="text"
+                placeholder="e.g. Software Developer"
+            >
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Department <span>*</span></label>
+
+            <select>
+
+                <option>Select Department</option>
+                <option>Human Resources</option>
+                <option>IT Department</option>
+                <option>Finance</option>
+                <option>Marketing</option>
+                <option>Operations</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Employment Type <span>*</span></label>
+
+            <select>
+
+                <option>Select Employment Type</option>
+                <option>Full Time</option>
+                <option>Part Time</option>
+                <option>Contract</option>
+                <option>Internship</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Work Location <span>*</span></label>
+
+            <select>
+
+                <option>Select Location</option>
+                <option>Office</option>
+                <option>Remote</option>
+                <option>Hybrid</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Number of Positions <span>*</span></label>
+
+            <input
+                type="number"
+                placeholder="e.g. 2"
+                min="1"
+            >
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Experience Required</label>
+
+            <select>
+
+                <option>Select Experience</option>
+                <option>Fresher</option>
+                <option>0–1 Years</option>
+                <option>1–3 Years</option>
+                <option>3–5 Years</option>
+                <option>5+ Years</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Salary and Dates -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Salary & Job Timeline</h3>
+
+        <p>
+            Define the salary range and important dates.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-grid">
+
+        <div class="recruitment-form-group">
+
+            <label>Minimum Salary</label>
+
+            <input
+                type="number"
+                placeholder="e.g. 35000"
+            >
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Maximum Salary</label>
+
+            <input
+                type="number"
+                placeholder="e.g. 60000"
+            >
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Posted Date <span>*</span></label>
+
+            <input
+                type="date"
+                value="2026-07-29"
+            >
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Application Deadline <span>*</span></label>
+
+            <input
+                type="date"
+            >
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Job Description -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Job Description</h3>
+
+        <p>
+            Describe the role and responsibilities of the position.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-group full-width">
+
+        <label>Job Description <span>*</span></label>
+
+        <textarea
+            rows="7"
+            placeholder="Write a detailed description of the position..."
+        ></textarea>
+
+    </div>
+
+</div>
+
+
+<!-- Requirements -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Requirements & Qualifications</h3>
+
+        <p>
+            Specify the skills, education and experience required.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-group full-width">
+
+        <label>Required Qualifications</label>
+
+        <textarea
+            rows="6"
+            placeholder="Example:
+Bachelor's degree in Computer Science
+Knowledge of Python and Django
+Good communication skills
+Problem-solving ability"
+        ></textarea>
+
+    </div>
+
+
+    <div class="recruitment-form-group full-width">
+
+        <label>Required Skills</label>
+
+        <input
+            type="text"
+            placeholder="e.g. Python, Django, SQL, Git"
+        >
+
+        <small>
+            Separate multiple skills using commas.
+        </small>
+
+    </div>
+
+</div>
+
+
+<!-- Hiring Information -->
+
+<div class="recruitment-form-card">
+
+    <div class="recruitment-form-header">
+
+        <h3>Hiring Information</h3>
+
+        <p>
+            Assign the people responsible for this recruitment.
+        </p>
+
+    </div>
+
+
+    <div class="recruitment-form-grid">
+
+        <div class="recruitment-form-group">
+
+            <label>Hiring Manager</label>
+
+            <select>
+
+                <option>Select Hiring Manager</option>
+                <option>John Smith</option>
+                <option>Sarah Wilson</option>
+                <option>Michael Brown</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="recruitment-form-group">
+
+            <label>Recruiter</label>
+
+            <select>
+
+                <option>Select Recruiter</option>
+                <option>Emily Johnson</option>
+                <option>David Wilson</option>
+                <option>Robert Taylor</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Form Footer -->
+
+<div class="recruitment-form-footer">
+
+    <a href="#" class="recruitment-btn-secondary">
+        Cancel
+    </a>
+
+    <button class="recruitment-btn-draft">
+        Save as Draft
+    </button>
+
+    <button class="recruitment-btn-primary">
+        Publish Job
+    </button>
+
+</div>
+
+{% endblock %}

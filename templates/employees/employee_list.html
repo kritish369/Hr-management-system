@@ -1,0 +1,154 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Employees
+{% endblock %}
+
+{% block content %}
+
+<div class="employee-header">
+
+    <div>
+
+        <h2>Employees</h2>
+
+        <p>Manage all employees in your company.</p>
+
+    </div>
+
+    <a href="{% url 'add_employees' %}" class="btn-primary-custom">
+        <i class="bi bi-plus-circle"></i>
+        Add Employee
+    </a>
+
+</div>
+
+
+
+<div class="employee-toolbar">
+
+    <form method="GET" class="employee-toolbar" style="width:100%; display:flex; justify-content:space-between; gap:20px;">
+
+        <div class="search-employee">
+            <i class="bi bi-search"></i>
+            <input type="text" name="q" placeholder="Search employee..." value="{{ request.GET.q }}">
+        </div>
+
+        <select name="department" onchange="this.form.submit()">
+            <option value="">All Departments</option>
+            <option value="IT" {% if request.GET.department == "IT" %}selected{% endif %}>IT</option>
+            <option value="HR" {% if request.GET.department == "HR" %}selected{% endif %}>HR</option>
+            <option value="Finance" {% if request.GET.department == "Finance" %}selected{% endif %}>Finance</option>
+            <option value="Marketing" {% if request.GET.department == "Marketing" %}selected{% endif %}>Marketing</option>
+        </select>
+
+    </form>
+
+</div>
+
+
+
+<div class="card-box">
+
+<table class="employee-table">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Employee</th>
+<th>Department</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+{% for employee in employees %}
+<tr>
+
+<td>{{ employee.employee_id }}</td>
+
+<td>
+
+<div class="employee-info">
+
+{% if employee.profile_picture %}
+<img src="{{ employee.profile_picture.url }}">
+{% else %}
+<img src="https://i.pravatar.cc/100?u={{ employee.id }}">
+{% endif %}
+
+<div>
+
+<h6>{{ employee.first_name }} {{ employee.last_name }}</h6>
+
+<small>{{ employee.position }}</small>
+
+</div>
+
+</div>
+
+</td>
+
+<td>{{ employee.department }}</td>
+
+<td>{{ employee.email }}</td>
+
+<td>{{ employee.phone_number }}</td>
+
+<td>
+
+{% if employee.status == "Active" %}
+<span class="status active">Active</span>
+{% elif employee.status == "Probation" %}
+<span class="status leave-status">Probation</span>
+{% else %}
+<span class="status danger-status">Inactive</span>
+{% endif %}
+
+</td>
+
+<td>
+
+<a href ="{% url 'employee_detail' employee.id  %}">
+    <button class="action-btn view"> 
+    <i class="bi bi-eye-fill"></i>
+    </button>
+</a>
+
+<a href ="#">
+    <button class="action-btn edit"> 
+    <i class="bi bi-pencil-fill"></i>
+    </button>
+</a>
+
+<a href ="#">
+    <button class="action-btn delete"> 
+<i class="bi bi-trash-fill"></i>
+</button>
+</a>
+
+
+
+</tr>
+{% empty %}
+<tr>
+<td colspan="7" style="text-align:center;">No employees added yet.</td>
+</tr>
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

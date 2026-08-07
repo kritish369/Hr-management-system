@@ -1,0 +1,439 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Payroll Settings
+{% endblock %}
+
+{% block content %}
+
+<div class="settings-page-header">
+
+    <div>
+
+        <div class="settings-breadcrumb">
+            Settings / Payroll Settings
+        </div>
+
+        <h2>Payroll Settings</h2>
+
+        <p>
+            Configure salary calculations, deductions, taxes and payroll rules.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Payroll Overview -->
+
+<div class="payroll-settings-stats">
+
+    <div class="payroll-stat-card">
+
+        <span>Payroll Frequency</span>
+
+        <strong>Monthly</strong>
+
+        <small>Salary processing cycle</small>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <span>Pay Day</span>
+
+        <strong>30th</strong>
+
+        <small>Default monthly pay date</small>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <span>Working Days</span>
+
+        <strong>22 Days</strong>
+
+        <small>Default monthly days</small>
+
+    </div>
+
+
+    <div class="payroll-stat-card">
+
+        <span>Currency</span>
+
+        <strong>NPR</strong>
+
+        <small>Nepalese Rupee</small>
+
+    </div>
+
+</div>
+
+
+<!-- Payroll Cycle -->
+
+<div class="settings-card payroll-settings-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Payroll Cycle</h3>
+
+            <p>
+                Configure the basic payroll processing schedule.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-form-grid">
+
+        <div class="settings-form-group">
+
+            <label>
+                Payroll Frequency
+            </label>
+
+            <select>
+
+                <option>Monthly</option>
+                <option>Bi-weekly</option>
+                <option>Weekly</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Default Pay Day
+            </label>
+
+            <select>
+
+                <option>30th of every month</option>
+                <option>Last working day</option>
+                <option>25th of every month</option>
+                <option>28th of every month</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Currency
+            </label>
+
+            <select>
+
+                <option>NPR - Nepalese Rupee</option>
+                <option>USD - US Dollar</option>
+                <option>INR - Indian Rupee</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Standard Working Days
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="22"
+                >
+
+                <span>Days</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Salary Calculation -->
+
+<div class="settings-card payroll-settings-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Salary Calculation</h3>
+
+            <p>
+                Configure how employee salary is calculated.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-form-grid">
+
+        <div class="settings-form-group">
+
+            <label>
+                Basic Salary Percentage
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="60"
+                >
+
+                <span>%</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Overtime Rate Multiplier
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input
+                    type="number"
+                    value="1.5"
+                    step="0.1"
+                >
+
+                <span>x</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Late Deduction Method
+            </label>
+
+            <select>
+
+                <option>Based on hourly salary</option>
+                <option>Fixed amount</option>
+                <option>No deduction</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Unpaid Leave Deduction
+            </label>
+
+            <select>
+
+                <option>Deduct from monthly salary</option>
+                <option>Fixed daily rate</option>
+                <option>No deduction</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <div class="payroll-options">
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Include overtime in payroll
+
+        </label>
+
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Automatically calculate deductions
+
+        </label>
+
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Include approved bonuses
+
+        </label>
+
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Include approved allowances
+
+        </label>
+
+    </div>
+
+</div>
+
+
+<!-- Deductions -->
+
+<div class="settings-card payroll-settings-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Payroll Deductions</h3>
+
+            <p>
+                Configure common employee deductions.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="deduction-list">
+
+
+        <div class="deduction-item">
+
+            <div>
+
+                <strong>Provident Fund</strong>
+
+                <span>
+                    Employee contribution
+                </span>
+
+            </div>
+
+            <div class="deduction-value">
+                10%
+            </div>
+
+        </div>
+
+
+        <div class="deduction-item">
+
+            <div>
+
+                <strong>Social Security</strong>
+
+                <span>
+                    Social security contribution
+                </span>
+
+            </div>
+
+            <div class="deduction-value">
+                1%
+            </div>
+
+        </div>
+
+
+        <div class="deduction-item">
+
+            <div>
+
+                <strong>Income Tax</strong>
+
+                <span>
+                    Calculated according to applicable tax rules
+                </span>
+
+            </div>
+
+            <div class="deduction-value">
+                Automatic
+            </div>
+
+        </div>
+
+
+        <div class="deduction-item">
+
+            <div>
+
+                <strong>Other Deductions</strong>
+
+                <span>
+                    Loans, advances and other deductions
+                </span>
+
+            </div>
+
+            <div class="deduction-value">
+                Manual
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Save -->
+
+<div class="settings-form-footer">
+
+    <a href="#" class="settings-btn-secondary">
+        Cancel
+    </a>
+
+    <button class="settings-btn-primary">
+        Save Payroll Settings
+    </button>
+
+</div>
+
+{% endblock %}

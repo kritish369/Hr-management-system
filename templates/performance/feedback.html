@@ -1,0 +1,542 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Performance Feedback
+{% endblock %}
+
+{% block content %}
+
+<div class="performance-page-header">
+
+    <div>
+
+        <div class="performance-breadcrumb">
+            Performance Management / Feedback
+        </div>
+
+        <h2>Performance Feedback</h2>
+
+        <p>
+            Give and manage feedback between employees and managers.
+        </p>
+
+    </div>
+
+    <div class="performance-actions">
+
+        <a href="#" class="performance-btn-secondary">
+            View History
+        </a>
+
+        <a href="#" class="performance-btn-primary">
+            + Give Feedback
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Feedback Statistics -->
+
+<div class="performance-stats">
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            💬
+        </div>
+
+        <div>
+
+            <p>Total Feedback</p>
+
+            <h3>328</h3>
+
+            <span>This year</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ↗
+        </div>
+
+        <div>
+
+            <p>Given</p>
+
+            <h3>214</h3>
+
+            <span>65% of feedback</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ↙
+        </div>
+
+        <div>
+
+            <p>Received</p>
+
+            <h3>114</h3>
+
+            <span>Employee feedback</span>
+
+        </div>
+
+    </div>
+
+
+    <div class="performance-stat-card">
+
+        <div class="performance-stat-icon">
+            ⏳
+        </div>
+
+        <div>
+
+            <p>Pending</p>
+
+            <h3>12</h3>
+
+            <span>Awaiting response</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Give Feedback -->
+
+<div class="performance-card feedback-form-card">
+
+    <div class="performance-form-heading">
+
+        <div>
+
+            <h3>Give Performance Feedback</h3>
+
+            <p>
+                Share constructive feedback with an employee.
+            </p>
+
+        </div>
+
+        <span class="required-note">
+            * Required fields
+        </span>
+
+    </div>
+
+
+    <form>
+
+
+        <div class="performance-form-section">
+
+            <h4>Feedback Details</h4>
+
+            <div class="performance-form-grid">
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Employee <span>*</span>
+                    </label>
+
+                    <select required>
+
+                        <option value="">
+                            Select employee
+                        </option>
+
+                        <option>
+                            James Anderson - EMP-001
+                        </option>
+
+                        <option>
+                            Sarah Wilson - EMP-002
+                        </option>
+
+                        <option>
+                            Michael Brown - EMP-003
+                        </option>
+
+                        <option>
+                            Emma Miller - EMP-004
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Feedback Type <span>*</span>
+                    </label>
+
+                    <select required>
+
+                        <option value="">
+                            Select type
+                        </option>
+
+                        <option>
+                            Positive Feedback
+                        </option>
+
+                        <option>
+                            Constructive Feedback
+                        </option>
+
+                        <option>
+                            Recognition
+                        </option>
+
+                        <option>
+                            Development Feedback
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Feedback Category
+                    </label>
+
+                    <select>
+
+                        <option>
+                            General Performance
+                        </option>
+
+                        <option>
+                            Communication
+                        </option>
+
+                        <option>
+                            Teamwork
+                        </option>
+
+                        <option>
+                            Leadership
+                        </option>
+
+                        <option>
+                            Technical Skills
+                        </option>
+
+                        <option>
+                            Time Management
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group">
+
+                    <label>
+                        Visibility
+                    </label>
+
+                    <select>
+
+                        <option>
+                            Employee can see
+                        </option>
+
+                        <option>
+                            Manager only
+                        </option>
+
+                        <option>
+                            HR only
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-form-group full-width">
+
+                    <label>
+                        Feedback <span>*</span>
+                    </label>
+
+                    <textarea
+                        rows="7"
+                        placeholder="Write your feedback here..."
+                        required
+                    ></textarea>
+
+                    <small>
+                        Keep feedback specific, constructive and focused on
+                        observable performance.
+                    </small>
+
+                </div>
+
+
+                <div class="performance-form-group full-width">
+
+                    <label>
+                        Suggested Improvement
+                    </label>
+
+                    <textarea
+                        rows="4"
+                        placeholder="Describe any suggested improvements or next steps..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="feedback-form-options">
+
+            <label class="feedback-checkbox">
+
+                <input
+                    type="checkbox"
+                >
+
+                <span>
+                    Notify employee about this feedback
+                </span>
+
+            </label>
+
+
+            <label class="feedback-checkbox">
+
+                <input
+                    type="checkbox"
+                >
+
+                <span>
+                    Include this feedback in the next performance review
+                </span>
+
+            </label>
+
+        </div>
+
+
+        <div class="performance-form-footer">
+
+            <a
+                href="#"
+                class="performance-btn-secondary"
+            >
+                Cancel
+            </a>
+
+            <button
+                type="submit"
+                class="performance-btn-primary"
+            >
+                Submit Feedback
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+
+<!-- Recent Feedback -->
+
+<div class="performance-card">
+
+    <div class="performance-card-header">
+
+        <div>
+
+            <h3>Recent Feedback</h3>
+
+            <p>
+                Latest feedback shared with employees.
+            </p>
+
+        </div>
+
+        <a href="#">
+            View All
+        </a>
+
+    </div>
+
+
+    <div class="feedback-list">
+
+
+        <div class="feedback-list-item">
+
+            <div class="feedback-person-avatar">
+                JA
+            </div>
+
+            <div class="feedback-list-content">
+
+                <div class="feedback-list-top">
+
+                    <strong>James Anderson</strong>
+
+                    <span class="feedback-type positive">
+                        Positive
+                    </span>
+
+                </div>
+
+                <p>
+                    Excellent work on the recent application optimization
+                    project. Your technical problem-solving was outstanding.
+                </p>
+
+                <div class="feedback-meta">
+
+                    <span>
+                        From John Smith
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        Today, 10:30 AM
+                    </span>
+
+                </div>
+
+            </div>
+
+            <a href="#" class="performance-view">
+                View
+            </a>
+
+        </div>
+
+
+        <div class="feedback-list-item">
+
+            <div class="feedback-person-avatar">
+                SW
+            </div>
+
+            <div class="feedback-list-content">
+
+                <div class="feedback-list-top">
+
+                    <strong>Sarah Wilson</strong>
+
+                    <span class="feedback-type constructive">
+                        Constructive
+                    </span>
+
+                </div>
+
+                <p>
+                    Consider improving project documentation and sharing
+                    technical updates more frequently with the team.
+                </p>
+
+                <div class="feedback-meta">
+
+                    <span>
+                        From John Smith
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        Yesterday, 03:15 PM
+                    </span>
+
+                </div>
+
+            </div>
+
+            <a href="#" class="performance-view">
+                View
+            </a>
+
+        </div>
+
+
+        <div class="feedback-list-item">
+
+            <div class="feedback-person-avatar">
+                MB
+            </div>
+
+            <div class="feedback-list-content">
+
+                <div class="feedback-list-top">
+
+                    <strong>Michael Brown</strong>
+
+                    <span class="feedback-type recognition">
+                        Recognition
+                    </span>
+
+                </div>
+
+                <p>
+                    Thank you for taking initiative and helping the HR team
+                    complete the employee onboarding project.
+                </p>
+
+                <div class="feedback-meta">
+
+                    <span>
+                        From Emily Johnson
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        24 July 2026
+                    </span>
+
+                </div>
+
+            </div>
+
+            <a href="#" class="performance-view">
+                View
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+{% endblock %}

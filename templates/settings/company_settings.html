@@ -1,0 +1,376 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Company Settings
+{% endblock %}
+
+{% block content %}
+
+<div class="settings-page-header">
+
+    <div>
+
+        <div class="settings-breadcrumb">
+            Settings / Company Settings
+        </div>
+
+        <h2>Company Settings</h2>
+
+        <p>
+            Manage your company's basic information and organisation details.
+        </p>
+
+    </div>
+
+    <div class="settings-actions">
+
+        <a href="#" class="settings-btn-secondary">
+            Cancel
+        </a>
+
+        <button type="submit" form="companySettingsForm" class="settings-btn-primary">
+            Save Changes
+        </button>
+
+    </div>
+
+</div>
+
+
+<div class="settings-card-large">
+
+    <form id="companySettingsForm">
+
+
+        <!-- Company Information -->
+
+        <div class="settings-form-section">
+
+            <div class="settings-form-heading">
+
+                <div>
+
+                    <h3>Company Information</h3>
+
+                    <p>
+                        Basic information about your organisation.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="settings-form-grid">
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Company Name <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        value="Tech Solutions Pvt. Ltd."
+                        placeholder="Enter company name"
+                    >
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Registration Number
+                    </label>
+
+                    <input
+                        type="text"
+                        value="REG-2026-001"
+                        placeholder="Enter registration number"
+                    >
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Company Email <span>*</span>
+                    </label>
+
+                    <input
+                        type="email"
+                        value="info@techsolutions.com"
+                        placeholder="Enter company email"
+                    >
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        value="+977 01 4567890"
+                        placeholder="Enter phone number"
+                    >
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Website
+                    </label>
+
+                    <input
+                        type="url"
+                        value="https://www.techsolutions.com"
+                        placeholder="Enter website"
+                    >
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Industry
+                    </label>
+
+                    <select>
+
+                        <option>Information Technology</option>
+                        <option>Finance</option>
+                        <option>Healthcare</option>
+                        <option>Education</option>
+                        <option>Manufacturing</option>
+                        <option>Retail</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Company Address -->
+
+        <div class="settings-form-section">
+
+            <div class="settings-form-heading">
+
+                <div>
+
+                    <h3>Company Address</h3>
+
+                    <p>
+                        Enter your organisation's registered address.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="settings-form-grid">
+
+                <div class="settings-form-group full-width">
+
+                    <label>
+                        Street Address
+                    </label>
+
+                    <input
+                        type="text"
+                        value="New Baneshwor"
+                        placeholder="Enter street address"
+                    >
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        City
+                    </label>
+
+                    <input
+                        type="text"
+                        value="Kathmandu"
+                        placeholder="Enter city"
+                    >
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        State / Province
+                    </label>
+
+                    <select>
+
+                        <option>Bagmati Province</option>
+                        <option>Koshi Province</option>
+                        <option>Madhesh Province</option>
+                        <option>Gandaki Province</option>
+                        <option>Lumbini Province</option>
+                        <option>Karnali Province</option>
+                        <option>Sudurpashchim Province</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Country
+                    </label>
+
+                    <select>
+
+                        <option>Nepal</option>
+                        <option>India</option>
+                        <option>United Kingdom</option>
+                        <option>United States</option>
+                        <option>Australia</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="settings-form-group">
+
+                    <label>
+                        Postal Code
+                    </label>
+
+                    <input
+                        type="text"
+                        value="44600"
+                        placeholder="Enter postal code"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Company Description -->
+
+        <div class="settings-form-section">
+
+            <div class="settings-form-heading">
+
+                <div>
+
+                    <h3>Company Description</h3>
+
+                    <p>
+                        A short description about your organisation.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="settings-form-group">
+
+                <label>
+                    About Company
+                </label>
+
+                <textarea
+                    rows="5"
+                    placeholder="Write a short description about your company..."
+                >Tech Solutions Pvt. Ltd. is a technology company providing software development and digital solutions.</textarea>
+
+            </div>
+
+        </div>
+
+
+        <!-- Company Logo -->
+
+        <div class="settings-form-section">
+
+            <div class="settings-form-heading">
+
+                <div>
+
+                    <h3>Company Logo</h3>
+
+                    <p>
+                        Upload your organisation's logo.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="company-logo-upload">
+
+                <div class="company-logo-preview">
+                    TS
+                </div>
+
+                <div class="company-logo-info">
+
+                    <strong>Company Logo</strong>
+
+                    <span>
+                        JPG, PNG or SVG. Maximum file size 2MB.
+                    </span>
+
+                    <label class="settings-upload-button">
+
+                        Choose File
+
+                        <input type="file" hidden>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Form Footer -->
+
+        <div class="settings-form-footer">
+
+            <a href="#" class="settings-btn-secondary">
+                Cancel
+            </a>
+
+            <button type="submit" class="settings-btn-primary">
+                Save Changes
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

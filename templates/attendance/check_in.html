@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Check In
+{% endblock %}
+
+{% block content %}
+
+<div class="attendance-header">
+
+    <div>
+
+        <h2>Check In / Check Out</h2>
+
+        <p>Record today's attendance.</p>
+
+    </div>
+
+</div>
+
+
+<div class="checkin-container">
+
+    <div class="checkin-card">
+
+        <div class="profile-section">
+
+            <img src="https://i.pravatar.cc/200?img=10" alt="Employee">
+
+            <h3>John Smith</h3>
+
+            <p>Software Engineer</p>
+
+        </div>
+
+        <hr>
+
+        <div class="time-section">
+
+            <h5>Current Time</h5>
+
+            <h1>09:15 AM</h1>
+
+            <p>Monday, 27 July 2026</p>
+
+        </div>
+
+        <hr>
+
+        <div class="status-section">
+
+            <span class="status active">
+                Not Checked In
+            </span>
+
+        </div>
+
+        <div class="button-group">
+
+            <button class="btn-primary-custom">
+
+                <i class="bi bi-box-arrow-in-right"></i>
+
+                Check In
+
+            </button>
+
+            <button class="btn-danger-custom">
+
+                <i class="bi bi-box-arrow-right"></i>
+
+                Check Out
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="today-summary">
+
+        <h4>Today's Summary</h4>
+
+        <div class="summary-item">
+
+            <span>Check In</span>
+
+            <strong>09:15 AM</strong>
+
+        </div>
+
+        <div class="summary-item">
+
+            <span>Break Time</span>
+
+            <strong>1 Hour</strong>
+
+        </div>
+
+        <div class="summary-item">
+
+            <span>Working Hours</span>
+
+            <strong>7h 45m</strong>
+
+        </div>
+
+        <div class="summary-item">
+
+            <span>Overtime</span>
+
+            <strong>20 Minutes</strong>
+
+        </div>
+
+        <div class="summary-item">
+
+            <span>Status</span>
+
+            <strong class="text-success">
+                Present
+            </strong>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,904 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Job Vacancies
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+        <h2>Job Vacancies</h2>
+        <p>Manage current and previous job openings.</p>
+    </div>
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            Export
+        </a>
+
+        <a href="#" class="recruitment-btn-primary">
+            + Post New Job
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Vacancy Statistics -->
+
+<div class="recruitment-stats">
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            💼
+        </div>
+
+        <div>
+            <p>Total Vacancies</p>
+            <h3>24</h3>
+            <span>All job postings</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            🟢
+        </div>
+
+        <div>
+            <p>Open Positions</p>
+            <h3>12</h3>
+            <span>Currently accepting applications</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            👥
+        </div>
+
+        <div>
+            <p>Total Applicants</p>
+            <h3>186</h3>
+            <span>Across all positions</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ✓
+        </div>
+
+        <div>
+            <p>Positions Filled</p>
+            <h3>8</h3>
+            <span>This month</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Search and Filters -->
+
+<div class="recruitment-card recruitment-filter-card">
+
+    <div class="recruitment-filters">
+
+        <div class="recruitment-search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search job title, department..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>All Departments</option>
+            <option>Human Resources</option>
+            <option>IT Department</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+            <option>Operations</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Employment Types</option>
+            <option>Full Time</option>
+            <option>Part Time</option>
+            <option>Contract</option>
+            <option>Internship</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Open</option>
+            <option>Closed</option>
+            <option>Draft</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+
+<!-- Job Vacancy Table -->
+
+<div class="recruitment-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>All Job Vacancies</h3>
+
+            <p>List of all available and previous job postings.</p>
+
+        </div>
+
+        <span class="recruitment-result-count">
+            24 Vacancies
+        </span>
+
+    </div>
+
+
+    <div class="recruitment-table-wrapper">
+
+        <table class="recruitment-table job-vacancy-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Job Position</th>
+
+                    <th>Department</th>
+
+                    <th>Employment Type</th>
+
+                    <th>Posted Date</th>
+
+                    <th>Deadline</th>
+
+                    <th>Applicants</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <!-- Job 1 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                IT
+                            </div>
+
+                            <div>
+
+                                <strong>Software Developer</strong>
+
+                                <span>
+                                    JOB-2026-001
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        IT Department
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Full Time
+                        </span>
+                    </td>
+
+
+                    <td>
+                        15 July 2026
+                    </td>
+
+
+                    <td>
+                        15 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>32</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status open">
+                            Open
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#" title="View">
+                                View
+                            </a>
+
+                            <a href="#" title="Edit">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Job 2 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                HR
+                            </div>
+
+                            <div>
+
+                                <strong>HR Executive</strong>
+
+                                <span>
+                                    JOB-2026-002
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Human Resources
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Full Time
+                        </span>
+                    </td>
+
+
+                    <td>
+                        18 July 2026
+                    </td>
+
+
+                    <td>
+                        20 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>21</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status open">
+                            Open
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Job 3 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                FN
+                            </div>
+
+                            <div>
+
+                                <strong>Financial Analyst</strong>
+
+                                <span>
+                                    JOB-2026-003
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Finance
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Full Time
+                        </span>
+                    </td>
+
+
+                    <td>
+                        20 July 2026
+                    </td>
+
+
+                    <td>
+                        25 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>18</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status open">
+                            Open
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Job 4 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                MK
+                            </div>
+
+                            <div>
+
+                                <strong>Marketing Specialist</strong>
+
+                                <span>
+                                    JOB-2026-004
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Marketing
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Full Time
+                        </span>
+                    </td>
+
+
+                    <td>
+                        22 July 2026
+                    </td>
+
+
+                    <td>
+                        30 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>27</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status open">
+                            Open
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Job 5 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                OP
+                            </div>
+
+                            <div>
+
+                                <strong>Operations Manager</strong>
+
+                                <span>
+                                    JOB-2026-005
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Operations
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Full Time
+                        </span>
+                    </td>
+
+
+                    <td>
+                        10 July 2026
+                    </td>
+
+
+                    <td>
+                        10 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>14</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status open">
+                            Open
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Job 6 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                UI
+                            </div>
+
+                            <div>
+
+                                <strong>UI/UX Designer</strong>
+
+                                <span>
+                                    JOB-2026-006
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        IT Department
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Contract
+                        </span>
+                    </td>
+
+
+                    <td>
+                        05 July 2026
+                    </td>
+
+
+                    <td>
+                        05 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>31</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status closed">
+                            Closed
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Job 7 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                DA
+                            </div>
+
+                            <div>
+
+                                <strong>Data Analyst Intern</strong>
+
+                                <span>
+                                    JOB-2026-007
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        IT Department
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Internship
+                        </span>
+                    </td>
+
+
+                    <td>
+                        25 July 2026
+                    </td>
+
+
+                    <td>
+                        25 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>42</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status open">
+                            Open
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Job 8 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="job-title-info">
+
+                            <div class="job-list-icon">
+                                AC
+                            </div>
+
+                            <div>
+
+                                <strong>Accountant</strong>
+
+                                <span>
+                                    JOB-2026-008
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Finance
+                    </td>
+
+
+                    <td>
+                        <span class="employment-type">
+                            Part Time
+                        </span>
+                    </td>
+
+
+                    <td>
+                        01 July 2026
+                    </td>
+
+
+                    <td>
+                        01 Aug 2026
+                    </td>
+
+
+                    <td>
+                        <strong>16</strong>
+                    </td>
+
+
+                    <td>
+
+                        <span class="job-status closed">
+                            Closed
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- Pagination -->
+
+    <div class="recruitment-pagination">
+
+        <span>
+            Showing 1–8 of 24 vacancies
+        </span>
+
+        <div class="pagination-controls">
+
+            <button disabled>
+                ‹
+            </button>
+
+            <button class="active">
+                1
+            </button>
+
+            <button>
+                2
+            </button>
+
+            <button>
+                3
+            </button>
+
+            <button>
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

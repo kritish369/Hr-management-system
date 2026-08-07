@@ -1,0 +1,1539 @@
+/* =========================
+   SETTINGS DASHBOARD
+========================= */
+
+.settings-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.settings-breadcrumb {
+    color: #999;
+    font-size: 8px;
+    margin-bottom: 7px;
+}
+
+.settings-page-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.settings-page-header p {
+    color: #888;
+    font-size: 9px;
+    margin: 6px 0 0;
+}
+
+
+/* =========================
+   SETTINGS OVERVIEW
+========================= */
+
+.settings-overview {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.settings-overview-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.settings-overview-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.settings-overview-card span {
+    display: block;
+    color: #aaa;
+    font-size: 7px;
+    margin-bottom: 3px;
+}
+
+.settings-overview-card strong {
+    display: block;
+    font-size: 9px;
+}
+
+.settings-overview-card small {
+    display: block;
+    color: #999;
+    font-size: 7px;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+
+/* =========================
+   SETTINGS SECTION
+========================= */
+
+.settings-section {
+    margin-bottom: 25px;
+}
+
+.settings-section-heading {
+    margin-bottom: 14px;
+}
+
+.settings-section-heading h3 {
+    margin: 0;
+    font-size: 13px;
+}
+
+.settings-section-heading p {
+    color: #999;
+    font-size: 8px;
+    margin: 5px 0 0;
+}
+
+
+/* =========================
+   SETTINGS GRID
+========================= */
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.settings-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.settings-card:hover {
+    border-color: #d8dee8;
+    transform: translateY(-2px);
+}
+
+.settings-card-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.settings-card-content {
+    flex: 1;
+}
+
+.settings-card-content h4 {
+    margin: 0;
+    font-size: 10px;
+    color: #333;
+}
+
+.settings-card-content p {
+    margin: 6px 0 12px;
+    color: #888;
+    font-size: 8px;
+    line-height: 1.6;
+}
+
+.settings-card-link {
+    color: #2563eb;
+    font-size: 8px;
+    font-weight: 500;
+}
+
+
+/* =========================
+   SYSTEM INFORMATION
+========================= */
+
+.system-information-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.system-info-item {
+    padding: 18px;
+    border-right: 1px solid #eee;
+}
+
+.system-info-item:last-child {
+    border-right: none;
+}
+
+.system-info-item span {
+    display: block;
+    color: #999;
+    font-size: 7px;
+    margin-bottom: 6px;
+}
+
+.system-info-item strong {
+    font-size: 9px;
+}
+
+.system-status {
+    color: #15803d;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .settings-overview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .system-information-card {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .system-info-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .system-info-item:nth-child(-n+2) {
+        border-bottom: 1px solid #eee;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .settings-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .system-information-card {
+        grid-template-columns: 1fr;
+    }
+
+    .system-info-item {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    .system-info-item:last-child {
+        border-bottom: none;
+    }
+
+}
+
+/* =========================
+   COMPANY SETTINGS
+========================= */
+
+.settings-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.settings-card-large {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    max-width: 1050px;
+    margin-bottom: 30px;
+}
+
+.settings-form-section {
+    padding: 24px;
+    border-bottom: 1px solid #eee;
+}
+
+.settings-form-heading {
+    margin-bottom: 20px;
+}
+
+.settings-form-heading h3 {
+    margin: 0;
+    font-size: 12px;
+}
+
+.settings-form-heading p {
+    color: #999;
+    font-size: 8px;
+    margin: 5px 0 0;
+}
+
+.settings-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.settings-form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.settings-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.settings-form-group label {
+    color: #555;
+    font-size: 8px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.settings-form-group label span {
+    color: #dc2626;
+}
+
+.settings-form-group input,
+.settings-form-group select,
+.settings-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 9px 10px;
+    font-family: inherit;
+    font-size: 8px;
+    color: #444;
+    background: white;
+    outline: none;
+}
+
+.settings-form-group input,
+.settings-form-group select {
+    height: 36px;
+}
+
+.settings-form-group textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.settings-form-group input:focus,
+.settings-form-group select:focus,
+.settings-form-group textarea:focus {
+    border-color: #2563eb;
+}
+
+
+/* Logo */
+
+.company-logo-upload {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.company-logo-preview {
+    width: 70px;
+    height: 70px;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.company-logo-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.company-logo-info strong {
+    font-size: 9px;
+}
+
+.company-logo-info span {
+    color: #999;
+    font-size: 7px;
+}
+
+.settings-upload-button {
+    width: fit-content;
+    padding: 7px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    color: #555;
+    font-size: 7px;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+.settings-upload-button:hover {
+    background: #f8fafc;
+}
+
+
+/* Buttons */
+
+.settings-btn-primary,
+.settings-btn-secondary {
+    height: 34px;
+    padding: 0 13px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 8px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.settings-btn-primary {
+    background: #2563eb;
+    color: white;
+    border: 1px solid #2563eb;
+}
+
+.settings-btn-secondary {
+    background: white;
+    color: #555;
+    border: 1px solid #ddd;
+}
+
+.settings-btn-primary:hover {
+    opacity: 0.9;
+}
+
+.settings-btn-secondary:hover {
+    background: #f8fafc;
+}
+
+
+/* Footer */
+
+.settings-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 18px 24px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 650px) {
+
+    .settings-page-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .settings-actions {
+        width: 100%;
+    }
+
+    .settings-actions a,
+    .settings-actions button {
+        flex: 1;
+    }
+
+    .settings-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-form-group.full-width {
+        grid-column: auto;
+    }
+
+    .company-logo-upload {
+        align-items: flex-start;
+    }
+
+}
+
+/* =========================
+   USER ROLES
+========================= */
+
+.user-role-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.user-role-stat-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.user-role-stat-card span {
+    display: block;
+    color: #999;
+    font-size: 8px;
+}
+
+.user-role-stat-card strong {
+    display: block;
+    font-size: 21px;
+    margin: 5px 0;
+}
+
+.user-role-stat-card small {
+    color: #aaa;
+    font-size: 7px;
+}
+
+
+/* User Management */
+
+.user-management-card {
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.user-management-toolbar {
+    display: flex;
+    gap: 10px;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.settings-search {
+    height: 34px;
+    width: 260px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 9px;
+}
+
+.settings-search span {
+    color: #aaa;
+    font-size: 14px;
+    margin-right: 7px;
+}
+
+.settings-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 8px;
+}
+
+.user-management-toolbar select {
+    height: 34px;
+    min-width: 130px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0 8px;
+    font-size: 8px;
+    color: #555;
+    background: white;
+}
+
+
+/* Users Table */
+
+.users-table-wrapper {
+    overflow-x: auto;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.users-table th {
+    padding: 11px 12px;
+    text-align: left;
+    background: #f8fafc;
+    color: #888;
+    font-size: 7px;
+    font-weight: 600;
+}
+
+.users-table td {
+    padding: 12px;
+    border-top: 1px solid #eee;
+    color: #666;
+    font-size: 8px;
+}
+
+.user-table-profile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-table-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7px;
+    font-weight: 600;
+}
+
+.user-table-profile strong {
+    display: block;
+    color: #333;
+    font-size: 8px;
+}
+
+.user-table-profile span {
+    display: block;
+    color: #aaa;
+    font-size: 7px;
+    margin-top: 2px;
+}
+
+
+/* Role Badges */
+
+.role-badge {
+    display: inline-block;
+    padding: 4px 7px;
+    border-radius: 12px;
+    font-size: 7px;
+}
+
+.role-badge.admin {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.role-badge.hr-manager {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.role-badge.hr-staff {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.role-badge.manager {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.role-badge.employee {
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+
+/* User Status */
+
+.user-status {
+    font-size: 7px;
+    padding-left: 10px;
+    position: relative;
+}
+
+.user-status::before {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    left: 0;
+    top: 3px;
+}
+
+.user-status.active {
+    color: #15803d;
+}
+
+.user-status.active::before {
+    background: #22c55e;
+}
+
+.user-status.pending {
+    color: #c2410c;
+}
+
+.user-status.pending::before {
+    background: #f97316;
+}
+
+.user-action {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 8px;
+}
+
+.user-action:hover {
+    text-decoration: underline;
+}
+
+
+/* Pagination */
+
+.users-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 16px;
+}
+
+.users-pagination>span {
+    color: #999;
+    font-size: 7px;
+}
+
+.users-pagination>div {
+    display: flex;
+    gap: 4px;
+}
+
+.users-pagination button {
+    width: 27px;
+    height: 27px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    background: white;
+    font-size: 8px;
+    color: #777;
+    cursor: pointer;
+}
+
+.users-pagination button:hover {
+    background: #f8fafc;
+}
+
+.users-pagination button.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+
+/* =========================
+   ROLE CARDS
+========================= */
+
+.settings-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.role-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 18px;
+}
+
+.role-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.role-card-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 7px;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+
+.role-user-count {
+    color: #999;
+    font-size: 7px;
+}
+
+.role-card h4 {
+    font-size: 10px;
+    margin: 13px 0 5px;
+}
+
+.role-card p {
+    color: #888;
+    font-size: 8px;
+    line-height: 1.6;
+    min-height: 38px;
+    margin: 0 0 12px;
+}
+
+.role-card a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 8px;
+}
+
+.role-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .user-role-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .roles-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .user-role-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .roles-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .user-management-toolbar {
+        flex-direction: column;
+    }
+
+    .settings-search {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .user-management-toolbar select {
+        width: 100%;
+    }
+
+    .users-pagination {
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+}
+
+/* =========================
+   LEAVE SETTINGS
+========================= */
+
+.leave-settings-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.leave-stat-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.leave-stat-card span {
+    display: block;
+    color: #999;
+    font-size: 8px;
+}
+
+.leave-stat-card strong {
+    display: block;
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+.leave-stat-card small {
+    color: #aaa;
+    font-size: 7px;
+}
+
+
+/* Header */
+
+.settings-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.settings-card-header h3 {
+    margin: 0;
+    font-size: 12px;
+}
+
+.settings-card-header p {
+    margin: 5px 0 0;
+    color: #999;
+    font-size: 8px;
+}
+
+
+/* Leave Table */
+
+.leave-types-card {
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.leave-table-wrapper {
+    overflow-x: auto;
+}
+
+.leave-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.leave-table th {
+    padding: 11px 18px;
+    text-align: left;
+    background: #f8fafc;
+    color: #888;
+    font-size: 7px;
+}
+
+.leave-table td {
+    padding: 12px 18px;
+    border-top: 1px solid #eee;
+    color: #666;
+    font-size: 8px;
+}
+
+.leave-type-name {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.leave-type-icon {
+    width: 30px;
+    height: 30px;
+    background: #f8fafc;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.leave-type-name strong {
+    display: block;
+    color: #333;
+    font-size: 8px;
+}
+
+.leave-type-name span {
+    display: block;
+    color: #aaa;
+    font-size: 7px;
+    margin-top: 2px;
+}
+
+.yes-badge,
+.active-badge {
+    display: inline-block;
+    padding: 4px 7px;
+    border-radius: 12px;
+    font-size: 7px;
+}
+
+.yes-badge {
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+.active-badge {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.settings-table-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 8px;
+}
+
+
+/* Leave Policy */
+
+.leave-policy-card {
+    margin-bottom: 0;
+}
+
+.leave-policy-grid {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.settings-input-with-unit {
+    display: flex;
+    align-items: center;
+}
+
+.settings-input-with-unit input {
+    flex: 1;
+    height: 36px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 6px 0 0 6px;
+    padding: 0 10px;
+    font-size: 8px;
+    outline: none;
+}
+
+.settings-input-with-unit span {
+    height: 36px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    background: #f8fafc;
+    border: 1px solid #ddd;
+    border-left: none;
+    border-radius: 0 6px 6px 0;
+    font-size: 7px;
+    color: #888;
+}
+
+.leave-policy-options {
+    border-top: 1px solid #eee;
+    padding: 18px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.settings-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #666;
+    font-size: 8px;
+    cursor: pointer;
+}
+
+.settings-checkbox input {
+    display: none;
+}
+
+.settings-checkbox span {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    display: inline-block;
+    position: relative;
+}
+
+.settings-checkbox input:checked+span {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.settings-checkbox input:checked+span::after {
+    content: "✓";
+    position: absolute;
+    color: white;
+    font-size: 9px;
+    left: 3px;
+    top: -1px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .leave-settings-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .leave-settings-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .leave-policy-grid,
+    .leave-policy-options {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-card-header {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+}
+
+/* =========================
+   ATTENDANCE SETTINGS
+========================= */
+
+.attendance-settings-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.attendance-stat-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.attendance-stat-card span {
+    display: block;
+    color: #999;
+    font-size: 8px;
+}
+
+.attendance-stat-card strong {
+    display: block;
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+.attendance-stat-card small {
+    color: #aaa;
+    font-size: 7px;
+}
+
+.attendance-settings-card {
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.attendance-form-grid {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+
+/* Working Days */
+
+.working-days-section {
+    border-top: 1px solid #eee;
+    padding: 20px;
+}
+
+.working-days-section h4 {
+    margin: 0;
+    font-size: 10px;
+}
+
+.working-days-section p {
+    margin: 5px 0 14px;
+    color: #999;
+    font-size: 7px;
+}
+
+.working-days {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.day-checkbox {
+    cursor: pointer;
+}
+
+.day-checkbox input {
+    display: none;
+}
+
+.day-checkbox span {
+    width: 48px;
+    height: 32px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7px;
+    color: #777;
+}
+
+.day-checkbox input:checked+span {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+
+/* Attendance Rules */
+
+.attendance-rules-list {
+    padding: 0 20px;
+}
+
+.attendance-rule {
+    min-height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.attendance-rule:last-child {
+    border-bottom: none;
+}
+
+.attendance-rule strong {
+    display: block;
+    font-size: 9px;
+    color: #444;
+}
+
+.attendance-rule span {
+    display: block;
+    color: #999;
+    font-size: 7px;
+    margin-top: 4px;
+}
+
+
+/* Switch */
+
+.settings-switch {
+    position: relative;
+    width: 34px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+.settings-switch input {
+    display: none;
+}
+
+.settings-switch span {
+    position: absolute;
+    inset: 0;
+    background: #ddd;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.settings-switch span::before {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    left: 2px;
+    top: 2px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+
+.settings-switch input:checked+span {
+    background: #2563eb;
+}
+
+.settings-switch input:checked+span::before {
+    transform: translateX(15px);
+}
+
+
+/* Overtime */
+
+.attendance-overtime-options {
+    border-top: 1px solid #eee;
+    padding: 18px 20px;
+    display: flex;
+    gap: 25px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .attendance-settings-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .attendance-settings-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-overtime-options {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .attendance-rule {
+        padding: 12px 0;
+    }
+
+}
+
+/* =========================
+   PAYROLL SETTINGS
+========================= */
+
+.payroll-settings-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.payroll-stat-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    padding: 16px;
+}
+
+.payroll-stat-card span {
+    display: block;
+    color: #999;
+    font-size: 8px;
+}
+
+.payroll-stat-card strong {
+    display: block;
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+.payroll-stat-card small {
+    color: #aaa;
+    font-size: 7px;
+}
+
+
+/* Payroll Cards */
+
+.payroll-settings-card {
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.payroll-form-grid {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+
+/* Payroll Options */
+
+.payroll-options {
+    border-top: 1px solid #eee;
+    padding: 18px 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+
+/* Deductions */
+
+.deduction-list {
+    padding: 0 20px;
+}
+
+.deduction-item {
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #eee;
+}
+
+.deduction-item:last-child {
+    border-bottom: none;
+}
+
+.deduction-item strong {
+    display: block;
+    font-size: 9px;
+    color: #444;
+}
+
+.deduction-item span {
+    display: block;
+    color: #999;
+    font-size: 7px;
+    margin-top: 4px;
+}
+
+.deduction-value {
+    font-size: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .payroll-settings-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .payroll-settings-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .payroll-form-grid,
+    .payroll-options {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================
+   SYSTEM PREFERENCES
+========================= */
+
+.system-preferences-card {
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.preferences-form-grid {
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+
+/* Preference List */
+
+.preference-list {
+    padding: 0 20px;
+}
+
+.preference-item {
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-bottom: 1px solid #eee;
+}
+
+.preference-item:last-child {
+    border-bottom: none;
+}
+
+.preference-item strong {
+    display: block;
+    color: #444;
+    font-size: 9px;
+}
+
+.preference-item span {
+    display: block;
+    color: #999;
+    font-size: 7px;
+    margin-top: 4px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .preferences-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .preference-item {
+        padding: 12px 0;
+    }
+
+}

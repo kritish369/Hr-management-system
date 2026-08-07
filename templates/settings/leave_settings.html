@@ -1,0 +1,459 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Leave Settings
+{% endblock %}
+
+{% block content %}
+
+<div class="settings-page-header">
+
+    <div>
+        <div class="settings-breadcrumb">
+            Settings / Leave Settings
+        </div>
+
+        <h2>Leave Settings</h2>
+
+        <p>
+            Configure leave types, allowances and approval policies.
+        </p>
+    </div>
+
+    <div class="settings-actions">
+
+        <a href="#" class="settings-btn-primary">
+            + Add Leave Type
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Leave Overview -->
+
+<div class="leave-settings-stats">
+
+    <div class="leave-stat-card">
+
+        <span>Leave Types</span>
+
+        <strong>6</strong>
+
+        <small>Configured leave categories</small>
+
+    </div>
+
+
+    <div class="leave-stat-card">
+
+        <span>Annual Allowance</span>
+
+        <strong>18 Days</strong>
+
+        <small>Default yearly allowance</small>
+
+    </div>
+
+
+    <div class="leave-stat-card">
+
+        <span>Approval Required</span>
+
+        <strong>Yes</strong>
+
+        <small>Manager approval enabled</small>
+
+    </div>
+
+
+    <div class="leave-stat-card">
+
+        <span>Carry Forward</span>
+
+        <strong>10 Days</strong>
+
+        <small>Maximum carry-forward</small>
+
+    </div>
+
+</div>
+
+
+<!-- Leave Types -->
+
+<div class="settings-card leave-types-card">
+
+    <div class="settings-card-header">
+
+        <div>
+            <h3>Leave Types</h3>
+
+            <p>
+                Manage the types of leave available to employees.
+            </p>
+        </div>
+
+        <a href="#" class="settings-btn-secondary">
+            + Add Type
+        </a>
+
+    </div>
+
+
+    <div class="leave-table-wrapper">
+
+        <table class="leave-table">
+
+            <thead>
+
+                <tr>
+                    <th>Leave Type</th>
+                    <th>Annual Allowance</th>
+                    <th>Paid</th>
+                    <th>Carry Forward</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+
+                    <td>
+                        <div class="leave-type-name">
+                            <div class="leave-type-icon">🏖️</div>
+
+                            <div>
+                                <strong>Annual Leave</strong>
+                                <span>Regular yearly leave</span>
+                            </div>
+                        </div>
+                    </td>
+
+                    <td>18 Days</td>
+
+                    <td>
+                        <span class="yes-badge">Yes</span>
+                    </td>
+
+                    <td>10 Days</td>
+
+                    <td>
+                        <span class="active-badge">Active</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="settings-table-link">
+                            Edit
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <div class="leave-type-name">
+                            <div class="leave-type-icon">🤒</div>
+
+                            <div>
+                                <strong>Sick Leave</strong>
+                                <span>Medical and health related</span>
+                            </div>
+                        </div>
+                    </td>
+
+                    <td>12 Days</td>
+
+                    <td>
+                        <span class="yes-badge">Yes</span>
+                    </td>
+
+                    <td>0 Days</td>
+
+                    <td>
+                        <span class="active-badge">Active</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="settings-table-link">
+                            Edit
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <div class="leave-type-name">
+                            <div class="leave-type-icon">👨‍👩‍👧</div>
+
+                            <div>
+                                <strong>Family Leave</strong>
+                                <span>Family related events</span>
+                            </div>
+                        </div>
+                    </td>
+
+                    <td>7 Days</td>
+
+                    <td>
+                        <span class="yes-badge">Yes</span>
+                    </td>
+
+                    <td>0 Days</td>
+
+                    <td>
+                        <span class="active-badge">Active</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="settings-table-link">
+                            Edit
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <div class="leave-type-name">
+                            <div class="leave-type-icon">🧘</div>
+
+                            <div>
+                                <strong>Casual Leave</strong>
+                                <span>Personal short-term leave</span>
+                            </div>
+                        </div>
+                    </td>
+
+                    <td>6 Days</td>
+
+                    <td>
+                        <span class="yes-badge">Yes</span>
+                    </td>
+
+                    <td>3 Days</td>
+
+                    <td>
+                        <span class="active-badge">Active</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="settings-table-link">
+                            Edit
+                        </a>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <div class="leave-type-name">
+                            <div class="leave-type-icon">💍</div>
+
+                            <div>
+                                <strong>Marriage Leave</strong>
+                                <span>Marriage related leave</span>
+                            </div>
+                        </div>
+                    </td>
+
+                    <td>5 Days</td>
+
+                    <td>
+                        <span class="yes-badge">Yes</span>
+                    </td>
+
+                    <td>0 Days</td>
+
+                    <td>
+                        <span class="active-badge">Active</span>
+                    </td>
+
+                    <td>
+                        <a href="#" class="settings-table-link">
+                            Edit
+                        </a>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+<!-- Leave Policy -->
+
+<div class="settings-card leave-policy-card">
+
+    <div class="settings-card-header">
+
+        <div>
+
+            <h3>Leave Policy</h3>
+
+            <p>
+                Configure general rules for employee leave.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="leave-policy-grid">
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Default Annual Leave Allowance
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input type="number" value="18">
+
+                <span>Days</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Maximum Carry Forward
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input type="number" value="10">
+
+                <span>Days</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Minimum Notice Period
+            </label>
+
+            <div class="settings-input-with-unit">
+
+                <input type="number" value="2">
+
+                <span>Days</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="settings-form-group">
+
+            <label>
+                Approval Level
+            </label>
+
+            <select>
+
+                <option>Department Manager</option>
+                <option>HR Manager</option>
+                <option>Department Manager + HR</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <div class="leave-policy-options">
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Require manager approval
+
+        </label>
+
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Allow half-day leave
+
+        </label>
+
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox">
+
+            <span></span>
+
+            Allow leave during probation
+
+        </label>
+
+
+        <label class="settings-checkbox">
+
+            <input type="checkbox" checked>
+
+            <span></span>
+
+            Exclude weekends from leave calculation
+
+        </label>
+
+    </div>
+
+</div>
+
+
+<!-- Save -->
+
+<div class="settings-form-footer">
+
+    <a href="#" class="settings-btn-secondary">
+        Cancel
+    </a>
+
+    <button class="settings-btn-primary">
+        Save Leave Settings
+    </button>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,117 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Leave History
+{% endblock %}
+
+{% block content %}
+
+<div class="leave-header">
+
+<div>
+
+<h2>Leave History</h2>
+
+<p>Previous leave records.</p>
+
+</div>
+
+</div>
+
+<div class="card-box">
+
+<table class="leave-table">
+
+<thead>
+
+<tr>
+
+<th>Year</th>
+
+<th>Leave Type</th>
+
+<th>Duration</th>
+
+<th>Status</th>
+
+<th>Approved By</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>2026</td>
+
+<td>Annual Leave</td>
+
+<td>5 Days</td>
+
+<td>
+
+<span class="status active">
+
+Approved
+
+</span>
+
+</td>
+
+<td>Emma Wilson</td>
+
+</tr>
+
+<tr>
+
+<td>2026</td>
+
+<td>Sick Leave</td>
+
+<td>2 Days</td>
+
+<td>
+
+<span class="status leave-status">
+
+Pending
+
+</span>
+
+</td>
+
+<td>HR Manager</td>
+
+</tr>
+
+<tr>
+
+<td>2025</td>
+
+<td>Casual Leave</td>
+
+<td>1 Day</td>
+
+<td>
+
+<span class="status danger-status">
+
+Rejected
+
+</span>
+
+</td>
+
+<td>David Brown</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,332 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Generate Payroll
+{% endblock %}
+
+{% block content %}
+
+<div class="payroll-page-header">
+
+    <div>
+        <h2>Generate Payroll</h2>
+        <p>Create payroll for employees for a selected period.</p>
+    </div>
+
+    <div class="payroll-actions">
+        <a href="#" class="btn-secondary">Cancel</a>
+    </div>
+
+</div>
+
+
+<!-- Payroll Period -->
+
+<div class="payroll-card generate-card">
+
+    <div class="card-header">
+
+        <div>
+            <h3>Payroll Period</h3>
+            <p>Select the period for which you want to generate payroll.</p>
+        </div>
+
+    </div>
+
+
+    <div class="generate-form-grid">
+
+        <div class="form-group">
+
+            <label>Payroll Month</label>
+
+            <select>
+                <option>July 2026</option>
+                <option>August 2026</option>
+                <option>September 2026</option>
+                <option>October 2026</option>
+            </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>Payment Date</label>
+
+            <input type="date" value="2026-07-31">
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>Department</label>
+
+            <select>
+
+                <option>All Departments</option>
+                <option>Human Resources</option>
+                <option>IT Department</option>
+                <option>Finance</option>
+                <option>Marketing</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>Employee Type</label>
+
+            <select>
+
+                <option>All Employees</option>
+                <option>Full Time</option>
+                <option>Part Time</option>
+                <option>Contract</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Employee Selection -->
+
+<div class="payroll-card generate-card">
+
+    <div class="card-header">
+
+        <div>
+            <h3>Employees</h3>
+            <p>Select employees to include in this payroll.</p>
+        </div>
+
+        <span class="employee-count">
+            150 Employees
+        </span>
+
+    </div>
+
+
+    <div class="employee-selection">
+
+        <label class="select-all">
+
+            <input type="checkbox">
+
+            <span>Select All Employees</span>
+
+        </label>
+
+
+        <div class="employee-selection-row">
+
+            <input type="checkbox" checked>
+
+            <div class="employee-avatar">JS</div>
+
+            <div class="selection-employee">
+
+                <strong>John Smith</strong>
+                <small>EMP001 · IT Department</small>
+
+            </div>
+
+            <strong class="selection-salary">
+                £3,120
+            </strong>
+
+        </div>
+
+
+        <div class="employee-selection-row">
+
+            <input type="checkbox" checked>
+
+            <div class="employee-avatar">EW</div>
+
+            <div class="selection-employee">
+
+                <strong>Emma Wilson</strong>
+                <small>EMP002 · Human Resources</small>
+
+            </div>
+
+            <strong class="selection-salary">
+                £2,890
+            </strong>
+
+        </div>
+
+
+        <div class="employee-selection-row">
+
+            <input type="checkbox" checked>
+
+            <div class="employee-avatar">MJ</div>
+
+            <div class="selection-employee">
+
+                <strong>Michael Jones</strong>
+                <small>EMP003 · Finance</small>
+
+            </div>
+
+            <strong class="selection-salary">
+                £2,560
+            </strong>
+
+        </div>
+
+
+        <div class="employee-selection-row">
+
+            <input type="checkbox" checked>
+
+            <div class="employee-avatar">SB</div>
+
+            <div class="selection-employee">
+
+                <strong>Sarah Brown</strong>
+                <small>EMP004 · Marketing</small>
+
+            </div>
+
+            <strong class="selection-salary">
+                £3,410
+            </strong>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Salary Calculation -->
+
+<div class="payroll-card generate-card">
+
+    <div class="card-header">
+
+        <div>
+            <h3>Payroll Calculation</h3>
+            <p>Configure the salary components included in payroll.</p>
+        </div>
+
+    </div>
+
+
+    <div class="calculation-options">
+
+        <label class="calculation-option">
+
+            <input type="checkbox" checked>
+
+            <div>
+                <strong>Basic Salary</strong>
+                <small>Include employee basic salary</small>
+            </div>
+
+        </label>
+
+
+        <label class="calculation-option">
+
+            <input type="checkbox" checked>
+
+            <div>
+                <strong>Allowances</strong>
+                <small>Include eligible employee allowances</small>
+            </div>
+
+        </label>
+
+
+        <label class="calculation-option">
+
+            <input type="checkbox" checked>
+
+            <div>
+                <strong>Bonuses</strong>
+                <small>Include applicable bonuses</small>
+            </div>
+
+        </label>
+
+
+        <label class="calculation-option">
+
+            <input type="checkbox" checked>
+
+            <div>
+                <strong>Deductions</strong>
+                <small>Calculate applicable deductions</small>
+            </div>
+
+        </label>
+
+    </div>
+
+</div>
+
+
+<!-- Payroll Summary -->
+
+<div class="generate-summary">
+
+    <div class="payroll-card summary-box">
+
+        <span>Employees Selected</span>
+        <strong>150</strong>
+
+    </div>
+
+
+    <div class="payroll-card summary-box">
+
+        <span>Gross Payroll</span>
+        <strong>£98,130</strong>
+
+    </div>
+
+
+    <div class="payroll-card summary-box">
+
+        <span>Total Deductions</span>
+        <strong>£12,680</strong>
+
+    </div>
+
+
+    <div class="payroll-card summary-box">
+
+        <span>Estimated Net Payroll</span>
+        <strong>£85,450</strong>
+
+    </div>
+
+</div>
+
+
+<!-- Generate Button -->
+
+<div class="generate-footer">
+
+    <a href="#" class="btn-secondary">
+        Cancel
+    </a>
+
+    <button class="btn-primary generate-button">
+        Generate Payroll
+    </button>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,222 @@
+/* ===============================
+            Google Font
+=================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===============================
+            Colors
+=================================*/
+
+:root {
+
+    --primary: #2563EB;
+    --primary-dark: #1D4ED8;
+
+    --success: #22C55E;
+    --danger: #EF4444;
+    --warning: #F59E0B;
+
+    --background: #F8FAFC;
+
+    --card: #FFFFFF;
+
+    --text: #1E293B;
+
+    --light-text: #64748B;
+
+    --border: #E2E8F0;
+
+    --shadow: 0px 5px 20px rgba(0, 0, 0, .08);
+
+}
+
+/* ===============================
+            Body
+=================================*/
+
+body {
+
+    background: var(--background);
+
+    color: var(--text);
+
+}
+
+/* ===============================
+            Main Content
+=================================*/
+
+.main-content {
+
+    margin-left: 270px;
+
+    min-height: 100vh;
+
+}
+
+/* ===============================
+            Page Content
+=================================*/
+
+.page-content {
+
+    padding: 35px;
+
+}
+
+/* ===============================
+            Cards
+=================================*/
+
+.card-box {
+
+    background: var(--card);
+
+    border-radius: 15px;
+
+    box-shadow: var(--shadow);
+
+    padding: 25px;
+
+}
+
+/* ===============================
+            Buttons
+=================================*/
+
+.btn-primary-custom {
+
+    background: var(--primary);
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 25px;
+
+    border-radius: 8px;
+
+    transition: .3s;
+
+}
+
+.btn-primary-custom:hover {
+
+    background: var(--primary-dark);
+
+}
+
+/* ===============================
+            Tables
+=================================*/
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+th {
+
+    background: var(--primary);
+
+    color: white;
+
+}
+
+th,
+td {
+
+    padding: 15px;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+/* ===============================
+            Inputs
+=================================*/
+
+input,
+select,
+textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 8px;
+
+    outline: none;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+
+    border-color: var(--primary);
+
+}
+
+/* ===============================
+            Headings
+=================================*/
+
+h1 {
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+}
+
+h2 {
+
+    font-size: 25px;
+
+}
+
+h3 {
+
+    font-size: 20px;
+
+}
+
+/* ===============================
+            Utility
+=================================*/
+
+.text-primary {
+
+    color: var(--primary);
+
+}
+
+.text-muted {
+
+    color: var(--light-text);
+
+}
+
+.mt-20 {
+
+    margin-top: 20px;
+
+}
+
+.mb-20 {
+
+    margin-bottom: 20px;
+
+}

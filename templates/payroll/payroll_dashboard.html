@@ -1,0 +1,441 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Payroll Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="payroll-header">
+
+    <div>
+        <h2>Payroll Dashboard</h2>
+        <p>Manage employee salaries, payments and payroll records.</p>
+    </div>
+
+    <div class="payroll-actions">
+        <a href="#" class="btn-secondary">View Payroll</a>
+        <a href="#" class="btn-primary">Generate Payroll</a>
+    </div>
+
+</div>
+
+
+<!-- Summary Cards -->
+
+<div class="payroll-stats">
+
+    <div class="payroll-stat-card">
+        <div class="stat-icon">💰</div>
+
+        <div>
+            <p>Total Payroll</p>
+            <h3>£85,450</h3>
+            <span class="positive">+5.4% from last month</span>
+        </div>
+    </div>
+
+
+    <div class="payroll-stat-card">
+        <div class="stat-icon">👥</div>
+
+        <div>
+            <p>Employees Paid</p>
+            <h3>142</h3>
+            <span>of 150 employees</span>
+        </div>
+    </div>
+
+
+    <div class="payroll-stat-card">
+        <div class="stat-icon">⏳</div>
+
+        <div>
+            <p>Pending Payroll</p>
+            <h3>8</h3>
+            <span class="warning-text">Requires attention</span>
+        </div>
+    </div>
+
+
+    <div class="payroll-stat-card">
+        <div class="stat-icon">📊</div>
+
+        <div>
+            <p>Total Deductions</p>
+            <h3>£12,680</h3>
+            <span>This month</span>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- Main Content -->
+
+<div class="payroll-dashboard-grid">
+
+    <!-- Recent Payroll -->
+
+    <div class="payroll-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Recent Payroll</h3>
+                <p>Latest payroll records</p>
+            </div>
+
+            <a href="#">View All</a>
+
+        </div>
+
+
+        <div class="table-container">
+
+            <table class="payroll-table">
+
+                <thead>
+
+                    <tr>
+                        <th>Employee</th>
+                        <th>Month</th>
+                        <th>Basic Salary</th>
+                        <th>Net Salary</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            <div class="employee-info">
+                                <div class="employee-avatar">JS</div>
+
+                                <div>
+                                    <strong>John Smith</strong>
+                                    <small>EMP001</small>
+                                </div>
+                            </div>
+                        </td>
+
+                        <td>July 2026</td>
+
+                        <td>£3,500</td>
+
+                        <td>£3,120</td>
+
+                        <td>
+                            <span class="status paid">Paid</span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <div class="employee-info">
+
+                                <div class="employee-avatar">EW</div>
+
+                                <div>
+                                    <strong>Emma Wilson</strong>
+                                    <small>EMP002</small>
+                                </div>
+
+                            </div>
+                        </td>
+
+                        <td>July 2026</td>
+
+                        <td>£3,200</td>
+
+                        <td>£2,890</td>
+
+                        <td>
+                            <span class="status paid">Paid</span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <div class="employee-info">
+
+                                <div class="employee-avatar">MJ</div>
+
+                                <div>
+                                    <strong>Michael Jones</strong>
+                                    <small>EMP003</small>
+                                </div>
+
+                            </div>
+                        </td>
+
+                        <td>July 2026</td>
+
+                        <td>£2,900</td>
+
+                        <td>£2,560</td>
+
+                        <td>
+                            <span class="status pending">Pending</span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <div class="employee-info">
+
+                                <div class="employee-avatar">SB</div>
+
+                                <div>
+                                    <strong>Sarah Brown</strong>
+                                    <small>EMP004</small>
+                                </div>
+
+                            </div>
+                        </td>
+
+                        <td>July 2026</td>
+
+                        <td>£3,800</td>
+
+                        <td>£3,410</td>
+
+                        <td>
+                            <span class="status paid">Paid</span>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <!-- Payroll Status -->
+
+    <div class="payroll-card payroll-status-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Payroll Status</h3>
+                <p>July 2026</p>
+            </div>
+
+        </div>
+
+
+        <div class="status-progress">
+
+            <div class="progress-info">
+
+                <span>Payroll Process</span>
+
+                <strong>94.7%</strong>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill"></div>
+
+            </div>
+
+        </div>
+
+
+        <div class="status-item">
+
+            <span class="status-dot completed"></span>
+
+            <div>
+                <strong>142 Employees Paid</strong>
+                <small>Payroll completed</small>
+            </div>
+
+        </div>
+
+
+        <div class="status-item">
+
+            <span class="status-dot pending-dot"></span>
+
+            <div>
+                <strong>8 Employees Pending</strong>
+                <small>Payroll requires processing</small>
+            </div>
+
+        </div>
+
+
+        <div class="status-item">
+
+            <span class="status-dot upcoming"></span>
+
+            <div>
+                <strong>Next Payroll</strong>
+                <small>31 August 2026</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Bottom Section -->
+
+<div class="payroll-bottom-grid">
+
+    <!-- Salary Breakdown -->
+
+    <div class="payroll-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Salary Breakdown</h3>
+                <p>Current month overview</p>
+            </div>
+
+        </div>
+
+
+        <div class="salary-breakdown">
+
+            <div class="breakdown-row">
+
+                <span>Basic Salary</span>
+
+                <strong>£72,770</strong>
+
+            </div>
+
+
+            <div class="breakdown-row">
+
+                <span>Allowances</span>
+
+                <strong>£8,450</strong>
+
+            </div>
+
+
+            <div class="breakdown-row">
+
+                <span>Bonuses</span>
+
+                <strong>£4,230</strong>
+
+            </div>
+
+
+            <div class="breakdown-row deduction">
+
+                <span>Deductions</span>
+
+                <strong>-£12,680</strong>
+
+            </div>
+
+
+            <div class="breakdown-total">
+
+                <span>Net Payroll</span>
+
+                <strong>£72,770</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Quick Actions -->
+
+    <div class="payroll-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Quick Actions</h3>
+                <p>Frequently used payroll functions</p>
+            </div>
+
+        </div>
+
+
+        <div class="quick-actions">
+
+            <a href="#" class="quick-action">
+
+                <span class="quick-icon">➕</span>
+
+                <div>
+                    <strong>Generate Payroll</strong>
+                    <small>Create monthly payroll</small>
+                </div>
+
+            </a>
+
+
+            <a href="#" class="quick-action">
+
+                <span class="quick-icon">📄</span>
+
+                <div>
+                    <strong>View Payslips</strong>
+                    <small>View employee payslips</small>
+                </div>
+
+            </a>
+
+
+            <a href="#" class="quick-action">
+
+                <span class="quick-icon">📊</span>
+
+                <div>
+                    <strong>Payroll Reports</strong>
+                    <small>Generate payroll reports</small>
+                </div>
+
+            </a>
+
+
+            <a href="#" class="quick-action">
+
+                <span class="quick-icon">⚙️</span>
+
+                <div>
+                    <strong>Salary Structure</strong>
+                    <small>Manage salary components</small>
+                </div>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

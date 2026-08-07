@@ -1,0 +1,703 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Applicants
+{% endblock %}
+
+{% block content %}
+
+<div class="recruitment-page-header">
+
+    <div>
+        <h2>Applicants</h2>
+        <p>Manage and review candidates who applied for your vacancies.</p>
+    </div>
+
+    <div class="recruitment-actions">
+
+        <a href="#" class="recruitment-btn-secondary">
+            Export
+        </a>
+
+        <a href="#" class="recruitment-btn-primary">
+            + Add Applicant
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- Applicant Statistics -->
+
+<div class="recruitment-stats">
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            👥
+        </div>
+
+        <div>
+            <p>Total Applicants</p>
+            <h3>186</h3>
+            <span>All applications</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            🔍
+        </div>
+
+        <div>
+            <p>Under Review</p>
+            <h3>64</h3>
+            <span>Currently being reviewed</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ⭐
+        </div>
+
+        <div>
+            <p>Shortlisted</p>
+            <h3>38</h3>
+            <span>Selected for next stage</span>
+        </div>
+
+    </div>
+
+
+    <div class="recruitment-stat-card">
+
+        <div class="recruitment-stat-icon">
+            ✓
+        </div>
+
+        <div>
+            <p>Hired</p>
+            <h3>12</h3>
+            <span>Successfully hired</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Filters -->
+
+<div class="recruitment-card recruitment-filter-card">
+
+    <div class="recruitment-filters">
+
+        <div class="recruitment-search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                placeholder="Search applicant name, email..."
+            >
+
+        </div>
+
+
+        <select>
+
+            <option>All Jobs</option>
+            <option>Software Developer</option>
+            <option>HR Executive</option>
+            <option>Financial Analyst</option>
+            <option>Marketing Specialist</option>
+            <option>Data Analyst Intern</option>
+
+        </select>
+
+
+        <select>
+
+            <option>All Status</option>
+            <option>Applied</option>
+            <option>Screening</option>
+            <option>Shortlisted</option>
+            <option>Interview</option>
+            <option>Hired</option>
+            <option>Rejected</option>
+
+        </select>
+
+
+        <select>
+
+            <option>Sort By</option>
+            <option>Newest</option>
+            <option>Oldest</option>
+            <option>Name A-Z</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+
+<!-- Applicant Table -->
+
+<div class="recruitment-card">
+
+    <div class="recruitment-card-header">
+
+        <div>
+
+            <h3>All Applicants</h3>
+
+            <p>Review candidates and manage their recruitment status.</p>
+
+        </div>
+
+        <span class="recruitment-result-count">
+            186 Applicants
+        </span>
+
+    </div>
+
+
+    <div class="recruitment-table-wrapper">
+
+        <table class="recruitment-table applicant-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Applicant</th>
+                    <th>Applied For</th>
+                    <th>Applied Date</th>
+                    <th>Experience</th>
+                    <th>Rating</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <!-- Applicant 1 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                JA
+                            </div>
+
+                            <div>
+
+                                <strong>James Anderson</strong>
+
+                                <span>
+                                    james@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Software Developer
+                    </td>
+
+
+                    <td>
+                        28 July 2026
+                    </td>
+
+
+                    <td>
+                        2 Years
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-rating">
+                            ★ 4.8
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-status screening">
+                            Screening
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Applicant 2 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                SW
+                            </div>
+
+                            <div>
+
+                                <strong>Sarah Wilson</strong>
+
+                                <span>
+                                    sarah@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Software Developer
+                    </td>
+
+
+                    <td>
+                        27 July 2026
+                    </td>
+
+
+                    <td>
+                        3 Years
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-rating">
+                            ★ 4.7
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-status shortlisted">
+                            Shortlisted
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Applicant 3 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                MB
+                            </div>
+
+                            <div>
+
+                                <strong>Michael Brown</strong>
+
+                                <span>
+                                    michael@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        HR Executive
+                    </td>
+
+
+                    <td>
+                        26 July 2026
+                    </td>
+
+
+                    <td>
+                        4 Years
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-rating">
+                            ★ 4.5
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-status interview">
+                            Interview
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Applicant 4 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                EM
+                            </div>
+
+                            <div>
+
+                                <strong>Emma Miller</strong>
+
+                                <span>
+                                    emma@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Financial Analyst
+                    </td>
+
+
+                    <td>
+                        25 July 2026
+                    </td>
+
+
+                    <td>
+                        2 Years
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-rating">
+                            ★ 4.6
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-status applied">
+                            Applied
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Applicant 5 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                DW
+                            </div>
+
+                            <div>
+
+                                <strong>Daniel Wilson</strong>
+
+                                <span>
+                                    daniel@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Marketing Specialist
+                    </td>
+
+
+                    <td>
+                        24 July 2026
+                    </td>
+
+
+                    <td>
+                        5 Years
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-rating">
+                            ★ 4.3
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-status hired">
+                            Hired
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <!-- Applicant 6 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="applicant-info">
+
+                            <div class="applicant-avatar">
+                                OL
+                            </div>
+
+                            <div>
+
+                                <strong>Olivia Lewis</strong>
+
+                                <span>
+                                    olivia@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Data Analyst Intern
+                    </td>
+
+
+                    <td>
+                        23 July 2026
+                    </td>
+
+
+                    <td>
+                        Fresher
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-rating">
+                            ★ 4.4
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="applicant-status rejected">
+                            Rejected
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="job-actions">
+
+                            <a href="#">
+                                View
+                            </a>
+
+                            <a href="#">
+                                Edit
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <div class="recruitment-pagination">
+
+        <span>
+            Showing 1–6 of 186 applicants
+        </span>
+
+        <div class="pagination-controls">
+
+            <button disabled>‹</button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <button>→</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

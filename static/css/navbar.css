@@ -1,0 +1,127 @@
+.navbar-custom {
+
+    height: 80px;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 35px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .05);
+
+}
+
+.navbar-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+.search-box {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: #F1F5F9;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+}
+
+.search-box input {
+
+    border: none;
+
+    background: transparent;
+
+    outline: none;
+
+    width: 200px;
+
+}
+
+.notification {
+
+    position: relative;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+}
+
+.badge {
+
+    position: absolute;
+
+    top: -5px;
+
+    right: -8px;
+
+    background: red;
+
+    color: white;
+
+    border-radius: 50%;
+
+    width: 18px;
+
+    height: 18px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 10px;
+
+}
+
+.profile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.profile img {
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+}
+
+.profile h6 {
+
+    margin: 0;
+
+    font-weight: 600;
+
+}
+
+.profile small {
+
+    color: #64748B;
+
+}
