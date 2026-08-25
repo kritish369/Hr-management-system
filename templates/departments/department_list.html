@@ -70,198 +70,27 @@ Departments
 </thead>
 
 <tbody>
+    {% for department in departments %}
+    <tr>
+        
+        <td> {{ department.id }}</td>
+        <td> {{ department.name }}</td>
+        <td> {{ department.manager }}</td>
+        <td>10</td>
+        <td>{{ department.status }}</td>
+        <td>
+            <a href="{% url 'department_detail' department.id %}" class="btn btn-primary">View</a>
+            <a href="#" class="btn btn-secondary">Edit</a>
+            <form action="{% url 'delete_department' department.id %}" method="post" style="display: inline;">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-danger">Delete</button>
+            </form>
+        </td>
+    </tr>
+    {% endfor %}
 
-<tr>
 
-<td>DEP001</td>
 
-<td>
-
-<div class="department-info">
-
-<div class="department-icon blue">
-
-<i class="bi bi-laptop"></i>
-
-</div>
-
-<div>
-
-<h6>Information Technology</h6>
-
-<small>Software & Infrastructure</small>
-
-</div>
-
-</div>
-
-</td>
-
-<td>John Smith</td>
-
-<td>28</td>
-
-<td>
-
-<span class="status active">
-
-Active
-
-</span>
-
-</td>
-
-<td>
-
-<button class="action-btn view">
-
-<i class="bi bi-eye-fill"></i>
-
-</button>
-
-<button class="action-btn edit">
-
-<i class="bi bi-pencil-fill"></i>
-
-</button>
-
-<button class="action-btn delete">
-
-<i class="bi bi-trash-fill"></i>
-
-</button>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>DEP002</td>
-
-<td>
-
-<div class="department-info">
-
-<div class="department-icon green">
-
-<i class="bi bi-people-fill"></i>
-
-</div>
-
-<div>
-
-<h6>Human Resources</h6>
-
-<small>Hiring & Employee Relations</small>
-
-</div>
-
-</div>
-
-</td>
-
-<td>Emma Wilson</td>
-
-<td>9</td>
-
-<td>
-
-<span class="status active">
-
-Active
-
-</span>
-
-</td>
-
-<td>
-
-<button class="action-btn view">
-
-<i class="bi bi-eye-fill"></i>
-
-</button>
-
-<button class="action-btn edit">
-
-<i class="bi bi-pencil-fill"></i>
-
-</button>
-
-<button class="action-btn delete">
-
-<i class="bi bi-trash-fill"></i>
-
-</button>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>DEP003</td>
-
-<td>
-
-<div class="department-info">
-
-<div class="department-icon orange">
-
-<i class="bi bi-cash-stack"></i>
-
-</div>
-
-<div>
-
-<h6>Finance</h6>
-
-<small>Accounts & Payroll</small>
-
-</div>
-
-</div>
-
-</td>
-
-<td>David Brown</td>
-
-<td>13</td>
-
-<td>
-
-<span class="status leave-status">
-
-Inactive
-
-</span>
-
-</td>
-
-<td>
-
-<button class="action-btn view">
-
-<i class="bi bi-eye-fill"></i>
-
-</button>
-
-<button class="action-btn edit">
-
-<i class="bi bi-pencil-fill"></i>
-
-</button>
-
-<button class="action-btn delete">
-
-<i class="bi bi-trash-fill"></i>
-
-</button>
-
-</td>
-
-</tr>
 
 </tbody>
 

@@ -15,7 +15,9 @@ Add Department
 
 </div>
 
-<form>
+<form method = "POST" action = "{% url 'add_department' %}" enctype="multipart/form-data">
+
+    {% csrf_token %}
 
 <div class="card-box form-card">
 
@@ -27,18 +29,18 @@ Department Information
 
 <div class="form-group">
 <label>Department Name</label>
-<input type="text" placeholder="Information Technology">
+<input type="text" name="department_name" placeholder="Information Technology" required>
 </div>
 
 <div class="form-group">
 <label>Department Code</label>
-<input type="text" placeholder="IT001">
+<input type="text" placeholder="IT001" name = "department_code" required>
 </div>
 
 <div class="form-group">
 <label>Department Manager</label>
 
-<select>
+<select name="department_manager" required>
 
 <option>Select Manager</option>
 <option>John Smith</option>
@@ -50,29 +52,29 @@ Department Information
 
 <div class="form-group">
 <label>Location</label>
-<input type="text" placeholder="Head Office">
+<input type="text" placeholder="Head Office"  name = "location" required>
 </div>
 
 <div class="form-group">
 <label>Email</label>
-<input type="email" placeholder="it@company.com">
+<input type="email" placeholder="it@company.com" name = "email" required>
 </div>
 
 <div class="form-group">
 <label>Phone Extension</label>
-<input type="text" placeholder="101">
+<input type="text" placeholder="101" name = "phone_extension" required>
 </div>
 
 <div class="form-group">
 <label>Budget (£)</label>
-<input type="number" placeholder="500000">
+<input type="number" placeholder="500000" name = "budget" required>
 </div>
 
 <div class="form-group">
 
 <label>Status</label>
 
-<select>
+<select name="status">
 
 <option>Active</option>
 <option>Inactive</option>
@@ -88,7 +90,7 @@ Department Information
 <label>Description</label>
 
 <textarea rows="5"
-placeholder="Department description..."></textarea>
+placeholder="Department description..." name="description"></textarea>
 
 </div>
 
@@ -96,7 +98,7 @@ placeholder="Department description..."></textarea>
 
 <label>Department Logo</label>
 
-<input type="file">
+<input type="file" name="department_logo">
 
 </div>
 

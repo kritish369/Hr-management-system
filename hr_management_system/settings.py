@@ -122,3 +122,6 @@ STATICFILES_DIRS = [
 
 MEDIA_URL = "media/"
 MEDIA_ROOT = BASE_DIR / "media"
+LOGIN_URL = "login"  # Redirect to login page if user is not authenticated
+LOGIN_REDIRECT_URL = "home"  # Redirect to home page after successful login
+LOGOUT_REDIRECT_URL = "login"  # Redirect to login page after logout

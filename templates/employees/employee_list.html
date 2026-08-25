@@ -130,14 +130,14 @@ Employees
     </button>
 </a>
 
-<a href ="#">
-    <button class="action-btn delete"> 
-<i class="bi bi-trash-fill"></i>
-</button>
+<a href = "#">
+    <form method="POST" action="{% url 'delete_employee' employee.id %}">
+        {% csrf_token %}
+        <button class="action-btn delete" type="submit"> 
+            <i class="bi bi-trash-fill"></i>
+        </button>
+    </form>
 </a>
-
-
-
 </tr>
 {% empty %}
 <tr>

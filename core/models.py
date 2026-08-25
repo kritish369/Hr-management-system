@@ -52,4 +52,22 @@ class Employee(models.Model):
     class Meta:
         ordering = ["-created_at"]
     
-    
+class Department(models.Model):
+    name = models.CharField(max_length=100)
+    id = models.AutoField(primary_key=True)
+    manager = models.CharField(max_length=100)
+    location = models.CharField(max_length=100)
+    email = models.EmailField()
+    phone_extension = models.CharField(max_length=10)
+    budget = models.DecimalField(max_digits=12, decimal_places=2)
+    status = models.CharField(max_length=20, choices=[("Active", "Active"), ("Inactive", "Inactive")])
+    description = models.TextField(blank=True)
+    department_logo = models.ImageField(upload_to="departments/", blank=True, null=True)
+
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.name
+
+    class Meta:
+        ordering = ["-created_at"]

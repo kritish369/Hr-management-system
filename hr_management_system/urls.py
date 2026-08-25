@@ -22,15 +22,19 @@ from hr_management_system import views
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("", views.dashboard, name="dashboard"),
+    #authentication
+    path("login/", views.login_view, name="login"),
+    path("logout/", views.logout_view, name="logout"),
     # Employee URLS 
-    
     path("employees/employee_list/", views.employee_list, name="employee_list"),
     path("employees/employee_detail/<int:employee_id>", views.employee_detail, name="employee_detail"),
     path("employees/add_employees/", views.add_employees, name="add_employees"),
+    path("employees/delete_employee/<int:employee_id>/", views.delete_employee, name="delete_employee"),
     # Department URLS
     path("departments/department_list/", views.department_list, name="department_list"),
-    path("departments/department_detail/", views.department_detail, name="department_detail"),
+    path("departments/department_detail/<int:department_id>", views.department_detail, name="department_detail"),
     path("departments/add_department/", views.add_department, name="add_department"),
+    path("departments/delete_department/<int:department_id>/", views.delete_department, name="delete_department"),
     # Attendance URLS
     path("attendance/attendance_list/", views.attendance_list, name="attendance_list"),
     path("attendance/attendance_detail/", views.attendance_detail, name="attendance_detail"),
@@ -73,7 +77,6 @@ urlpatterns = [
     path("performance/feedback/", views.feedback, name="feedback"),
     path("performance/goals_list/", views.goals_list, name="goals_list"),
     path("performance/performance_dashboard/", views.performance_dashboard, name="performance_dashboard"),
-    
     # Settings URLS
     path("settings/attendance_settings/", views.attendance_settings, name="attendance_settings"),
     path("settings/leave_settings/", views.leave_settings, name="leave_settings"),
