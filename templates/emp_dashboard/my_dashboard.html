@@ -1,0 +1,237 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}HR Management System{% endblock %}</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/sidebar.css' %}">
+    <link rel="stylesheet" href="{% static 'css/navbar.css' %}">
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+    <link rel="stylesheet" href="{% static 'css/employees.css' %}">
+    <link rel="stylesheet" href="{% static 'css/departments.css' %}">
+    <link rel="stylesheet" href="{% static 'css/attendance.css' %}">
+    <link rel="stylesheet" href="{% static 'css/leave.css' %}">
+    <link rel="stylesheet" href="{% static 'css/payroll.css' %}">
+    <link rel="stylesheet" href="{% static 'css/recruitment.css' %}">
+    <link rel="stylesheet" href="{% static 'css/performance.css' %}">
+    <link rel = "stylesheet" href = "{% static 'css/settings.css' %}">
+    <link rel = "stylesheet" href = "{% static 'css/authentication.css' %}">
+
+    {% block head %}
+    {% endblock %}
+
+    {% block css %}
+    {% endblock %}
+</head>
+
+<body>
+    <div class="sidebar">
+
+    <div class="logo">
+
+        <i class="bi bi-buildings-fill"></i>
+
+        <span>HR System</span>
+
+    </div>
+
+    <ul class="menu">
+
+       
+        
+
+        <li>
+            <a href="{% url 'leave_request' %}">
+                <i class="bi bi-airplane"></i>
+                Leave
+            </a>
+        </li>
+
+        <li>
+            <a href="{% url 'settings_dashboard' %}">
+                <i class="bi bi-gear-fill"></i>
+                Settings
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+
+    
+
+    <!-- Main Area -->
+    <div class="main-content">
+        <nav class="navbar-custom">
+
+    <div class="navbar-left">
+
+        <a href="{% url 'my_dashboard' %}">
+            <h4>My Dashboard</h4>
+        </a>
+
+    </div>
+
+    <div class="navbar-right">
+         <div class="profile">
+
+            <img src="https://i.pravatar.cc/100" alt="Profile">
+
+            <div>
+
+                <h6>Kritish Maharjan</h6>
+
+                <small>Employeer</small>
+
+            </div>
+
+        </div>
+        <div class="logout-button">
+            <button onclick="window.location.href='{% url 'logout' %}'" class="btn-logout" name =  "logout">
+                <i class="bi bi-box-arrow-right"></i>
+                Logout
+            </button>
+
+            
+        </div>
+
+    </div>
+
+</nav>
+
+        
+
+        <!-- Page Content -->
+        <div class="page-content">
+
+            {% block content %}
+            
+
+
+
+
+
+
+
+<div class="profile-container">
+    
+
+    <div class="profile-card">
+
+        {% if emp.profile_picture %}
+        <img src="{{ emp.profile_picture.url }}" alt="Employee">
+        {% else %}
+        <img src="https://i.pravatar.cc/300?u={{ emp.id }}" alt="Employee">
+        {% endif %}
+
+        <h3>{{ emp.first_name }} {{ emp.last_name }}</h3>
+
+        <p>{{ emp.position }}</p>
+
+        {% if emp.status == "Active" %}
+        <span class="status active">Active</span>
+        {% elif emp.status == "Probation" %}
+        <span class="status leave-status">Probation</span>
+        {% else %}
+        <span class="status danger-status">Inactive</span>
+        {% endif %}
+
+    </div>
+
+
+
+    <div class="details-card">
+
+        <h4>Personal Information</h4>
+
+        <div class="details-grid">
+
+            <div>
+                <label>Employee ID</label>
+                <p>{{ emp.employee_id }}</p>
+            </div>
+
+            <div>
+                <label>Department</label>
+                <p>{{ emp.department }}</p>
+            </div>
+
+            <div>
+                <label>Email</label>
+                <p>{{ emp.email }}</p>
+            </div>
+
+            <div>
+                <label>Phone</label>
+                <p>{{ emp.phone_number }}</p>
+            </div>
+
+            <div>
+                <label>Gender</label>
+                <p>{{ emp.gender }}
+            </div>
+
+            <div>
+                <label>Date of Birth</label>
+                <p>{{ emp.date_of_birth }}</p>
+            </div>
+
+            <div>
+                <label>Joining Date</label>
+                <p>{{ emp.joining_date }}</p>
+            </div>
+
+            <div>
+                <label>Salary</label>
+                <p>£{{ emp.salary|floatformat:2 }}</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <h4>Address</h4>
+
+        <p>
+            {{ emp.address }}
+           
+        </p>
+
+    </div>
+
+</div>
+
+
+
+            {% endblock %}
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    {% block js %}
+    {% endblock %}
+
+</body>
+</html>

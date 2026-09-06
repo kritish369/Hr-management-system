@@ -14,8 +14,8 @@ Payroll Dashboard
     </div>
 
     <div class="payroll-actions">
-        <a href="#" class="btn-secondary">View Payroll</a>
-        <a href="#" class="btn-primary">Generate Payroll</a>
+        <a href="{% url 'payroll_list'%}" class="btn-secondary">View Payroll</a>
+        <a href="{% url 'generate_payroll'%}" class="btn-primary">Generate Payroll</a>
     </div>
 
 </div>
@@ -86,7 +86,7 @@ Payroll Dashboard
                 <p>Latest payroll records</p>
             </div>
 
-            <a href="#">View All</a>
+            <a href="{% url 'payroll_list'%}">View All</a>
 
         </div>
 
@@ -385,7 +385,7 @@ Payroll Dashboard
 
         <div class="quick-actions">
 
-            <a href="#" class="quick-action">
+            <a href="{% url 'generate_payroll' %}" class="quick-action">
 
                 <span class="quick-icon">➕</span>
 
@@ -397,7 +397,7 @@ Payroll Dashboard
             </a>
 
 
-            <a href="#" class="quick-action">
+            <a href="{% url 'payroll_list' %}" class="quick-action">
 
                 <span class="quick-icon">📄</span>
 
@@ -421,7 +421,7 @@ Payroll Dashboard
             </a>
 
 
-            <a href="#" class="quick-action">
+            <a href="{% url 'salary_structure' %}" class="quick-action">
 
                 <span class="quick-icon">⚙️</span>
 

@@ -30,6 +30,9 @@ urlpatterns = [
     path("employees/employee_detail/<int:employee_id>", views.employee_detail, name="employee_detail"),
     path("employees/add_employees/", views.add_employees, name="add_employees"),
     path("employees/delete_employee/<int:employee_id>/", views.delete_employee, name="delete_employee"),
+    #Employee dashboard URLS
+    path("emp_dashboard/my_dashboard/", views.my_dashboard, name="my_dashboard"),
+    path("emp_dashboard/leave_request/", views.leave_request, name="leave_request"),
     # Department URLS
     path("departments/department_list/", views.department_list, name="department_list"),
     path("departments/department_detail/<int:department_id>", views.department_detail, name="department_detail"),
@@ -49,11 +52,13 @@ urlpatterns = [
     # Payroll URLS
     path("payroll/payroll_list/", views.payroll_list, name="payroll_list"),
     path("payroll/payroll_detail/", views.payroll_detail, name="payroll_detail"),
-    path("payroll/salary_structure", views.salary_structure, name="salary_structure"),
+    path("payroll/salary_structure/", views.salary_structure, name="salary_structure"),
     path("payroll/payroll_dashboard/", views.payroll_dashboard, name="payroll_dashboard"),
-    path("payroll/payslip.html/", views.payslip, name="payslip"),
+    path("payroll/payslip/", views.payslip, name="payslip"),
     path("payroll/generate_payroll/", views.generate_payroll, name="generate_payroll"),
     path("payroll/payroll_history/", views.payroll_history, name="payroll_history"),
+    path("payroll/payroll_list/", views.payroll_list, name="payroll_list"),
+    path("payroll/generate_payroll/", views.generate_payroll, name="generate_payroll"),
     
     #Recruitment URLS
     path("recruitment/add_applicant/", views.add_applicant, name="add_applicant"),

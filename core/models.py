@@ -1,4 +1,5 @@
 from django.db import models
+from django.contrib.auth.models import User
 
 
 class Employee(models.Model):
@@ -21,10 +22,13 @@ class Employee(models.Model):
         ("Inactive", "Inactive"),
         ("Probation", "Probation"),
     ]
+    ROLE_CHOICES = [("Employee","Employee"),("Admin","Admin")]
+    user = models.OneToOneField(User, on_delete=models.CASCADE, null=True, blank=True)
 
     # Personal Information
     first_name = models.CharField(max_length=100)
     last_name = models.CharField(max_length=100)
+   
     email = models.EmailField()
     phone_number = models.CharField(max_length=20)
     gender = models.CharField(max_length=10, choices=GENDER_CHOICES)
@@ -37,6 +41,7 @@ class Employee(models.Model):
     joining_date = models.DateField(null=True, blank=True)
     salary = models.DecimalField(max_digits=10, decimal_places=2, default=0)
     status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="Active")
+    role = models.CharField(max_length=50,choices=ROLE_CHOICES)
 
     # Address
     address = models.TextField(blank=True)

@@ -1,10 +1,15 @@
+
 from urllib import request
+from django.db.models import Sum
 
 from django.shortcuts import redirect, render
 from core.models import Employee, Department
 from django.contrib.auth.decorators import login_required
-from django.contrib.auth import authenticate, login as auth_login , logout as auth_logout
+from django.contrib.auth import authenticate, login as auth_login , logout as auth_logout 
 from django.contrib import messages
+from django.contrib.auth.models import User
+
+print("### views.py LOADED FROM:", __file__) 
 
 #authentication views
 def logout_view(request):
@@ -12,18 +17,40 @@ def logout_view(request):
     auth_logout(request)
     return redirect("login")  # Redirect to the login page after logout
 def login_view(request):
+    
     if request.method == "POST":
         username = request.POST.get("username")
         password = request.POST.get("password")
         user = authenticate(request, username=username, password=password)
-        if user is not None and user.is_staff:
-            auth_login(request, user)
-            return redirect("dashboard")  # Redirect to the dashboard after successful login
+
+        if user is not None:
+            auth_login(request, user)  # log in once here
+
+            if user.is_superuser:
+                return redirect("dashboard")
+
+            try:
+                if user.employee.role == "Employee":
+                    return redirect("my_dashboard")
+                else:
+                    messages.error(request, "You do not have permission to access this page.")
+                    return redirect("login")
+            except Employee.DoesNotExist:
+                messages.error(request, "No employee profile linked to this account.")
+                return redirect("login")
+
         else:
             messages.error(request, "Invalid username or password.")
-            
-    return render(request, "authentication/login.html")
 
+    return render(request, "authentication/login.html")
+@login_required
+def my_dashboard(request):
+    emp = Employee.objects.filter(user=request.user).first()
+    
+    return render(request, "emp_dashboard/my_dashboard.html", {"emp": emp})
+@login_required
+def leave_request(request):
+    return render(request, "emp_dashboard/leave_request.html")
 #dashboard
 @login_required
 def dashboard(request):
@@ -56,8 +83,13 @@ def employee_detail(request,employee_id ):
 def add_employees(request):
     if request.method == "POST":
         # Process the form data here
+        user = User.objects.create_user(
+                    username=request.POST.get("employee_id"),
+                    password=request.POST.get("password"),)# Redirect to the employee list page after successful submission
         
+
         Employee.objects.create(
+            user = user,
             first_name=request.POST.get("first_name"),
             last_name=request.POST.get("last_name"),
             email=request.POST.get("email"),
@@ -72,9 +104,11 @@ def add_employees(request):
             status=request.POST.get("status"),
             address=request.POST.get("address"),
             profile_picture=request.FILES.get("profile_picture"),
+            role =request.POST.get("role")
         )
+        
         return redirect("employee_list")  # Redirect to the employee list page after successful submission
-    
+        
     return render(request, "employees/add_employees.html")
 
 @login_required
@@ -165,10 +199,19 @@ def payslip(request):
     return render(request, "payroll/payslip.html")
 @login_required
 def generate_payroll(request):
-    return render(request, "payroll/generate_payroll.html")
+    employees = Employee.objects.all()
+    count = Employee.objects.count()
+    print("### DEBUG count =", count, "employees =", list(employees))
+    emp_salary = Employee.objects.aggregate(total_salary=Sum('salary'))['total_salary'] or 0
+    monthly_salary = emp_salary / 12
+    return render(request, "payroll/generate_payroll.html",{"count": count, "monthly_salary": monthly_salary, "employees": employees})
 @login_required
 def payroll_history(request):
     return render(request, "payroll/payroll_history.html")
+@login_required
+def payroll_list(request):
+    return render(request, "payroll/payroll_list.html")
+
 # Recruitment views
 @login_required
 def recruitment_dashboard(request):

@@ -6,6 +6,9 @@ Generate Payroll
 
 {% block content %}
 
+<form method="post">
+{% csrf_token %}
+
 <div class="payroll-page-header">
 
     <div>
@@ -14,7 +17,7 @@ Generate Payroll
     </div>
 
     <div class="payroll-actions">
-        <a href="#" class="btn-secondary">Cancel</a>
+        <a href="{% url 'payroll_dashboard' %}" class="btn-secondary">Cancel</a>
     </div>
 
 </div>
@@ -25,70 +28,48 @@ Generate Payroll
 <div class="payroll-card generate-card">
 
     <div class="card-header">
-
         <div>
             <h3>Payroll Period</h3>
             <p>Select the period for which you want to generate payroll.</p>
         </div>
-
     </div>
-
 
     <div class="generate-form-grid">
 
         <div class="form-group">
-
             <label>Payroll Month</label>
-
-            <select>
+            <select name="payroll_month">
                 <option>July 2026</option>
                 <option>August 2026</option>
                 <option>September 2026</option>
                 <option>October 2026</option>
             </select>
-
         </div>
 
-
         <div class="form-group">
-
             <label>Payment Date</label>
-
-            <input type="date" value="2026-07-31">
-
+            <input type="date" name="payment_date" value="2026-07-31">
         </div>
 
-
         <div class="form-group">
-
             <label>Department</label>
-
-            <select>
-
+            <select name="department">
                 <option>All Departments</option>
                 <option>Human Resources</option>
                 <option>IT Department</option>
                 <option>Finance</option>
                 <option>Marketing</option>
-
             </select>
-
         </div>
 
-
         <div class="form-group">
-
             <label>Employee Type</label>
-
-            <select>
-
+            <select name="employee_type">
                 <option>All Employees</option>
                 <option>Full Time</option>
                 <option>Part Time</option>
                 <option>Contract</option>
-
             </select>
-
         </div>
 
     </div>
@@ -101,108 +82,48 @@ Generate Payroll
 <div class="payroll-card generate-card">
 
     <div class="card-header">
-
         <div>
             <h3>Employees</h3>
             <p>Select employees to include in this payroll.</p>
         </div>
-
-        <span class="employee-count">
-            150 Employees
-        </span>
-
+        <span class="employee-count">{{ count }} Employees</span>
     </div>
-
 
     <div class="employee-selection">
 
         <label class="select-all">
-
-            <input type="checkbox">
-
+            <input type="checkbox" id="select-all">
             <span>Select All Employees</span>
-
         </label>
 
-
+        {% for employee in employees %}
         <div class="employee-selection-row">
 
-            <input type="checkbox" checked>
+            <input
+                type="checkbox"
+                name="employee_ids"
+                value="{{ employee.id }}"
+                class="employee-checkbox"
+                data-basic="{{ employee.basic_salary }}"
+                data-allowance="{{ employee.housing_allowance|add:employee.transport_allowance }}"
+                data-bonus="{{ employee.bonus }}"
+                data-deduction="{{ employee.tax|add:employee.insurance|add:employee.social_security }}"
+                checked
+            >
 
             <div class="employee-avatar">JS</div>
 
             <div class="selection-employee">
-
-                <strong>John Smith</strong>
-                <small>EMP001 · IT Department</small>
-
+                <strong>{{ employee.name }}</strong>
+                <small>{{ employee.employee_id }}</small>
             </div>
 
             <strong class="selection-salary">
-                £3,120
+                £{{ employee.basic_salary|floatformat:2 }}
             </strong>
 
         </div>
-
-
-        <div class="employee-selection-row">
-
-            <input type="checkbox" checked>
-
-            <div class="employee-avatar">EW</div>
-
-            <div class="selection-employee">
-
-                <strong>Emma Wilson</strong>
-                <small>EMP002 · Human Resources</small>
-
-            </div>
-
-            <strong class="selection-salary">
-                £2,890
-            </strong>
-
-        </div>
-
-
-        <div class="employee-selection-row">
-
-            <input type="checkbox" checked>
-
-            <div class="employee-avatar">MJ</div>
-
-            <div class="selection-employee">
-
-                <strong>Michael Jones</strong>
-                <small>EMP003 · Finance</small>
-
-            </div>
-
-            <strong class="selection-salary">
-                £2,560
-            </strong>
-
-        </div>
-
-
-        <div class="employee-selection-row">
-
-            <input type="checkbox" checked>
-
-            <div class="employee-avatar">SB</div>
-
-            <div class="selection-employee">
-
-                <strong>Sarah Brown</strong>
-                <small>EMP004 · Marketing</small>
-
-            </div>
-
-            <strong class="selection-salary">
-                £3,410
-            </strong>
-
-        </div>
+        {% endfor %}
 
     </div>
 
@@ -214,62 +135,44 @@ Generate Payroll
 <div class="payroll-card generate-card">
 
     <div class="card-header">
-
         <div>
             <h3>Payroll Calculation</h3>
             <p>Configure the salary components included in payroll.</p>
         </div>
-
     </div>
-
 
     <div class="calculation-options">
 
         <label class="calculation-option">
-
-            <input type="checkbox" checked>
-
+            <input type="checkbox" id="include_basic" name = "include_basic" checked>
             <div>
                 <strong>Basic Salary</strong>
                 <small>Include employee basic salary</small>
             </div>
-
         </label>
 
-
         <label class="calculation-option">
-
-            <input type="checkbox" checked>
-
+            <input type="checkbox" id="include_allowances" name = "include_allowances" checked>
             <div>
                 <strong>Allowances</strong>
                 <small>Include eligible employee allowances</small>
             </div>
-
         </label>
 
-
         <label class="calculation-option">
-
-            <input type="checkbox" checked>
-
+            <input type="checkbox" id="include_bonuses" name = "include_bonuses" checked>
             <div>
                 <strong>Bonuses</strong>
                 <small>Include applicable bonuses</small>
             </div>
-
         </label>
 
-
         <label class="calculation-option">
-
-            <input type="checkbox" checked>
-
+            <input type="checkbox" id="include_deductions" name = "include_deductions" checked>
             <div>
                 <strong>Deductions</strong>
                 <small>Calculate applicable deductions</small>
             </div>
-
         </label>
 
     </div>
@@ -277,39 +180,28 @@ Generate Payroll
 </div>
 
 
-<!-- Payroll Summary -->
+<!-- Payroll Summary (live, JS-driven) -->
 
 <div class="generate-summary">
 
     <div class="payroll-card summary-box">
-
         <span>Employees Selected</span>
-        <strong>150</strong>
-
+        <strong id="summary-count">0</strong>
     </div>
 
-
     <div class="payroll-card summary-box">
-
         <span>Gross Payroll</span>
-        <strong>£98,130</strong>
-
+        <strong id="summary-gross">£0.00</strong>
     </div>
 
-
     <div class="payroll-card summary-box">
-
         <span>Total Deductions</span>
-        <strong>£12,680</strong>
-
+        <strong id="summary-deductions">£0.00</strong>
     </div>
 
-
     <div class="payroll-card summary-box">
-
         <span>Estimated Net Payroll</span>
-        <strong>£85,450</strong>
-
+        <strong id="summary-net">£0.00</strong>
     </div>
 
 </div>
@@ -318,15 +210,113 @@ Generate Payroll
 <!-- Generate Button -->
 
 <div class="generate-footer">
-
-    <a href="#" class="btn-secondary">
-        Cancel
-    </a>
-
-    <button class="btn-primary generate-button">
-        Generate Payroll
-    </button>
-
+    <a href="{% url 'payroll_dashboard' %}" class="btn-secondary">Cancel</a>
+    <button type="submit" class="btn-primary generate-button">Generate Payroll</button>
 </div>
 
+</form>
+
+{% endblock %}
+
+{% block js %}
+<script>
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    // Grab all the employee checkboxes as a list we can loop over.
+    const employeeCheckboxes = document.querySelectorAll('.employee-checkbox');
+
+    // Grab the "select all" checkbox.
+    const selectAll = document.getElementById('select-all');
+
+    // Grab the 4 calculation option checkboxes individually.
+    const includeBasic = document.getElementById('include_basic');
+    const includeAllowances = document.getElementById('include_allowances');
+    const includeBonuses = document.getElementById('include_bonuses');
+    const includeDeductions = document.getElementById('include_deductions');
+
+    // Grab the 4 summary boxes where we'll write the results.
+    const summaryCount = document.getElementById('summary-count');
+    const summaryGross = document.getElementById('summary-gross');
+    const summaryDeductions = document.getElementById('summary-deductions');
+    const summaryNet = document.getElementById('summary-net');
+
+    // Small helper: turns a plain number like 3120 into "£3120.00"
+    function formatMoney(value) {
+        return '£' + value.toFixed(2);
+    }
+
+    // Main function: runs every time something changes,
+    // recalculates everything from scratch.
+    function recalculate() {
+
+        let selectedCount = 0;
+        let gross = 0;
+        let totalDeductions = 0;
+
+        employeeCheckboxes.forEach(function (checkbox) {
+
+            if (!checkbox.checked) {
+                return;
+            }
+
+            selectedCount++;
+
+            const basic = parseFloat(checkbox.dataset.basic) || 0;
+            const allowance = parseFloat(checkbox.dataset.allowance) || 0;
+            const bonus = parseFloat(checkbox.dataset.bonus) || 0;
+            const deduction = parseFloat(checkbox.dataset.deduction) || 0;
+
+            let employeeGross = 0;
+
+            if (includeBasic.checked) {
+                employeeGross += basic;
+            }
+            if (includeAllowances.checked) {
+                employeeGross += allowance;
+            }
+            if (includeBonuses.checked) {
+                employeeGross += bonus;
+            }
+
+            gross += employeeGross;
+
+            if (includeDeductions.checked) {
+                totalDeductions += deduction;
+            }
+
+        });
+
+        const net = gross - totalDeductions;
+
+        summaryCount.textContent = selectedCount;
+        summaryGross.textContent = formatMoney(gross);
+        summaryDeductions.textContent = formatMoney(totalDeductions);
+        summaryNet.textContent = formatMoney(net);
+    }
+
+    // Recalculate whenever any employee checkbox changes.
+    employeeCheckboxes.forEach(function (checkbox) {
+        checkbox.addEventListener('change', recalculate);
+    });
+
+    // Recalculate whenever any calculation option changes.
+    [includeBasic, includeAllowances, includeBonuses, includeDeductions].forEach(function (checkbox) {
+        checkbox.addEventListener('change', recalculate);
+    });
+
+    // "Select all" toggles every employee checkbox, then recalculates.
+    selectAll.addEventListener('change', function () {
+        employeeCheckboxes.forEach(function (checkbox) {
+            checkbox.checked = selectAll.checked;
+        });
+        recalculate();
+    });
+
+    // Run once on page load so the summary is correct from the start.
+    recalculate();
+
+});
+
+</script>
 {% endblock %}
