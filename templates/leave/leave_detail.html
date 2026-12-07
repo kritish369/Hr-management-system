@@ -8,106 +8,117 @@ Leave Details
 
 <div class="leave-header">
 
-<div>
+    <div>
+        <h2>Leave Details</h2>
+        <p>Leave request information.</p>
+    </div>
 
-<h2>Leave Details</h2>
-
-<p>Leave request information.</p>
-
-</div>
-
-<div>
-
-<a href="#" class="btn-primary-custom">
-
-<i class="bi bi-pencil-fill"></i>
-
-Edit
-
-</a>
+    <a href="{% url 'leave_list' %}" class="btn-primary-custom">
+        <i class="bi bi-arrow-left"></i>
+        Back to Leave List
+    </a>
 
 </div>
 
+{% if leave %}
+
+<div class="attendance-detail-grid">
+
+    <div class="attendance-profile-card">
+
+        {% if leave.employee.profile_picture %}
+            <img src="{{ leave.employee.profile_picture.url }}" alt="{{ leave.employee }}">
+        {% endif %}
+
+        <h3>{{ leave.employee.first_name }} {{ leave.employee.last_name }}</h3>
+
+        <p>{{ leave.employee.position }}</p>
+
+        <span class="status {% if leave.status == 'approved' %}active{% elif leave.status == 'rejected' %}danger-status{% else %}leave-status{% endif %}">
+            {{ leave.get_status_display }}
+        </span>
+
+    </div>
+
+    <div class="attendance-information">
+
+        <h4>Leave Information</h4>
+
+        <div class="details-grid">
+
+            <div>
+                <label>Employee ID</label>
+                <p>{{ leave.employee.employee_id }}</p>
+            </div>
+
+            <div>
+                <label>Department</label>
+                <p>{{ leave.employee.department }}</p>
+            </div>
+
+            <div>
+                <label>Leave Type</label>
+                <p>{{ leave.leave_type }}</p>
+            </div>
+
+            <div>
+                <label>Applied On</label>
+                <p>{{ leave.created_at|date:"d F Y" }}</p>
+            </div>
+
+            <div>
+                <label>Start Date</label>
+                <p>{{ leave.start_date|date:"d F Y" }}</p>
+            </div>
+
+            <div>
+                <label>End Date</label>
+                <p>{{ leave.end_date|date:"d F Y" }}</p>
+            </div>
+
+            <div>
+                <label>Total Days</label>
+                <p>{{ leave.total_day }} Day{{ leave.total_day|pluralize }}</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <h4>Reason</h4>
+
+        <p>{{ leave.reason|linebreaksbr }}</p>
+
+        {% if leave.status == 'pending' and user.is_superuser %}
+
+        <form method="POST" action="{% url 'update_leave_status' leave.id %}" class="form-buttons">
+
+            {% csrf_token %}
+
+            <button type="submit" name="status" value="approved" class="btn-primary-custom">
+                <i class="bi bi-check-circle"></i>
+                Approve
+            </button>
+
+            <button type="submit" name="status" value="rejected" class="btn-danger-custom">
+                <i class="bi bi-x-circle"></i>
+                Reject
+            </button>
+
+        </form>
+
+        {% endif %}
+
+    </div>
+
 </div>
 
-<div class="attendance-detail-container">
+{% else %}
 
-<div class="attendance-profile">
-
-<img src="https://i.pravatar.cc/200?img=10">
-
-<h3>John Smith</h3>
-
-<p>Software Engineer</p>
-
-<span class="status active">
-
-Approved
-
-</span>
-
+<div class="card-box">
+    <p>Leave request not found.</p>
 </div>
 
-<div class="attendance-details-card">
-
-<h4>Leave Information</h4>
-
-<div class="details-grid">
-
-<div>
-<label>Leave Type</label>
-<p>Annual Leave</p>
-</div>
-
-<div>
-<label>Status</label>
-<p>Approved</p>
-</div>
-
-<div>
-<label>Applied On</label>
-<p>20 July 2026</p>
-</div>
-
-<div>
-<label>Approver</label>
-<p>Emma Wilson</p>
-</div>
-
-<div>
-<label>Start Date</label>
-<p>25 July 2026</p>
-</div>
-
-<div>
-<label>End Date</label>
-<p>30 July 2026</p>
-</div>
-
-<div>
-<label>Total Days</label>
-<p>5 Days</p>
-</div>
-
-<div>
-<label>Remaining Balance</label>
-<p>10 Days</p>
-</div>
-
-</div>
-
-<hr>
-
-<h4>Reason</h4>
-
-<p>
-
-Family vacation planned several months in advance.
-
-</p>
-
-</div>
-
-</div>
+{% endif %}
 
 {% endblock %}

@@ -223,20 +223,14 @@
 
 .card-box {
     font-size: 20px;
+
 }
 
 .leave-table th,
 .leave-table td {
-    font-size: 20px;
+    font-size: 22px;
 }
 
-.leave-table td {
-    color: #334155;
-}
-
-.leave-table th {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-    color: #64748B;
+.leave-table .status {
+    color: black;
 }

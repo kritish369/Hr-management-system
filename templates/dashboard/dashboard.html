@@ -9,7 +9,7 @@ Dashboard
 <h2 class="page-title">Dashboard</h2>
 
 <p class="page-subtitle">
-    Welcome back, Admin 👋
+    Welcome back, {{ user.name }}! 
 </p>
 
 
@@ -42,7 +42,7 @@ Dashboard
 
         <div>
 
-            <h3>8</h3>
+            <h3>{{ no_of_departments }}</h3>
 
             <p>Departments</p>
 
@@ -80,7 +80,7 @@ Dashboard
 
         <div>
 
-            <h3>16</h3>
+            <h3>{{no_of_leave_requests}}</h3>
 
             <p>Leave Requests</p>
 
@@ -136,6 +136,12 @@ Dashboard
         <h4>Recent Activity</h4>
 
         <ul class="activity-list">
+            {% for activity in first_five_activities %}
+            <li>
+                <p>{{ activity.message }}</p>
+                <small>{{ activity.created_at|date:"M d, Y H:i" }}</small>
+            </li>
+            {% endfor %}
             
 
 

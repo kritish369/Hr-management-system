@@ -1,3 +1,4 @@
+
 {% extends 'base.html' %}
 
 {% block title %}
@@ -7,274 +8,140 @@ Leave Management
 {% block content %}
 
 <div class="leave-header">
-
     <div>
-
         <h2>Leave Management</h2>
-
         <p>Manage employee leave requests.</p>
-
     </div>
 
-    <a href="{% url 'apply_leave' %}" class="btn-primary-custom">
-
-        <i class="bi bi-plus-circle"></i>
-
-        Apply Leave
-
-    </a>
-
+    
 </div>
-
 
 
 <div class="leave-stats">
 
     <div class="leave-card approved">
-
         <i class="bi bi-check-circle-fill"></i>
-
         <div>
-
-            <h3>24</h3>
-
+            <h3>{{approved_count}}</h3>
             <p>Approved</p>
-
         </div>
-
     </div>
 
     <div class="leave-card pending">
-
         <i class="bi bi-clock-fill"></i>
-
         <div>
-
-            <h3>8</h3>
-
+            <h3>{{pending_count}}</h3>
             <p>Pending</p>
-
         </div>
-
     </div>
 
     <div class="leave-card rejected">
-
         <i class="bi bi-x-circle-fill"></i>
-
         <div>
-
-            <h3>5</h3>
-
+            <h3>{{rejected_count}}</h3>
             <p>Rejected</p>
-
         </div>
-
     </div>
 
     <div class="leave-card total">
-
         <i class="bi bi-calendar-week-fill"></i>
-
         <div>
-
-            <h3>37</h3>
-
+            <h3>{{no_of_leave_requests}}</h3>
             <p>Total Requests</p>
-
         </div>
-
     </div>
 
 </div>
-
 
 
 <div class="leave-toolbar">
 
     <div class="leave-search">
-
         <i class="bi bi-search"></i>
-
         <input type="text" placeholder="Search employee...">
-
     </div>
 
     <select>
-
-        <option>All Status</option>
-
-        <option>Approved</option>
-
-        <option>Pending</option>
-
-        <option>Rejected</option>
-
+        <option value="">All Status</option>
+        <option value="Approved">Approved</option>
+        <option value="Pending">Pending</option>
+        <option value="Rejected">Rejected</option>
     </select>
 
     <select>
-
-        <option>All Leave Types</option>
-
-        <option>Annual Leave</option>
-
-        <option>Sick Leave</option>
-
-        <option>Casual Leave</option>
-
-        <option>Maternity Leave</option>
-
-        <option>Paternity Leave</option>
-
+        <option value="">All Leave Types</option>
+        <option value="Annual Leave">Annual Leave</option>
+        <option value="Sick Leave">Sick Leave</option>
+        <option value="Casual Leave">Casual Leave</option>
+        <option value="Maternity Leave">Maternity Leave</option>
+        <option value="Paternity Leave">Paternity Leave</option>
     </select>
 
 </div>
 
 
-
 <div class="card-box">
 
-<table class="leave-table">
+    <table class="leave-table">
 
-<thead>
+        <thead>
+            <tr>
+                <th>Employee</th>
+                <th>Leave Type</th>
+                <th>Duration</th>
+                <th>Days</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
 
-<tr>
+        <tbody>
 
-<th>Employee</th>
+            {% for leave in leave_requests %}
 
-<th>Leave Type</th>
+            <tr>
+                <td>{{ leave.employee.first_name }}</td>
 
-<th>Duration</th>
+                <td>{{ leave.leave_type }}</td>
 
-<th>Days</th>
+                <td>
+                    {{ leave.start_date }} - {{ leave.end_date }}
+                </td>
 
-<th>Status</th>
+                <td>{{ leave.total_day }}</td>
 
-<th>Action</th>
+                <td>
+                    <span class="status {{ leave.status|lower }}-status">
+                        {{ leave.status }}
+                    </span>
+                </td>
 
-</tr>
+                <td>
+                    <a href = "{% url 'leave_detail' leave.id  %}" >
+                    <button type="button" class="action-btn view" >
+                        <i class="bi bi-eye-fill"></i>
+                    </button> </a>
+                    
 
-</thead>
+                    <button type="button" class="action-btn edit">
+                        <i class="bi bi-pencil-fill"></i>
+                    </button>
+                </td>
+            </tr>
 
-<tbody>
+            {% empty %}
 
-<tr>
+            <tr>
+                <td colspan="6" class="text-center">
+                    No leave requests found.
+                </td>
+            </tr>
 
-<td>John Smith</td>
+            {% endfor %}
 
-<td>Annual Leave</td>
+        </tbody>
 
-<td>10 Jul - 15 Jul</td>
-
-<td>5</td>
-
-<td>
-
-<span class="status active">
-
-Approved
-
-</span>
-
-</td>
-
-<td>
-
-<button class="action-btn view">
-
-<i class="bi bi-eye-fill"></i>
-
-</button>
-
-<button class="action-btn edit">
-
-<i class="bi bi-pencil-fill"></i>
-
-</button>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>Emma Wilson</td>
-
-<td>Sick Leave</td>
-
-<td>22 Jul - 23 Jul</td>
-
-<td>2</td>
-
-<td>
-
-<span class="status leave-status">
-
-Pending
-
-</span>
-
-</td>
-
-<td>
-
-<button class="action-btn view">
-
-<i class="bi bi-eye-fill"></i>
-
-</button>
-
-<button class="action-btn edit">
-
-<i class="bi bi-pencil-fill"></i>
-
-</button>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>David Brown</td>
-
-<td>Casual Leave</td>
-
-<td>30 Jul</td>
-
-<td>1</td>
-
-<td>
-
-<span class="status danger-status">
-
-Rejected
-
-</span>
-
-</td>
-
-<td>
-
-<button class="action-btn view">
-
-<i class="bi bi-eye-fill"></i>
-
-</button>
-
-<button class="action-btn edit">
-
-<i class="bi bi-pencil-fill"></i>
-
-</button>
-
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
+    </table>
 
 </div>
 

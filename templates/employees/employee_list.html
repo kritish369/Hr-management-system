@@ -36,6 +36,7 @@ Employees
 
         <select name="department" onchange="this.form.submit()">
             <option value="">All Departments</option>
+            
             <option value="IT" {% if request.GET.department == "IT" %}selected{% endif %}>IT</option>
             <option value="HR" {% if request.GET.department == "HR" %}selected{% endif %}>HR</option>
             <option value="Finance" {% if request.GET.department == "Finance" %}selected{% endif %}>Finance</option>
@@ -118,7 +119,7 @@ Employees
 
 <td>
 
-<a href ="{% url 'employee_detail' employee.id  %}">
+<a href ="{% url 'employee_detail' employee.employee_id  %}">
     <button class="action-btn view"> 
     <i class="bi bi-eye-fill"></i>
     </button>

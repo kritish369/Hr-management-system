@@ -97,30 +97,32 @@ Generate Payroll
         </label>
 
         {% for employee in employees %}
-        <div class="employee-selection-row">
+            <div class="employee-selection-row">
 
-            <input
-                type="checkbox"
-                name="employee_ids"
-                value="{{ employee.id }}"
-                class="employee-checkbox"
-                data-basic="{{ employee.basic_salary }}"
-                data-allowance="{{ employee.housing_allowance|add:employee.transport_allowance }}"
-                data-bonus="{{ employee.bonus }}"
-                data-deduction="{{ employee.tax|add:employee.insurance|add:employee.social_security }}"
-                checked
-            >
+                <input
+                    type="checkbox"
+                    name="employee_ids"
+                    value="{{ employee.id }}"
+                    class="employee-checkbox"
+                    data-basic="{{ employee.salary }}"
+                    data-allowance="{{ employee.housing_allowance|add:employee.transport_allowance }}"
+                    data-bonus="0"
+                    data-deduction="{{ employee.insurance|add:employee.social_security }}"
+                    checked
+                >
 
-            <div class="employee-avatar">JS</div>
+                <div class="employee-avatar">JS</div>
 
-            <div class="selection-employee">
-                <strong>{{ employee.name }}</strong>
-                <small>{{ employee.employee_id }}</small>
-            </div>
+                <div class="selection-employee">
+                    <strong>{{ employee.first_name }} {{ employee.last_name }}</strong>
+                    <small>{{ employee.employee_id }}</small>
+                </div>
 
-            <strong class="selection-salary">
-                £{{ employee.basic_salary|floatformat:2 }}
-            </strong>
+                <strong class="selection-salary">
+                    £{{ employee.monthly_salary|floatformat:2 }}
+                </strong>
+
+
 
         </div>
         {% endfor %}

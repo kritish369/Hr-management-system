@@ -5,427 +5,470 @@ Salary Structure
 {% endblock %}
 
 {% block content %}
+<form method = "POST">
+    {% csrf_token %}
 
-<div class="payroll-page-header">
-
-    <div>
-        <h2>Salary Structure</h2>
-        <p>Manage salary components and employee compensation.</p>
-    </div>
-
-    <div class="payroll-actions">
-        <a href="#" class="btn-secondary">Cancel</a>
-        <button class="btn-primary">Save Structure</button>
-    </div>
-
-</div>
-
-
-<!-- Structure Information -->
-
-<div class="payroll-card generate-card">
-
-    <div class="card-header">
-        <div>
-            <h3>Structure Information</h3>
-            <p>Define the basic details of this salary structure.</p>
-        </div>
-    </div>
-
-    <div class="generate-form-grid">
-
-        <div class="form-group">
-
-            <label>Structure Name</label>
-
-            <input
-                type="text"
-                placeholder="e.g. Full Time Employee"
-                value="Standard Employee"
-            >
-
-        </div>
-
-
-        <div class="form-group">
-
-            <label>Employee Type</label>
-
-            <select>
-                <option>Full Time</option>
-                <option>Part Time</option>
-                <option>Contract</option>
-                <option>Intern</option>
-            </select>
-
-        </div>
-
-
-        <div class="form-group">
-
-            <label>Department</label>
-
-            <select>
-
-                <option>All Departments</option>
-                <option>Human Resources</option>
-                <option>IT Department</option>
-                <option>Finance</option>
-                <option>Marketing</option>
-
-            </select>
-
-        </div>
-
-
-        <div class="form-group">
-
-            <label>Effective From</label>
-
-            <input type="date" value="2026-07-01">
-
-        </div>
-
-    </div>
-
-</div>
-
-
-<!-- Earnings -->
-
-<div class="payroll-card salary-component-card">
-
-    <div class="card-header">
+    <div class="payroll-page-header">
 
         <div>
-            <h3>Earnings</h3>
-            <p>Components added to the employee's gross salary.</p>
+            <h2>Salary Structure</h2>
+            <p>Manage salary components and employee compensation.</p>
         </div>
 
-        <button class="component-add-button">
-            + Add Component
+        <div class="payroll-actions">
+            <a href="{% url 'payroll_dashboard' %}" class="btn-secondary">Cancel</a>
+            <button class="btn-primary">Save Structure</button>
+        </div>
+
+    </div>
+
+
+    <!-- Structure Information -->
+
+    <div class="payroll-card generate-card">
+
+        <div class="card-header">
+            <div>
+                <h3>Structure Information</h3>
+                <p>Define the basic details of this salary structure.</p>
+            </div>
+        </div>
+
+        <div class="generate-form-grid">
+
+            <div class="form-group">
+
+                <label>Structure Name</label>
+
+                <input
+                    type="text"
+                    placeholder="e.g. Full Time Employee"
+                    value="Standard Employee"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Employee Type</label>
+
+                <select>
+                    <option>Full Time</option>
+                    <option>Part Time</option>
+                    <option>Contract</option>
+                    <option>Intern</option>
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Department</label>
+
+                <select>
+
+                    <option>All Departments</option>
+                    {% for department in departments %}
+                    <option>{{department.name}}</option>
+                    {% endfor %}
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Effective From</label>
+
+                <input type="date" value="2026-07-01">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Earnings -->
+
+    <div class="payroll-card salary-component-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Earnings</h3>
+                <p>Components added to the employee's gross salary.</p>
+            </div>
+
+            <button type="button" class="component-add-button">
+                + Add Component
+            </button>
+
+        </div>
+
+
+        <div class="salary-component-list">
+
+            
+
+
+            <div class="salary-component-row">
+
+                <div class="component-icon">🏠</div>
+
+                <div class="component-info">
+
+                    <strong>Housing Allowance</strong>
+
+                    <small>
+                        Monthly housing allowance
+                    </small>
+
+                </div>
+
+               
+
+                <input
+
+                    type="number"
+                    id="housing_allowance_percentage"
+                    name = "housing_allowance_percentage"
+                    value="250"
+                    placeholder="Amount"
+                >
+
+                <label class="component-toggle">
+                    <input type="checkbox" checked class="component-active" data-target="housing_allowance_percentage">
+                    Active
+                </label>
+
+            </div>
+
+
+            <div class="salary-component-row">
+
+                <div class="component-icon">🚗</div>
+
+                <div class="component-info">
+
+                    <strong>Transport Allowance</strong>
+
+                    <small>
+                        Transportation allowance
+                    </small>
+
+                </div>
+
+
+                <input
+                    type="number"
+                    id="transport_allowance_percentage"
+                    name = "transport_allowance_percentage"
+                    value="100"
+                    placeholder="Amount"
+                >
+
+                <label class="component-toggle">
+                    <input type="checkbox" checked class="component-active" data-target="transport_allowance_percentage">
+                    Active
+                </label>
+
+            </div>
+
+
+            <div class="salary-component-row">
+
+                <div class="component-icon">🎁</div>
+
+                <div class="component-info">
+
+                    <strong>Performance Bonus</strong>
+
+                    <small>
+                        Performance-based bonus
+                    </small>
+
+                </div>
+
+               
+
+                <input
+                    type="number"
+                    id="performance_bonus_percentage"
+                    name = "performance_bonus_percentage"
+                    value="100"
+                    placeholder="Amount"
+                >
+
+                <label class="component-toggle">
+                    <input type="checkbox" class="component-active" data-target="performance_bonus_percentage">
+                    Active
+                </label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Deductions -->
+
+    <div class="payroll-card salary-component-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Deductions</h3>
+                <p>Components deducted from employee salary.</p>
+            </div>
+
+            <button type="button" class="component-add-button">
+                + Add Deduction
+            </button>
+
+        </div>
+
+
+        <div class="salary-component-list">
+
+            <div class="salary-component-row deduction-row">
+
+                <div class="component-icon">📄</div>
+
+                <div class="component-info">
+
+                    <strong>Tax</strong>
+
+                    <small>
+                        Employee tax deduction
+                    </small>
+
+                </div>
+
+               
+
+                <input
+                    type="number"
+                    id="tax_percentage"
+                    name = "tax_percentage"
+                    value="10"
+                    placeholder="Amount"
+                >
+
+                <label class="component-toggle">
+                    <input type="checkbox" checked class="component-active" data-target="tax_percentage">
+                    Active
+                </label>
+
+            </div>
+
+
+            <div class="salary-component-row deduction-row">
+
+                <div class="component-icon">🛡️</div>
+
+                <div class="component-info">
+
+                    <strong>Insurance</strong>
+
+                    <small>
+                        Employee insurance contribution
+                    </small>
+
+                </div>
+
+               
+
+                <input
+                    type="number"
+                    id="insurance_percentage"
+                    name = "insurance_percentage"
+                    value="100"
+                    placeholder="Amount"
+                >
+
+                <label class="component-toggle">
+                    <input type="checkbox" checked class="component-active" data-target="insurance_percentage">
+                    Active
+                </label>
+
+            </div>
+
+
+            <div class="salary-component-row deduction-row">
+
+                <div class="component-icon">🏦</div>
+
+                <div class="component-info">
+
+                    <strong>Social Security</strong>
+
+                    <small>
+                        Employee social security contribution
+                    </small>
+
+                </div>
+
+              
+
+                <input
+                    type="number"
+                    id="social_security_percentage"
+                    name = "social_security_percentage"
+                    value="5"
+                    placeholder="Amount"
+                >
+
+                <label class="component-toggle">
+                    <input type="checkbox" checked class="component-active" data-target="social_security_percentage">
+                    Active
+                </label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Salary Preview -->
+
+    <div class="payroll-card salary-preview-card">
+
+        <div class="card-header">
+
+            <div>
+                <h3>Salary Preview</h3>
+                <p>Example calculation using this salary structure.</p>
+            </div>
+
+        </div>
+
+
+        <div class="salary-preview">
+
+            <div class="preview-row">
+                <span>Basic Salary</span>
+                <strong id="preview-basic">£3,500.00</strong>
+            </div>
+
+            <div class="preview-row">
+                <span>Allowances</span>
+                <strong id="preview-allowances">£350.00</strong>
+            </div>
+
+            <div class="preview-row">
+                <span>Gross Salary</span>
+                <strong id="preview-gross">£3,850.00</strong>
+            </div>
+
+            <div class="preview-row deduction-preview">
+                <span>Estimated Deductions</span>
+                <strong id="preview-deductions">-£730.00</strong>
+            </div>
+
+            <div class="preview-total">
+                <span>Estimated Net Salary</span>
+                <strong id="preview-net">£3,120.00</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="generate-footer">
+
+        <a href="{% url 'payroll_dashboard' %}" class="btn-secondary">
+            Cancel
+        </a>
+
+        <button class="btn-primary" type="submit">
+            Save Structure
         </button>
 
     </div>
-
-
-    <div class="salary-component-list">
-
-        <div class="salary-component-row">
-
-            <div class="component-icon">💰</div>
-
-            <div class="component-info">
-
-                <strong>Basic Salary</strong>
-
-                <small>
-                    Fixed monthly salary
-                </small>
-
-            </div>
-
-            <select>
-                <option>Fixed Amount</option>
-                <option>Percentage</option>
-            </select>
-
-            <input
-                type="number"
-                value="3500"
-                placeholder="Amount"
-            >
-
-            <label class="component-toggle">
-                <input type="checkbox" checked>
-                Active
-            </label>
-
-        </div>
-
-
-        <div class="salary-component-row">
-
-            <div class="component-icon">🏠</div>
-
-            <div class="component-info">
-
-                <strong>Housing Allowance</strong>
-
-                <small>
-                    Monthly housing allowance
-                </small>
-
-            </div>
-
-            <select>
-                <option>Fixed Amount</option>
-                <option>Percentage</option>
-            </select>
-
-            <input
-                type="number"
-                value="250"
-                placeholder="Amount"
-            >
-
-            <label class="component-toggle">
-                <input type="checkbox" checked>
-                Active
-            </label>
-
-        </div>
-
-
-        <div class="salary-component-row">
-
-            <div class="component-icon">🚗</div>
-
-            <div class="component-info">
-
-                <strong>Transport Allowance</strong>
-
-                <small>
-                    Transportation allowance
-                </small>
-
-            </div>
-
-            <select>
-                <option>Fixed Amount</option>
-                <option>Percentage</option>
-            </select>
-
-            <input
-                type="number"
-                value="100"
-                placeholder="Amount"
-            >
-
-            <label class="component-toggle">
-                <input type="checkbox" checked>
-                Active
-            </label>
-
-        </div>
-
-
-        <div class="salary-component-row">
-
-            <div class="component-icon">🎁</div>
-
-            <div class="component-info">
-
-                <strong>Performance Bonus</strong>
-
-                <small>
-                    Performance-based bonus
-                </small>
-
-            </div>
-
-            <select>
-                <option>Fixed Amount</option>
-                <option>Percentage</option>
-            </select>
-
-            <input
-                type="number"
-                value="100"
-                placeholder="Amount"
-            >
-
-            <label class="component-toggle">
-                <input type="checkbox">
-                Active
-            </label>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-<!-- Deductions -->
-
-<div class="payroll-card salary-component-card">
-
-    <div class="card-header">
-
-        <div>
-            <h3>Deductions</h3>
-            <p>Components deducted from employee salary.</p>
-        </div>
-
-        <button class="component-add-button">
-            + Add Deduction
-        </button>
-
-    </div>
-
-
-    <div class="salary-component-list">
-
-        <div class="salary-component-row deduction-row">
-
-            <div class="component-icon">📄</div>
-
-            <div class="component-info">
-
-                <strong>Tax</strong>
-
-                <small>
-                    Employee tax deduction
-                </small>
-
-            </div>
-
-            <select>
-                <option>Percentage</option>
-                <option>Fixed Amount</option>
-            </select>
-
-            <input
-                type="number"
-                value="10"
-                placeholder="Amount"
-            >
-
-            <label class="component-toggle">
-                <input type="checkbox" checked>
-                Active
-            </label>
-
-        </div>
-
-
-        <div class="salary-component-row deduction-row">
-
-            <div class="component-icon">🛡️</div>
-
-            <div class="component-info">
-
-                <strong>Insurance</strong>
-
-                <small>
-                    Employee insurance contribution
-                </small>
-
-            </div>
-
-            <select>
-                <option>Fixed Amount</option>
-                <option>Percentage</option>
-            </select>
-
-            <input
-                type="number"
-                value="100"
-                placeholder="Amount"
-            >
-
-            <label class="component-toggle">
-                <input type="checkbox" checked>
-                Active
-            </label>
-
-        </div>
-
-
-        <div class="salary-component-row deduction-row">
-
-            <div class="component-icon">🏦</div>
-
-            <div class="component-info">
-
-                <strong>Social Security</strong>
-
-                <small>
-                    Employee social security contribution
-                </small>
-
-            </div>
-
-            <select>
-                <option>Percentage</option>
-                <option>Fixed Amount</option>
-            </select>
-
-            <input
-                type="number"
-                value="5"
-                placeholder="Amount"
-            >
-
-            <label class="component-toggle">
-                <input type="checkbox" checked>
-                Active
-            </label>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-<!-- Salary Preview -->
-
-<div class="payroll-card salary-preview-card">
-
-    <div class="card-header">
-
-        <div>
-            <h3>Salary Preview</h3>
-            <p>Example calculation using this salary structure.</p>
-        </div>
-
-    </div>
-
-
-    <div class="salary-preview">
-
-        <div class="preview-row">
-            <span>Basic Salary</span>
-            <strong>£3,500.00</strong>
-        </div>
-
-        <div class="preview-row">
-            <span>Allowances</span>
-            <strong>£350.00</strong>
-        </div>
-
-        <div class="preview-row">
-            <span>Gross Salary</span>
-            <strong>£3,850.00</strong>
-        </div>
-
-        <div class="preview-row deduction-preview">
-            <span>Estimated Deductions</span>
-            <strong>-£730.00</strong>
-        </div>
-
-        <div class="preview-total">
-            <span>Estimated Net Salary</span>
-            <strong>£3,120.00</strong>
-        </div>
-
-    </div>
-
-</div>
-
-
-<div class="generate-footer">
-
-    <a href="#" class="btn-secondary">
-        Cancel
-    </a>
-
-    <button class="btn-primary">
-        Save Structure
-    </button>
-
-</div>
-
+</form>
+
+{% endblock %}
+
+{% block js %}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Example basic salary used purely for the live preview calculation
+    const EXAMPLE_BASIC_SALARY = 3500;
+
+    const earningIds = [
+        "housing_allowance_percentage",
+        "transport_allowance_percentage",
+        "performance_bonus_percentage"
+    ];
+
+    const deductionIds = [
+        "tax_percentage",
+        "insurance_percentage",
+        "social_security_percentage"
+    ];
+
+    function formatCurrency(value) {
+        return "£" + value.toLocaleString("en-GB", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        });
+    }
+
+    function isActive(id) {
+        const toggle = document.querySelector(`.component-active[data-target="${id}"]`);
+        return toggle ? toggle.checked : true;
+    }
+
+    function sumPercentages(ids) {
+        let total = 0;
+        ids.forEach(id => {
+            const input = document.getElementById(id);
+            if (!input) return;
+            if (!isActive(id)) return;
+
+            const percentage = parseFloat(input.value) || 0;
+            total += EXAMPLE_BASIC_SALARY * percentage / 100;
+        });
+        return total;
+    }
+
+    function calculatePreview() {
+        const totalAllowances = sumPercentages(earningIds);
+        const totalDeductions = sumPercentages(deductionIds);
+
+        const grossSalary = EXAMPLE_BASIC_SALARY + totalAllowances;
+        const netSalary = grossSalary - totalDeductions;
+
+        document.getElementById("preview-basic").textContent = formatCurrency(EXAMPLE_BASIC_SALARY);
+        document.getElementById("preview-allowances").textContent = formatCurrency(totalAllowances);
+        document.getElementById("preview-gross").textContent = formatCurrency(grossSalary);
+        document.getElementById("preview-deductions").textContent = "-" + formatCurrency(totalDeductions);
+        document.getElementById("preview-net").textContent = formatCurrency(netSalary);
+    }
+
+    const watchedIds = [...earningIds, ...deductionIds];
+
+    watchedIds.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+            el.addEventListener("input", calculatePreview);
+        }
+    });
+
+    document.querySelectorAll(".component-active").forEach(el => {
+        el.addEventListener("change", calculatePreview);
+    });
+
+    // Run once on load so preview matches initial values
+    calculatePreview();
+});
+</script>
 {% endblock %}

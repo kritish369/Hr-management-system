@@ -132,15 +132,11 @@ Add Employee
 <label>Department</label>
 
 <select name = "department">
+{% for department in departments%}
 
-<option>IT</option>
+<option>{{department.name}}</option>
 
-<option>HR</option>
-
-<option>Finance</option>
-
-<option>Marketing</option>
-
+{% endfor%}
 </select>
 
 </div>

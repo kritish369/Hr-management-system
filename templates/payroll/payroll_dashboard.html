@@ -30,7 +30,7 @@ Payroll Dashboard
 
         <div>
             <p>Total Payroll</p>
-            <h3>£85,450</h3>
+            <h3>{{total_payroll|floatformat:2}}</h3>
             <span class="positive">+5.4% from last month</span>
         </div>
     </div>
@@ -41,7 +41,7 @@ Payroll Dashboard
 
         <div>
             <p>Employees Paid</p>
-            <h3>142</h3>
+            <h3>{{employees_paid_count}}</h3>
             <span>of 150 employees</span>
         </div>
     </div>
@@ -76,6 +76,7 @@ Payroll Dashboard
 <div class="payroll-dashboard-grid">
 
     <!-- Recent Payroll -->
+    
 
     <div class="payroll-card">
 
@@ -99,13 +100,14 @@ Payroll Dashboard
 
                     <tr>
                         <th>Employee</th>
-                        <th>Month</th>
+                        <th>Payroll Month</th>
                         <th>Basic Salary</th>
                         <th>Net Salary</th>
                         <th>Status</th>
                     </tr>
 
                 </thead>
+                {% for payroll in selected_payrolls %}
 
                 <tbody>
 
@@ -116,17 +118,17 @@ Payroll Dashboard
                                 <div class="employee-avatar">JS</div>
 
                                 <div>
-                                    <strong>John Smith</strong>
-                                    <small>EMP001</small>
+                                    <strong>{{ payroll.employee.first_name }} {{ payroll.employee.last_name }}</strong>
+                                    <small>{{ payroll.employee.employee_id }}</small>
                                 </div>
                             </div>
                         </td>
 
-                        <td>July 2026</td>
+                        <td>{{ payroll.period}}</td>
 
-                        <td>£3,500</td>
+                        <td>£{{ payroll.employee.monthly_salary|floatformat:2 }}</td>
 
-                        <td>£3,120</td>
+                        <td>£{{ payroll.net_salary|floatformat:2 }}</td>
 
                         <td>
                             <span class="status paid">Paid</span>
@@ -135,94 +137,15 @@ Payroll Dashboard
                     </tr>
 
 
-                    <tr>
-
-                        <td>
-                            <div class="employee-info">
-
-                                <div class="employee-avatar">EW</div>
-
-                                <div>
-                                    <strong>Emma Wilson</strong>
-                                    <small>EMP002</small>
-                                </div>
-
-                            </div>
-                        </td>
-
-                        <td>July 2026</td>
-
-                        <td>£3,200</td>
-
-                        <td>£2,890</td>
-
-                        <td>
-                            <span class="status paid">Paid</span>
-                        </td>
-
-                    </tr>
-
-
-                    <tr>
-
-                        <td>
-                            <div class="employee-info">
-
-                                <div class="employee-avatar">MJ</div>
-
-                                <div>
-                                    <strong>Michael Jones</strong>
-                                    <small>EMP003</small>
-                                </div>
-
-                            </div>
-                        </td>
-
-                        <td>July 2026</td>
-
-                        <td>£2,900</td>
-
-                        <td>£2,560</td>
-
-                        <td>
-                            <span class="status pending">Pending</span>
-                        </td>
-
-                    </tr>
-
-
-                    <tr>
-
-                        <td>
-                            <div class="employee-info">
-
-                                <div class="employee-avatar">SB</div>
-
-                                <div>
-                                    <strong>Sarah Brown</strong>
-                                    <small>EMP004</small>
-                                </div>
-
-                            </div>
-                        </td>
-
-                        <td>July 2026</td>
-
-                        <td>£3,800</td>
-
-                        <td>£3,410</td>
-
-                        <td>
-                            <span class="status paid">Paid</span>
-                        </td>
-
-                    </tr>
+                    
 
                 </tbody>
+                {% endfor %}
 
             </table>
 
         </div>
+        
 
     </div>
 
@@ -324,7 +247,7 @@ Payroll Dashboard
 
                 <span>Basic Salary</span>
 
-                <strong>£72,770</strong>
+                <strong>{{total_basic_salary}}</strong>
 
             </div>
 
@@ -351,7 +274,7 @@ Payroll Dashboard
 
                 <span>Deductions</span>
 
-                <strong>-£12,680</strong>
+                <strong>-{{total_deductions}}</strong>
 
             </div>
 
@@ -360,7 +283,7 @@ Payroll Dashboard
 
                 <span>Net Payroll</span>
 
-                <strong>£72,770</strong>
+                <strong>{{total_net_salary}}</strong>
 
             </div>
 

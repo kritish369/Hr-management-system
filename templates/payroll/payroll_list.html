@@ -15,13 +15,14 @@ Payroll List
 
     <div class="payroll-actions">
         <a href="#" class="btn-secondary">Export</a>
-        <a href="#" class="btn-primary">Generate Payroll</a>
+        <a href="{% url 'generate_payroll' %}" class="btn-primary">Generate Payroll</a>
     </div>
 
 </div>
 
 
 <!-- Payroll Summary -->
+
 
 <div class="payroll-stats">
 
@@ -31,8 +32,8 @@ Payroll List
 
         <div>
             <p>Total Payroll</p>
-            <h3>£85,450</h3>
-            <span>July 2026</span>
+            <h3>£{{ total_payroll|floatformat:2 }}</h3>
+            
         </div>
 
     </div>
@@ -44,7 +45,7 @@ Payroll List
 
         <div>
             <p>Employees</p>
-            <h3>150</h3>
+            <h3>{{ emp_count }}</h3>
             <span>Active employees</span>
         </div>
 
@@ -57,7 +58,7 @@ Payroll List
 
         <div>
             <p>Paid</p>
-            <h3>142</h3>
+            <h3>{{ emp_paid_count }}</h3>
             <span class="positive">Completed</span>
         </div>
 
@@ -170,12 +171,9 @@ Payroll List
                 </tr>
 
             </thead>
-
-
+            {% for payroll in payrolls %}
             <tbody>
 
-                <!-- Employee 1 -->
-
                 <tr>
 
                     <td>
@@ -187,281 +185,40 @@ Payroll List
                         <div class="employee-info">
 
                             <div class="employee-avatar">
-                                JS
+                                {{ payroll.employee.first_name|slice:":1" }}{{ payroll.employee.last_name|slice:":1" }}
                             </div>
 
                             <div>
-                                <strong>John Smith</strong>
-                                <small>EMP001</small>
+                                <strong>{{ payroll.employee.first_name }} {{ payroll.employee.last_name }}</strong>
+                                <small>{{ payroll.employee.employee_id }}</small>
                             </div>
 
                         </div>
 
                     </td>
 
-                    <td>IT Department</td>
+                    <td>{{ payroll.employee.department }}</td>
 
-                    <td>£3,500</td>
+                    <td>£{{ payroll.employee.monthly_salary|floatformat:2 }}</td>
 
-                    <td>£450</td>
+                    <td>£{{ payroll.gross_salary|floatformat:2 }}</td>
 
-                    <td>£830</td>
+                    <td>£{{ payroll.total_deductions|floatformat:2 }}</td>
+
+                    <td>£{{ payroll.net_salary|floatformat:2 }}</td>
 
                     <td>
-                        <strong>£3,120</strong>
+                        <span class="status {{ payroll.status }}">{{ payroll.status|title }}</span>
                     </td>
 
                     <td>
-                        <span class="status paid">Paid</span>
-                    </td>
-
-                    <td>
-                        <a href="#" class="table-action">View</a>
-                    </td>
-
-                </tr>
-
-
-                <!-- Employee 2 -->
-
-                <tr>
-
-                    <td>
-                        <input type="checkbox">
-                    </td>
-
-                    <td>
-
-                        <div class="employee-info">
-
-                            <div class="employee-avatar">
-                                EW
-                            </div>
-
-                            <div>
-                                <strong>Emma Wilson</strong>
-                                <small>EMP002</small>
-                            </div>
-
-                        </div>
-
-                    </td>
-
-                    <td>Human Resources</td>
-
-                    <td>£3,200</td>
-
-                    <td>£350</td>
-
-                    <td>£660</td>
-
-                    <td>
-                        <strong>£2,890</strong>
-                    </td>
-
-                    <td>
-                        <span class="status paid">Paid</span>
-                    </td>
-
-                    <td>
-                        <a href="#" class="table-action">View</a>
+                        <a href="{% url 'payroll_detail'  %}" class="table-action">View</a>
                     </td>
 
                 </tr>
-
-
-                <!-- Employee 3 -->
-
-                <tr>
-
-                    <td>
-                        <input type="checkbox">
-                    </td>
-
-                    <td>
-
-                        <div class="employee-info">
-
-                            <div class="employee-avatar">
-                                MJ
-                            </div>
-
-                            <div>
-                                <strong>Michael Jones</strong>
-                                <small>EMP003</small>
-                            </div>
-
-                        </div>
-
-                    </td>
-
-                    <td>Finance</td>
-
-                    <td>£2,900</td>
-
-                    <td>£300</td>
-
-                    <td>£640</td>
-
-                    <td>
-                        <strong>£2,560</strong>
-                    </td>
-
-                    <td>
-                        <span class="status pending">Pending</span>
-                    </td>
-
-                    <td>
-                        <a href="#" class="table-action">View</a>
-                    </td>
-
-                </tr>
-
-
-                <!-- Employee 4 -->
-
-                <tr>
-
-                    <td>
-                        <input type="checkbox">
-                    </td>
-
-                    <td>
-
-                        <div class="employee-info">
-
-                            <div class="employee-avatar">
-                                SB
-                            </div>
-
-                            <div>
-                                <strong>Sarah Brown</strong>
-                                <small>EMP004</small>
-                            </div>
-
-                        </div>
-
-                    </td>
-
-                    <td>Marketing</td>
-
-                    <td>£3,800</td>
-
-                    <td>£500</td>
-
-                    <td>£890</td>
-
-                    <td>
-                        <strong>£3,410</strong>
-                    </td>
-
-                    <td>
-                        <span class="status paid">Paid</span>
-                    </td>
-
-                    <td>
-                        <a href="#" class="table-action">View</a>
-                    </td>
-
-                </tr>
-
-
-                <!-- Employee 5 -->
-
-                <tr>
-
-                    <td>
-                        <input type="checkbox">
-                    </td>
-
-                    <td>
-
-                        <div class="employee-info">
-
-                            <div class="employee-avatar">
-                                RK
-                            </div>
-
-                            <div>
-                                <strong>Robert King</strong>
-                                <small>EMP005</small>
-                            </div>
-
-                        </div>
-
-                    </td>
-
-                    <td>IT Department</td>
-
-                    <td>£3,100</td>
-
-                    <td>£400</td>
-
-                    <td>£710</td>
-
-                    <td>
-                        <strong>£2,790</strong>
-                    </td>
-
-                    <td>
-                        <span class="status pending">Pending</span>
-                    </td>
-
-                    <td>
-                        <a href="#" class="table-action">View</a>
-                    </td>
-
-                </tr>
-
-
-                <!-- Employee 6 -->
-
-                <tr>
-
-                    <td>
-                        <input type="checkbox">
-                    </td>
-
-                    <td>
-
-                        <div class="employee-info">
-
-                            <div class="employee-avatar">
-                                AL
-                            </div>
-
-                            <div>
-                                <strong>Anna Lewis</strong>
-                                <small>EMP006</small>
-                            </div>
-
-                        </div>
-
-                    </td>
-
-                    <td>Finance</td>
-
-                    <td>£3,600</td>
-
-                    <td>£420</td>
-
-                    <td>£790</td>
-
-                    <td>
-                        <strong>£3,230</strong>
-                    </td>
-
-                    <td>
-                        <span class="status paid">Paid</span>
-                    </td>
-
-                    <td>
-                        <a href="#" class="table-action">View</a>
-                    </td>
-
-                </tr>
-
-            </tbody>
+            
+            </tbody>{% endfor %}
+            
 
         </table>
 

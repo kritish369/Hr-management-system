@@ -55,8 +55,7 @@
 
     <ul class="menu">
 
-        
-
+       
         
 
         <li>
@@ -101,7 +100,7 @@
 
                 <h6>Kritish Maharjan</h6>
 
-                <small>Employee</small>
+                <small>Employeer</small>
 
             </div>
 
@@ -125,7 +124,118 @@
         <div class="page-content">
 
             {% block content %}
+            <div class="leave-header">
+
+    <div>
+        <h2>Apply Leave</h2>
+        <p>Submit a leave request.</p>
+    </div>
+
+</div>
+
+<form>
+
+<div class="card-box form-card">
+
+<h4 class="section-title">
+Leave Information
+</h4>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Employee</label>
+<select>
+<option>Select Employee</option>
+
+<option>{{employee.first_name}}</option>
+
+</select>
+</div>
+<div class="form-group">
+<label>Leave Type</label>
+<select>
+<option>Annual Leave</option>
+<option>Sick Leave</option>
+<option>Casual Leave</option>
+<option>Maternity Leave</option>
+<option>Paternity Leave</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Start Date</label>
+<input type="date">
+</div>
+
+<div class="form-group">
+<label>End Date</label>
+<input type="date">
+</div>
+
+<div class="form-group">
+<label>Total Days</label>
+<input type="number" placeholder="5">
+</div>
+
+<div class="form-group">
+<label>Approver</label>
+<select>
+<option>HR Manager</option>
+<option>Department Manager</option>
+</select>
+</div>
+
+</div>
+
+<div class="form-group mt-20">
+
+<label>Reason</label>
+
+<textarea rows="5"
+placeholder="Reason for leave..."></textarea>
+
+</div>
+
+<div class="form-group mt-20">
+
+<label>Attachment</label>
+
+<input type="file">
+
+</div>
+
+</div>
+
+<div class="form-buttons">
+
+<button class="btn-primary-custom">
+
+<i class="bi bi-send-fill"></i>
+
+Submit Request
+
+</button>
+
+<button type="reset" class="btn-secondary-custom">
+
+Cancel
+
+</button>
+
+</div>
+
+</form>
             
+
+
+
+
+
+
+
+
+
 
             {% endblock %}
 

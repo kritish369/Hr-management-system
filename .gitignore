@@ -16,3 +16,5 @@ env/
 # Editor
 .vscode/
 .idea/
+.env
+.DS_Store

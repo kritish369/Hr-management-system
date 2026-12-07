@@ -27,12 +27,12 @@ urlpatterns = [
     path("logout/", views.logout_view, name="logout"),
     # Employee URLS 
     path("employees/employee_list/", views.employee_list, name="employee_list"),
-    path("employees/employee_detail/<int:employee_id>", views.employee_detail, name="employee_detail"),
+    path("employees/employee_detail/<str:employee_id>", views.employee_detail, name="employee_detail"),
     path("employees/add_employees/", views.add_employees, name="add_employees"),
     path("employees/delete_employee/<int:employee_id>/", views.delete_employee, name="delete_employee"),
     #Employee dashboard URLS
     path("emp_dashboard/my_dashboard/", views.my_dashboard, name="my_dashboard"),
-    path("emp_dashboard/leave_request/", views.leave_request, name="leave_request"),
+    path("emp_dashboard/leave_request/<str:employee_id>/", views.leave_request, name="leave_request"),
     # Department URLS
     path("departments/department_list/", views.department_list, name="department_list"),
     path("departments/department_detail/<int:department_id>", views.department_detail, name="department_detail"),
@@ -45,10 +45,10 @@ urlpatterns = [
     path("attendance/attendance_report/", views.attendance_report, name="attendance_report"),
     # Leave URLS
     path("leave/leave_list/", views.leave_list, name="leave_list"),
-    path("leave/leave_detail/", views.leave_detail, name="leave_detail"),
-    path("leave/apply_leave/", views.apply_leave, name="apply_leave"),
+    path("leave/leave_detail/<int:id>/", views.leave_detail, name="leave_detail"),
     path("leave/leave_history/", views.leave_history, name="leave_history"),
     path("leave/leave_calendar/", views.leave_calendar, name="leave_calendar"),
+    path("leave/update_status/<int:id>/", views.update_leave_status, name="update_leave_status"),
     # Payroll URLS
     path("payroll/payroll_list/", views.payroll_list, name="payroll_list"),
     path("payroll/payroll_detail/", views.payroll_detail, name="payroll_detail"),
